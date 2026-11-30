@@ -27,7 +27,7 @@ The opening pairs a Library of Congress statistic about New York’s public work
 
 ## Code and sources
 
-The prototype uses React, TypeScript, and Vite, with SVG mapping and CSS charts. The map and project charts read from [the published project records](public/data/projects-data.js). [Photo milestone data](src/data/projectPhotoMilestones.json) supplies dates and captions for the archive and aerial comparisons. The photo views include credits and source links. Borough outlines are credited to NYC Planning, and aerial imagery to the NYC Office of Technology & Innovation. The [cover photograph](https://www.loc.gov/item/2016808162/) is credited to Detroit Publishing Co. via the Library of Congress.
+The prototype uses React, TypeScript, and Vite, with SVG mapping and CSS charts. The map and project charts read from [the published project records](public/data/projects-data.js). The workforce statistic, arrivals chart, and attendance chart read from [story context data](src/data/storyContext.json), which includes the original source links. [Photo milestone data](src/data/projectPhotoMilestones.json) supplies dates and captions for the archive and aerial comparisons. The photo views include credits and source links. Borough outlines are credited to NYC Planning, and aerial imagery to the NYC Office of Technology & Innovation. The [cover photograph](https://www.loc.gov/item/2016808162/) is credited to Detroit Publishing Co. via the Library of Congress.
 
 AI assisted with source discovery, early chart and style experiments, and prototype implementation. The prototype links back to the underlying historical, project, and photo sources so readers can check the claims and credits.
 

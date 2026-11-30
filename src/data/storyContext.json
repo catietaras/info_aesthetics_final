@@ -1,0 +1,36 @@
+{
+  "workforce": {
+    "year": 1890,
+    "percent": 90,
+    "qualifier": "nearly",
+    "population": "Laborers in New York’s Department of Public Works",
+    "source": "https://www.loc.gov/classroom-materials/immigration/italian/tenements-and-toil/"
+  },
+  "arrivals": {
+    "geography": "United States",
+    "source": "https://www.loc.gov/classroom-materials/immigration/italian/the-great-arrival/",
+    "rows": [
+      { "label": "1880s", "value": 300000, "display": "≈300,000" },
+      { "label": "1890s", "value": 600000, "display": "≈600,000" },
+      { "label": "1900s", "value": 2000000, "display": "2 million+" }
+    ]
+  },
+  "audience": [
+    {
+      "label": "Empire State Building Observatory",
+      "year": 2025,
+      "value": 2300000,
+      "display": "2.3M",
+      "sourceLabel": "Observatory visits",
+      "source": "https://www.sec.gov/Archives/edgar/data/1541401/000154140126000008/esrt-20251231.htm"
+    },
+    {
+      "label": "Citi Field · Mets home games",
+      "year": 2025,
+      "value": 3182057,
+      "display": "3.18M",
+      "sourceLabel": "Mets home attendance",
+      "source": "https://www.mlb.com/mets/press-release/new-york-mets-set-single-season-attendance-record-at-citi-field"
+    }
+  ]
+}

@@ -3,25 +3,12 @@ import type { Project } from '../types';
 import { timelineYear } from '../lib/projectTimeline';
 import { publicAsset } from '../lib/publicAsset';
 import { ProjectPhotoTimeline } from './ProjectPhotoComparison';
+import { arrivals, audience, workforce } from '../data/storyContext.json';
 
 const geography = window.NYC_BOROUGH_MAP;
 const boroughs = ['Manhattan', 'Brooklyn', 'Queens', 'Bronx', 'Staten Island'];
 const periods = [[1880, 1909], [1910, 1939], [1940, 1969], [1970, 1999], [2000, 2020]];
-const laborSource = 'https://www.loc.gov/classroom-materials/immigration/italian/tenements-and-toil/';
-const arrivalsSource = 'https://www.loc.gov/classroom-materials/immigration/italian/the-great-arrival/';
 const archPhoto = 'https://www.loc.gov/item/2016808162/';
-
-const arrivals = [
-  { label: '1880s', value: 300_000, display: '≈300,000' },
-  { label: '1890s', value: 600_000, display: '≈600,000' },
-  { label: '1900s', value: 2_000_000, display: '2 million+' },
-];
-const audience = [
-  { label: 'Empire State Building Observatory', value: 2_300_000, display: '2.3M',
-    source: 'https://www.sec.gov/Archives/edgar/data/1541401/000154140126000008/esrt-20251231.htm', sourceLabel: 'Observatory visits' },
-  { label: 'Citi Field · Mets home games', value: 3_182_057, display: '3.18M',
-    source: 'https://www.mlb.com/mets/press-release/new-york-mets-set-single-season-attendance-record-at-citi-field', sourceLabel: 'Mets home attendance' },
-];
 const stops = [
   { id: 'washington-square-arch', projectId: 'NYC117', name: 'Washington Square Arch', shortName: 'Washington Square', location: 'Greenwich Village, Manhattan', period: '1895–1918',
     headline: 'Carving the city’s marble',
@@ -133,14 +120,14 @@ export function StoryOpening({ projects }: { projects: Project[] }) {
           </div>
           <div className="story-data-grid">
             <div className="story-stat">
-              <p className="story-stat-number">Nearly <strong>90%</strong></p>
+              <p className="story-stat-number">Nearly <strong>{workforce.percent}%</strong></p>
               <p>of the laborers in New York’s Department of Public Works in 1890 were Italian immigrants.</p>
-              <a href={laborSource}>Library of Congress</a>
+              <a href={workforce.source}>Library of Congress</a>
             </div>
             <figure className="story-figure">
               <h3>Italian arrivals in the United States</h3>
-              <BarChart rows={arrivals} name="Approximate Italian arrivals by decade" />
-              <figcaption>Arrivals rose sharply around the turn of the century. These are national figures. <a href={arrivalsSource}>Library of Congress</a></figcaption>
+              <BarChart rows={arrivals.rows} name="Approximate Italian arrivals by decade" />
+              <figcaption>Arrivals rose sharply around the turn of the century. These are national figures. <a href={arrivals.source}>Library of Congress</a></figcaption>
             </figure>
           </div>
         </section>
