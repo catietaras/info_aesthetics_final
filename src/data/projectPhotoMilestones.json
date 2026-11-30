@@ -1,0 +1,806 @@
+{
+  "NYC007": {
+    "frame": [
+      40.75323,
+      -73.98215,
+      310
+    ],
+    "events": [
+      {
+        "year": 1996,
+        "stop": "Before South Court",
+        "title": "The library before the infill",
+        "reading": "The 1996 aerial shows the library beside Bryant Park before its South Court addition."
+      },
+      {
+        "year": 2004,
+        "stop": "2002 · South Court opens",
+        "title": "The court gets a new roof",
+        "reading": "The addition fills the south courtyard. Sciame managed construction for the South Court and a separate Wallach Division renovation."
+      }
+    ]
+  },
+  "NYC014": {
+    "frame": [
+      40.74844,
+      -73.98566,
+      340
+    ],
+    "events": [
+      {
+        "year": 1924,
+        "stop": "Before the tower",
+        "title": "The block before the Empire State Building",
+        "reading": "The site occupied by the tower today sits on the north side of 34th Street."
+      },
+      {
+        "year": 1951,
+        "stop": "1931 · Tower opens",
+        "title": "The Empire State Building fills the site",
+        "reading": "The aerial records the tower’s stepped footprint after opening. The project record identifies terrazzo installers for the interior corridors."
+      }
+    ]
+  },
+  "NYC015": {
+    "frame": [
+      40.85065,
+      -73.949,
+      1250
+    ],
+    "events": [
+      {
+        "year": 1924,
+        "stop": "Before the bridge",
+        "title": "The Hudson before the crossing",
+        "reading": "The New York landing was at the foot of the Washington Heights bluff. Blank areas fall outside the historical survey."
+      },
+      {
+        "year": 1951,
+        "stop": "1931 · Upper deck opens",
+        "title": "The upper deck reaches Washington Heights",
+        "reading": "The upper roadway and its approaches are visible before the lower roadway opened. Blank areas fall outside the historical survey."
+      },
+      {
+        "year": 1996,
+        "stop": "1962 · Lower deck opens",
+        "title": "The double-deck crossing",
+        "reading": "The later survey shows the New York approach. The lower deck sits beneath the upper roadway."
+      }
+    ]
+  },
+  "NYC018": {
+    "frame": [
+      40.75935,
+      -73.97886,
+      430
+    ],
+    "events": [
+      {
+        "year": 1924,
+        "stop": "Before the complex",
+        "title": "Midtown before Rockefeller Center",
+        "reading": "The 1924 survey records the blocks between Fifth and Sixth Avenues before construction. The white type is part of the original survey sheet."
+      },
+      {
+        "year": 1951,
+        "stop": "1930s · Complex takes shape",
+        "title": "The towers and plazas are in place",
+        "reading": "Look for the central tower and the approach from Fifth Avenue. The reliefs by Attilio Piccirilli and Leo Lentelli are at street level."
+      }
+    ]
+  },
+  "NYC019": {
+    "frame": [
+      40.74935,
+      -73.96778,
+      680
+    ],
+    "events": [
+      {
+        "year": 1924,
+        "stop": "Before the UN campus",
+        "title": "An industrial East River waterfront",
+        "reading": "The early survey shows the blocks that would become the United Nations headquarters."
+      },
+      {
+        "year": 1996,
+        "stop": "1952 · Headquarters opens",
+        "title": "A new waterfront campus",
+        "reading": "The Secretariat slab and lower General Assembly building sit between First Avenue and the East River. The date of Petrillo’s General Assembly stonework remains unresolved."
+      }
+    ]
+  },
+  "NYC021": {
+    "frame": [
+      40.78302,
+      -73.95888,
+      260
+    ],
+    "events": [
+      {
+        "year": 1951,
+        "stop": "Before the museum",
+        "title": "Fifth Avenue before the Guggenheim",
+        "reading": "The 1951 survey shows the block before the museum’s spiral rotunda was built."
+      },
+      {
+        "year": 1996,
+        "stop": "1959–92 · Museum and addition",
+        "title": "The rotunda and its later addition",
+        "reading": "The circular roof marks the original museum, opened in 1959. The rectangular tower behind it was added in 1992."
+      },
+      {
+        "year": 2010,
+        "stop": "2008 · Exterior restored",
+        "title": "The restored museum",
+        "reading": "Sciame managed the exterior and systems work. The restoration preserved the rotunda’s profile, and the repair details are best seen at ground level."
+      }
+    ]
+  },
+  "NYC022": {
+    "frame": [
+      40.77272,
+      -73.98398,
+      510
+    ],
+    "events": [
+      {
+        "year": 1951,
+        "stop": "Before Lincoln Center",
+        "title": "The blocks before the performing arts campus",
+        "reading": "The 1951 aerial shows the earlier street grid west of Broadway."
+      },
+      {
+        "year": 1996,
+        "stop": "1966 · Opera House opens",
+        "title": "The Opera House and plaza",
+        "reading": "The Opera House anchors the west side of Lincoln Center’s central plaza. The documented travertine contribution concerns the plaza."
+      }
+    ]
+  },
+  "NYC029": {
+    "frame": [
+      40.7534,
+      -74.00262,
+      350
+    ],
+    "events": [
+      {
+        "year": 2012,
+        "stop": "Before the Shed",
+        "title": "The edge of the West Side Yard",
+        "reading": "The aerial shows the site before the arts venue was built over the southern edge of the rail yards."
+      },
+      {
+        "year": 2020,
+        "stop": "2019 · The Shed opens",
+        "title": "An arts venue beside the High Line",
+        "reading": "The 2020 view shows the Shed’s broad movable shell and its plaza within the completed portion of Hudson Yards."
+      }
+    ]
+  },
+  "NYC030": {
+    "frame": [
+      40.75298,
+      -73.97839,
+      300
+    ],
+    "events": [
+      {
+        "year": 2014,
+        "stop": "Before the tower",
+        "title": "The site west of Grand Central",
+        "reading": "The preconstruction survey shows the block between Madison and Vanderbilt Avenues."
+      },
+      {
+        "year": 2018,
+        "stop": "2017–18 · Tower construction",
+        "title": "A new tower rises beside the terminal",
+        "reading": "The tower is under construction in this survey. John Civetta & Sons’ foundation work includes a documented 2017 concrete pour."
+      },
+      {
+        "year": 2022,
+        "stop": "2020 · One Vanderbilt opens",
+        "title": "The finished tower",
+        "reading": "The 2022 survey shows the completed tower beside the terminal. Its narrowing roof distinguishes it from the earlier block."
+      }
+    ]
+  },
+  "NYC034": {
+    "frame": [
+      40.67106,
+      -73.96335,
+      420
+    ],
+    "source": "https://ennead.com/work/brooklyn-museum/",
+    "events": [
+      {
+        "year": 1924,
+        "stop": "Before the glass entrance",
+        "title": "The museum’s early frontage",
+        "reading": "The early aerial shows the museum and the approach from Eastern Parkway. The façade sculpture was installed in 1909."
+      },
+      {
+        "year": 2006,
+        "stop": "2004 · Entry pavilion opens",
+        "title": "A new entrance and plaza",
+        "reading": "The reworked approach brings a glass entry pavilion and plaza in front of the historic façade."
+      }
+    ]
+  },
+  "NYC035": {
+    "frame": [
+      40.71307,
+      -73.96973,
+      2450
+    ],
+    "source": "https://www.nyc.gov/html/dot/html/infrastructure/williamsburg-bridge.shtml",
+    "events": [
+      {
+        "year": 1996,
+        "stop": "Before the north roadway rebuild",
+        "title": "The bridge during the 1990s",
+        "reading": "The 1996 aerial predates the north-roadway reconstruction contract."
+      },
+      {
+        "year": 2004,
+        "stop": "2002 · North roadways rebuilt",
+        "title": "Rebuilt roadways on the same span",
+        "reading": "The 1999–2002 north-roadway contract included a steel deck and footwalk. The structural steel is difficult to distinguish from overhead."
+      }
+    ]
+  },
+  "NYC037": {
+    "frame": [
+      40.71595,
+      -73.99606,
+      540
+    ],
+    "source": "https://www.nyc.gov/html/dot/html/infrastructure/manhattan-bridge.shtml",
+    "events": [
+      {
+        "year": 1951,
+        "stop": "Before the sculptures moved",
+        "title": "The Manhattan approach and gateway",
+        "reading": "The Bowery approach still held the two marble figures carved by the Piccirilli studio from Daniel Chester French’s designs."
+      },
+      {
+        "year": 1996,
+        "stop": "1960s · Sculptures relocate",
+        "title": "The gateway after the relocation",
+        "reading": "The arch and colonnade stayed at the bridge entrance. The two figures moved to the Brooklyn Museum. Aerial imagery shows the gateway and its setting rather than the sculpture detail."
+      }
+    ]
+  },
+  "NYC039": {
+    "frame": [
+      40.66784,
+      -73.96323,
+      380
+    ],
+    "source": "https://www.bbg.org/about/history",
+    "events": [
+      {
+        "year": 1951,
+        "stop": "Before the conservatory expansion",
+        "title": "The Palm House and its garden",
+        "reading": "The 1951 aerial shows the early Laboratory Building and Palm House at the garden."
+      },
+      {
+        "year": 1996,
+        "stop": "1988 · New conservatory opens",
+        "title": "A larger display complex",
+        "reading": "The 1996 survey records the site after completion of the Steinhardt Conservatory. This garden milestone is separate from the DeMatteis work, whose exact dates remain unresolved."
+      }
+    ]
+  },
+  "NYC054": {
+    "frame": [
+      40.68274,
+      -73.97515,
+      570
+    ],
+    "events": [
+      {
+        "year": 2008,
+        "stop": "Before the arena",
+        "title": "Rail yards and blocks at Atlantic Avenue",
+        "reading": "The future arena site sits by the rail yards at Atlantic and Flatbush Avenues."
+      },
+      {
+        "year": 2014,
+        "stop": "2012 · Barclays Center opens",
+        "title": "The arena and its new entrance plaza",
+        "reading": "The broad arena roof replaces the earlier blocks. The documented Civetta work concerns the associated transit improvements."
+      }
+    ]
+  },
+  "NYC077": {
+    "frame": [
+      40.75602,
+      -73.84575,
+      690
+    ],
+    "events": [
+      {
+        "year": 2006,
+        "stop": "Before Citi Field",
+        "title": "Shea Stadium and the construction site",
+        "reading": "Shea Stadium is the main ballpark in this survey. Citi Field was built to its east."
+      },
+      {
+        "year": 2008,
+        "stop": "2008 · Two ballparks",
+        "title": "Citi Field under construction",
+        "reading": "The older Shea bowl and the new ballpark stand side by side. Ruttura & Sons did concrete work on Citi Field."
+      },
+      {
+        "year": 2010,
+        "stop": "2009 · Citi Field opens",
+        "title": "A new ballpark replaces Shea",
+        "reading": "Citi Field is complete, and the former Shea Stadium footprint is open ground and parking."
+      }
+    ]
+  },
+  "NYC086": {
+    "frame": [
+      40.82803,
+      -73.9268,
+      750
+    ],
+    "events": [
+      {
+        "year": 1951,
+        "stop": "1923 · Original stadium opens",
+        "title": "The original Yankee Stadium",
+        "reading": "The 1951 survey shows the original Yankee Stadium south of 161st Street."
+      },
+      {
+        "year": 2008,
+        "stop": "2008 · Replacement under construction",
+        "title": "Two stadiums across 161st Street",
+        "reading": "The original stadium remains visible as its replacement takes shape to the north."
+      },
+      {
+        "year": 2012,
+        "stop": "2012 · Heritage Field opens",
+        "title": "Ballfields replace the original stadium",
+        "reading": "The former stadium site became Heritage Field. The replacement stadium remains visible north of the street."
+      }
+    ]
+  },
+  "NYC118": {
+    "frame": [
+      40.707,
+      -74.01113,
+      185
+    ],
+    "events": [
+      {
+        "year": 1908,
+        "stop": "1903 · Broad Street building opens",
+        "title": "The original carved marble pediment",
+        "reading": "The pediment above the colonnade holds the original marble figures carved by the Piccirilli Brothers from John Quincy Adams Ward’s design."
+      },
+      {
+        "year": 2012,
+        "stop": "1936 · Pediment figures replaced",
+        "title": "The same design in lighter metal",
+        "reading": "Weathering led the Exchange to replace the marble figures with copies made from lead-coated copper sheet. The outline and arrangement of the figures survived the change in material."
+      }
+    ],
+    "photographs": {
+      "1908": {
+        "src": "/assets/project-timelines/nyc118-1908.jpg",
+        "credit": "Irving Underhill · Library of Congress",
+        "license": "Public domain",
+        "sourceUrl": "https://www.loc.gov/pictures/item/00650325/"
+      },
+      "2012": {
+        "src": "/assets/project-timelines/nyc118-2012.jpg",
+        "credit": "Beyond My Ken · Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Broad_Street_facade.jpg"
+      }
+    },
+    "source": "https://npgallery.nps.gov/GetAsset/a7592662-8c96-46be-af44-ebf03e828d13/"
+  },
+  "NYC119": {
+    "frame": [
+      40.70419,
+      -74.01356,
+      225
+    ],
+    "events": [
+      {
+        "year": 1908,
+        "stop": "1907 · Custom House completed",
+        "title": "The Custom House at Bowling Green",
+        "reading": "The large sculpture groups along the stair and façade represent four continents. The Piccirilli Brothers carved them from Daniel Chester French’s designs."
+      }
+    ],
+    "photographs": {
+      "1908": {
+        "src": "/assets/project-timelines/nyc119-1908.jpg",
+        "credit": "Irving Underhill · Library of Congress",
+        "license": "No known restrictions",
+        "sourceUrl": "https://www.loc.gov/pictures/item/2006691462/",
+        "photoDate": "c. 1908"
+      }
+    }
+  },
+  "NYC120": {
+    "frame": [
+      40.81202,
+      -73.96323,
+      300
+    ],
+    "events": [
+      {
+        "year": 1924,
+        "stop": "Before Riverside Church",
+        "title": "Riverside Drive before the church",
+        "reading": "The 1924 survey shows the site before work began on the present church."
+      },
+      {
+        "year": 1951,
+        "stop": "1930 · Church opens",
+        "title": "The church and its tower",
+        "reading": "The later aerial shows the completed church next to Riverside Drive. The chancel screen and entrance carving are visible at closer range."
+      }
+    ]
+  },
+  "NYC121": {
+    "frame": [
+      40.79714,
+      -73.97207,
+      160
+    ],
+    "events": [
+      {
+        "year": 2014,
+        "stop": "1913 · Memorial dedicated",
+        "title": "The Firemen’s Memorial at Riverside Drive",
+        "reading": "The photograph shows Attilio Piccirilli’s marble figures beside the central monument, dedicated in 1913."
+      }
+    ],
+    "photographs": {
+      "2014": {
+        "src": "/assets/project-timelines/nyc121-2014.jpg",
+        "credit": "Pburka · Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Firemen%27s_Memorial_(Manhattan)_2014_jeh.jpg"
+      }
+    }
+  },
+  "NYC122": {
+    "frame": [
+      40.76824,
+      -73.98101,
+      160
+    ],
+    "events": [
+      {
+        "year": 2005,
+        "stop": "1913 · Monument dedicated",
+        "title": "Piccirilli’s sculpture at Columbus Circle",
+        "reading": "The monument was dedicated in 1913. The detail shows Attilio Piccirilli’s work at the Central Park entrance."
+      }
+    ],
+    "photographs": {
+      "2005": {
+        "src": "/assets/project-timelines/nyc122-2005.jpg",
+        "credit": "Einar Einarsson Kvaran · Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piccirilli-MaineMemorial.jpg",
+        "photoDate": "Uploaded 2005"
+      }
+    }
+  },
+  "NYC009": {
+    "frame": [
+      40.75276,
+      -73.97717,
+      330
+    ],
+    "events": [
+      {
+        "year": 1996,
+        "stop": "Before restoration was complete",
+        "title": "Grand Central during the 1990s",
+        "reading": "The terminal sits between the two Park Avenue viaducts. This view dates to the restoration period."
+      },
+      {
+        "year": 2004,
+        "stop": "1990s · Terminal restored",
+        "title": "Grand Central after restoration",
+        "reading": "The 2004 aerial provides the same framing after the restoration. Vignelli Associates’ architectural graphics are inside the terminal."
+      }
+    ]
+  },
+  "NYC113": {
+    "frame": [
+      40.78301,
+      -73.92486,
+      2150
+    ],
+    "events": [
+      {
+        "year": 1924,
+        "stop": "Before the crossing",
+        "title": "The East River before the Triborough span",
+        "reading": "Astoria and Wards Island are separated by the river in this survey."
+      },
+      {
+        "year": 1951,
+        "stop": "1936 · Triborough opens",
+        "title": "A new span between Queens and Wards Island",
+        "reading": "The later survey shows the suspension span and elevated approaches. Frank J. Trani’s engineering involvement is documented during construction in 1935."
+      }
+    ]
+  },
+  "NYC023": {
+    "frame": [
+      40.71208,
+      -74.01317,
+      700
+    ],
+    "events": [
+      {
+        "year": 1951,
+        "stop": "Before the Twin Towers",
+        "title": "The blocks before the original World Trade Center",
+        "reading": "The early aerial shows the street grid before construction of the complex."
+      },
+      {
+        "year": 1996,
+        "stop": "1973 · Original complex dedicated",
+        "title": "The original World Trade Center",
+        "reading": "The two square tower roofs flank the plaza. Port Morris Tile & Marble’s terrazzo installation is documented, and its decade remains unresolved."
+      },
+      {
+        "year": 2004,
+        "stop": "2001 · Twin Towers lost",
+        "title": "The site after September 11",
+        "reading": "The clearing marks the former complex before the new tower rose."
+      }
+    ]
+  },
+  "NYC025": {
+    "frame": [
+      40.82352,
+      -73.95892,
+      960
+    ],
+    "events": [
+      {
+        "year": 1951,
+        "stop": "Before the plant",
+        "title": "The Hudson waterfront before construction",
+        "reading": "The 1951 survey shows the river and Manhattan shoreline before the offshore platform."
+      },
+      {
+        "year": 1996,
+        "stop": "1970s–80s · Plant built",
+        "title": "Treatment plant over the Hudson",
+        "reading": "The platform and rooftop park extend beyond the earlier shoreline. Perini construction is documented in 1974, and the plant began operating in 1986."
+      }
+    ]
+  },
+  "NYC027": {
+    "frame": [
+      40.71208,
+      -74.01317,
+      700
+    ],
+    "events": [
+      {
+        "year": 2004,
+        "stop": "Before One World Trade Center",
+        "title": "The rebuilding site before the tower",
+        "reading": "The 2004 aerial shows the site before work began on One World Trade Center."
+      },
+      {
+        "year": 2012,
+        "stop": "2012 · Tower under construction",
+        "title": "The new tower rises",
+        "reading": "The new building rises at the northwest corner of the site. Port Morris Tile & Marble installation in the lobbies was reported in 2012."
+      },
+      {
+        "year": 2016,
+        "stop": "2014 · Tower opens",
+        "title": "The completed tower and memorial plaza",
+        "reading": "The roof and spire identify the new tower. The memorial pools occupy the footprints of the original Twin Towers."
+      }
+    ]
+  },
+  "NYC047": {
+    "frame": [
+      40.65242,
+      -73.88037,
+      850
+    ],
+    "events": [
+      {
+        "year": 2014,
+        "stop": "Before foundation upgrades",
+        "title": "The treatment plant before upgrades",
+        "reading": "This aerial records the facility before the 2016–20 project."
+      },
+      {
+        "year": 2022,
+        "stop": "2016–20 · Foundations upgraded",
+        "title": "The facility after upgrades",
+        "reading": "The later image shows the plant after Posillico installed foundation piles. The piles themselves are below ground."
+      }
+    ],
+    "source": "https://www.nyc.gov/assets/dcas/downloads/pdf/energy/reportsandpublication/RFI_Innovative_SolarPV_WWTPs_pin_85617RFI002.pdf"
+  },
+  "NYC056": {
+    "frame": [
+      40.73312,
+      -73.94666,
+      1020
+    ],
+    "events": [
+      {
+        "year": 1996,
+        "stop": "Before the upgrades",
+        "title": "Newtown Creek’s earlier treatment works",
+        "reading": "The 1996 aerial shows the facility before its long upgrade program."
+      },
+      {
+        "year": 2006,
+        "stop": "2000s · Plant under construction",
+        "title": "The new digesters take shape",
+        "reading": "The survey shows redevelopment underway at the plant, part of the program involving Perini through a joint venture."
+      },
+      {
+        "year": 2016,
+        "stop": "2010–14 · Visitor center and upgrades",
+        "title": "The plant after the upgrade program",
+        "reading": "The distinctive digesters stand out along the creek. Vito Acconci’s water sculpture opened with the visitor center in 2010."
+      }
+    ]
+  },
+  "NYC059": {
+    "frame": [
+      40.75948,
+      -73.96126,
+      260
+    ],
+    "events": [
+      {
+        "year": 2009,
+        "stop": "2000 · Bridgemarket restored",
+        "title": "Tile vaults beneath the Queensboro Bridge",
+        "reading": "Bridgemarket occupies the vaults under the Manhattan approach. This 2009 photo shows the tilework after the 2000 restoration, for which Grow-Perini became general contractor."
+      }
+    ],
+    "photographs": {
+      "2009": {
+        "src": "/assets/project-timelines/nyc059-2009.jpg",
+        "credit": "Jim.henderson · Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bridgemarket_tile_ceiling_jeh.jpg"
+      }
+    }
+  },
+  "NYC061": {
+    "frame": [
+      40.7741,
+      -73.86605,
+      1820
+    ],
+    "events": [
+      {
+        "year": 1924,
+        "stop": "Before LaGuardia",
+        "title": "The waterfront before airport construction",
+        "reading": "The survey shows the shoreline and fields before the airport was built."
+      },
+      {
+        "year": 1951,
+        "stop": "1939 · Airport opens",
+        "title": "The earlier airport and runways",
+        "reading": "The 1951 aerial shows the airfield built along Bowery Bay and Flushing Bay."
+      },
+      {
+        "year": 2022,
+        "stop": "2018–22 · Delta terminal rebuilt",
+        "title": "New Delta facilities on the east side",
+        "reading": "The east-side terminal redevelopment reshaped the gate area. A 2018 site record identifies Peter Scalamandre & Sons at Delta Concourse G."
+      }
+    ]
+  },
+  "NYC067": {
+    "frame": [
+      40.6462,
+      -73.7865,
+      3150
+    ],
+    "events": [
+      {
+        "year": 1924,
+        "stop": "Before the airport",
+        "title": "Idlewild before the airfield",
+        "reading": "The early survey shows the site before construction of the airport."
+      },
+      {
+        "year": 1951,
+        "stop": "1948 · Idlewild opens",
+        "title": "A new airfield and road approaches",
+        "reading": "The aerial records the early airport. The later 1990s roadway contract is documented separately in the project record."
+      }
+    ]
+  },
+  "NYC076": {
+    "frame": [
+      40.70078,
+      -73.80772,
+      840
+    ],
+    "events": [
+      {
+        "year": 1996,
+        "stop": "Before AirTrain",
+        "title": "Jamaica station before the AirTrain terminal",
+        "reading": "The blocks south of the Long Island Rail Road show the earlier station approach."
+      },
+      {
+        "year": 2006,
+        "stop": "2003 · AirTrain opens",
+        "title": "A new connection at Jamaica",
+        "reading": "The elevated AirTrain terminal and approach enter from the south. Perini took part in the Air Rail Transit Consortium for the system’s civil works."
+      }
+    ]
+  },
+  "NYC089": {
+    "frame": [
+      40.8051,
+      -73.8276,
+      2250
+    ],
+    "events": [
+      {
+        "year": 1924,
+        "stop": "Before the bridge",
+        "title": "Ferry Point and Whitestone before the span",
+        "reading": "The early survey records the shorelines before the Bronx–Whitestone Bridge was built."
+      },
+      {
+        "year": 1951,
+        "stop": "1939 · Bridge opens",
+        "title": "A suspension bridge across the East River",
+        "reading": "The bridge and roadway approaches connect the Bronx and Queens."
+      },
+      {
+        "year": 2008,
+        "stop": "2003–06 · Roadway redecking",
+        "title": "The bridge after deck work",
+        "reading": "Perini and O&G documented replacement of the roadway deck with lighter steel. The roadway is visible from above, and its structural details sit below it."
+      }
+    ]
+  },
+  "NYC110": {
+    "frame": [
+      40.64078,
+      -74.07727,
+      360
+    ],
+    "events": [
+      {
+        "year": 2008,
+        "stop": "Before the new courthouse",
+        "title": "The St. George site before construction",
+        "reading": "The earlier aerial shows the blocks around Central Avenue."
+      },
+      {
+        "year": 2016,
+        "stop": "2015 · Courthouse opens",
+        "title": "The new courthouse",
+        "reading": "The new building occupies the site after Tutor Perini’s curtain-wall and metal-panel package was completed in 2014. The façade panels face the street."
+      }
+    ]
+  }
+}
