@@ -2,6 +2,7 @@ import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from 'rea
 import { archiveImages, type ArchiveImage } from './ArchivePhotoTimeline';
 import type { Project } from '../types';
 import { dateLabel } from '../lib/projectTimeline';
+import { publicAsset } from '../lib/publicAsset';
 import projectPhotoMilestones from '../data/projectPhotoMilestones.json';
 
 const aerialSource = 'https://maps.nyc.gov/tiles/#aerial-photography-tile-layers-xyz';
@@ -98,12 +99,13 @@ function Photo({ image, aerial, inline, lazy, children }: {
   children: ReactNode;
 }) {
   const photoDate = image.photoDate ?? String(image.year);
+  const source = publicAsset(image.src);
   const Heading = inline ? 'h4' : 'h2';
   return <figure className="comparison-photo">
     <div className="comparison-plate" aria-live="polite">
-      <a className="comparison-image" href={image.src} target="_blank" rel="noreferrer"
+      <a className="comparison-image" href={source} target="_blank" rel="noreferrer"
         aria-label={`Open full-size photograph: ${image.title}, ${photoDate}`}>
-        <img key={image.src} src={image.src} alt={`${image.title}, ${photoDate}`} loading={lazy ? 'lazy' : 'eager'} />
+        <img key={source} src={source} alt={`${image.title}, ${photoDate}`} loading={lazy ? 'lazy' : 'eager'} />
       </a>
       <div className="comparison-credit">
         <span>{aerial ? `Aerial photograph · ${photoDate}` : `Photograph · ${photoDate}`}</span>
@@ -142,7 +144,7 @@ function MilestonePhotoTimeline({ milestones, aerial, label, inline }: {
     if (inline) return;
     for (const item of milestones.slice(1)) {
       const photo = new Image();
-      photo.src = item.src;
+      photo.src = publicAsset(item.src);
       void photo.decode().catch(() => undefined);
     }
   }, [inline, milestones]);

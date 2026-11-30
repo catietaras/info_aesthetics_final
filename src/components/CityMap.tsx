@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { Project } from '../types';
 import { activeInDecade, dateLabel, timelineYear } from '../lib/projectTimeline';
+import { publicAsset } from '../lib/publicAsset';
 import arterials from '../data/cityArterials.json';
 
 const geography = window.NYC_BOROUGH_MAP;
@@ -49,7 +50,7 @@ export default function CityMap({ projects, decade, onSelect }: {
         <h3 className="atlas-decade">{decade}s</h3>
         <p className="atlas-count"><strong>{projects.length}</strong><span>documented projects</span></p>
         {featuredProject && <button type="button" className="atlas-feature" onClick={() => onSelect(featuredProject)}>
-          <img src={feature.src} alt="" />
+          <img src={publicAsset(feature.src)} alt="" />
           <strong>{feature.title}</strong>
           <span>{feature.milestone}</span>
           <small>{feature.credit}</small>

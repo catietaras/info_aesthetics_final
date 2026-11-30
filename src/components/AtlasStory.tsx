@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Project } from '../types';
 import { timelineYear } from '../lib/projectTimeline';
+import { publicAsset } from '../lib/publicAsset';
 import { ProjectPhotoTimeline } from './ProjectPhotoComparison';
 
 const geography = window.NYC_BOROUGH_MAP;
@@ -105,7 +106,7 @@ export function StoryOpening({ projects }: { projects: Project[] }) {
   return <>
     <div id="top" className="story-intro" ref={introRef}>
       <div className="story-hero-photo">
-        <img src="/assets/archive/washington-arch-1901.jpg" alt="Washington Square Arch in 1901, as seen from Fifth Avenue"
+        <img src={publicAsset('/assets/archive/washington-arch-1901.jpg')} alt="Washington Square Arch in 1901, as seen from Fifth Avenue"
           aria-describedby="cover-credit" fetchPriority="high" />
       </div>
       <div className="story-cover" ref={coverRef}>

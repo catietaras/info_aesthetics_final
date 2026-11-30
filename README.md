@@ -2,7 +2,7 @@
 
 Built by Hand is an interactive visual essay and atlas about documented Italian American contributions to New York City’s buildings and infrastructure. It follows immigrant laborers, craftspeople, and family firms from the late nineteenth century through 2020, then looks at how two of the sites were used in 2025.
 
-[Hosted prototype](https://built-by-hand-nyc.yogacatie.chatgpt.site/) · [Run locally](#run-locally)
+[Open the public prototype](https://catietaras.github.io/info_aesthetics_final/) · [Run locally](#run-locally)
 
 ## Research and data
 
@@ -46,3 +46,5 @@ Open the local URL printed by Vite. The production build and project-timeline ch
 npm run build
 node scripts/check-project-timeline.mjs
 ```
+
+GitHub Pages serves the production files from the `gh-pages` branch. Run `npm run build:pages` to build for the repository URL.
