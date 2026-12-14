@@ -517,6 +517,18 @@ body:has(#bbh-map-time) { background:#F7F3E9; }
     #bbh-map-time .timeline-actions .timeline-select select option {
       color:var(--espresso-brown); -webkit-text-fill-color:var(--espresso-brown); background:var(--linen-white);
     }
+    @supports (appearance:base-select) and selector(::picker(select)) {
+      #bbh-map-time .timeline-actions .timeline-select select,
+      #bbh-map-time .timeline-actions .timeline-select select::picker(select) { appearance:base-select; }
+      #bbh-map-time .timeline-actions .timeline-select select::picker-icon { display:none; }
+      #bbh-map-time .timeline-actions .timeline-select select::picker(select) {
+        border:1px solid var(--soft-gray); background:var(--linen-white);
+      }
+      #bbh-map-time .timeline-actions .timeline-select select option { padding:.65rem 1rem; }
+      #bbh-map-time .timeline-actions .timeline-select select option:is(:hover,:focus-visible) {
+        background:var(--panel-tint);
+      }
+    }
     #bbh-map-time .timeline-select-copy {
       position:absolute; inset:0; z-index:2; display:block; box-sizing:border-box;
       padding-inline:.75rem 1.75rem; overflow:hidden; text-overflow:ellipsis;
