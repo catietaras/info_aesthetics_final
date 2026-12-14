@@ -66,3 +66,7 @@ I grouped the project dates into roughly 30-year periods to represent generation
 ### Bibliography
 
 The bibliography uses Chicago notes and bibliography style. It includes the project datasets, census tables, records behind the construction and contributor credits, GIS sources, photographs, and design precedents. [Read the bibliography](research/BIBLIOGRAPHY.md) · [Zotero import file](research/built-by-hand-zotero.json)
+
+## AI statement
+
+I used Codex to help research sources, try out chart and map ideas, build and test the app, and edit the README and bibliography. I chose the research questions, set the criteria for which projects to include, and decided how to tell the story through the maps. My process log describes how I used AI and what I changed along the way.
