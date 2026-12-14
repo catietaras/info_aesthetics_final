@@ -120,7 +120,7 @@ export function setupAtlas(root) {
 
   periodJump.add(new Option('Decades', ''));
   for (const start of decadeStarts) {
-    periodJump.add(new Option(start === 2020 ? '2020 Additions' : start + 's', start));
+    periodJump.add(new Option(start === finalYear ? String(start) : `${start}s`, start));
   }
 
   // Contributor input
