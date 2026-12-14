@@ -483,6 +483,7 @@ body:has(#bbh-map-time) { background:#F7F3E9; }
     #bbh-map-time .timeline-actions > * {
       flex:0 0 8rem; min-width:0;
     }
+    #bbh-map-time .timeline-actions > :is(.timeline-select,.map-view-controls) { flex-basis:10rem; }
     #bbh-map-time .control-label {
       display:block; margin:0; color:var(--warm-charcoal);
       font:500 .65rem/12px var(--interface-font); letter-spacing:.015em;
@@ -504,7 +505,7 @@ body:has(#bbh-map-time) { background:#F7F3E9; }
     }
     #bbh-map-time .timeline-actions button { display:flex; align-items:center; justify-content:center; }
     #bbh-map-time .timeline-select {
-      --timeline-select-height:36px;
+      --timeline-select-height:48px;
       position:relative; box-sizing:border-box; width:100%; height:var(--timeline-select-height); min-width:0;
       color:var(--espresso-brown); background:var(--linen-white); border:1px solid var(--soft-gray);
     }
@@ -517,14 +518,26 @@ body:has(#bbh-map-time) { background:#F7F3E9; }
     #bbh-map-time .timeline-actions .timeline-select select option {
       color:var(--espresso-brown); -webkit-text-fill-color:var(--espresso-brown); background:var(--linen-white);
     }
+    @supports (appearance:base-select) and selector(::picker(select)) {
+      #bbh-map-time .timeline-actions .timeline-select select,
+      #bbh-map-time .timeline-actions .timeline-select select::picker(select) { appearance:base-select; }
+      #bbh-map-time .timeline-actions .timeline-select select::picker-icon { display:none; }
+      #bbh-map-time .timeline-actions .timeline-select select::picker(select) {
+        padding-block:.3rem; border:1px solid var(--soft-gray); background:var(--linen-white);
+      }
+      #bbh-map-time .timeline-actions .timeline-select select option { padding:.65rem 1rem; }
+      #bbh-map-time .timeline-actions .timeline-select select option:is(:hover,:focus-visible) {
+        background:var(--panel-tint);
+      }
+    }
     #bbh-map-time .timeline-select-copy {
       position:absolute; inset:0; z-index:2; display:block; box-sizing:border-box;
-      padding-inline:.75rem 1.75rem; overflow:hidden; text-overflow:ellipsis;
+      padding-inline:1.25rem 2.625rem; overflow:hidden; text-overflow:ellipsis;
       pointer-events:none; white-space:nowrap; text-align:start;
       font:400 .75rem/calc(var(--timeline-select-height) - 2px) var(--interface-font);
     }
     #bbh-map-time .timeline-select::after {
-      content:""; position:absolute; z-index:2; right:11px; top:calc(50% - 4px);
+      content:""; position:absolute; z-index:2; inset-inline-end:1rem; top:calc(50% - 4px);
       width:5px; height:5px; border-right:1px solid currentColor; border-bottom:1px solid currentColor;
       transform:rotate(45deg); pointer-events:none;
     }
@@ -550,10 +563,10 @@ body:has(#bbh-map-time) { background:#F7F3E9; }
       opacity:1; color:var(--soft-gray); background:var(--linen-white);
       border-color:var(--soft-gray);
     }
-    @media(max-width:740px) {
+    @media(max-width:900px) {
       #bbh-map-time .timeline-actions { flex-basis:100%; margin-inline-start:0; }
       #bbh-map-time .timeline-actions > * { flex:1 1 6rem; max-width:8rem; }
-      #bbh-map-time .timeline-actions > :is(.timeline-select,.map-view-controls) { flex-basis:7.25rem; }
+      #bbh-map-time .timeline-actions > :is(.timeline-select,.map-view-controls) { flex-basis:9rem; max-width:10rem; }
     }
 
 #bbh-map-time .opening-outline-frame { position:relative; isolation:isolate; margin:0; padding:var(--map-padding); background:transparent; }
