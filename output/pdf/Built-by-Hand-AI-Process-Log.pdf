@@ -1,0 +1,308 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+>>
+endobj
+2 0 obj
+<<
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
+>>
+endobj
+3 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 612 792 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+4 0 obj
+[ 12 0 R 13 0 R ]
+endobj
+5 0 obj
+<<
+/F1 6 0 R
+/F1-0 10 0 R
+/F2 7 0 R
+/F2-0 11 0 R
+/F3 8 0 R
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/Author (anonymous)
+/CreationDate (D\07220261130094710\05505\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220261130094710\05505\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (Built by Hand \174 AI Process Log)
+/Trapped /False
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/Length 1855
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.956863 .92549 .866667 rg
+n 0 0 612 792 re f*
+.764706 .678431 .552941 RG
+n 36 734 m 576 734 l S
+BT /F2 10 Tf 12 TL ET
+.52549 .247059 .203922 rg
+BT 1 0 0 1 36 753 Tm (BUILT BY HAND  /  CATIE TARAS) Tj T* ET
+BT /F3 33 Tf 39.6 TL ET
+.188235 .152941 .121569 rg
+BT 1 0 0 1 36 679 Tm (AI Process Log) Tj T* ET
+BT /F2 10 Tf 12 TL ET
+.52549 .247059 .203922 rg
+BT 1 0 0 1 36 634 Tm (NOV 18-23 / STORYBOARD RESEARCH) Tj T* ET
+q
+1 0 0 1 36 589 cm
+q
+.188235 .152941 .121569 rg
+BT 1 0 0 1 0 21 Tm /F1 11 Tf 16 TL (I used AI to look up immigration figures and the 1890 public works statistic. I also looked up the Piccirilli) Tj T* (Brothers\222 work on the arch and 2025 attendance at the Empire State Building Observatory and Citi Field.) Tj T* ET
+Q
+Q
+BT /F2 10 Tf 12 TL ET
+.52549 .247059 .203922 rg
+BT 1 0 0 1 36 559 Tm (THIS WEEK / IN-CLASS AI STYLING EXPERIMENT) Tj T* ET
+q
+1 0 0 1 36 530 cm
+q
+.188235 .152941 .121569 rg
+BT 1 0 0 1 0 5 Tm /F1 11 Tf 16 TL (I tried AI styling in class. I used my atlas style guide for the layout, charts, and map.) Tj T* ET
+Q
+Q
+BT /F2 10 Tf 12 TL ET
+.52549 .247059 .203922 rg
+BT 1 0 0 1 36 500 Tm (THIS WEEK / CHART AND PROTOTYPE DEVELOPMENT) Tj T* ET
+q
+1 0 0 1 36 455 cm
+q
+.188235 .152941 .121569 rg
+BT 1 0 0 1 0 21 Tm /F1 11 Tf 16 TL (I used AI to test charts for borough counts, work over time, and visits. It also helped me build the scrolling story) Tj T* (and interactive atlas.) Tj T* ET
+Q
+Q
+BT /F2 10 Tf 12 TL ET
+.52549 .247059 .203922 rg
+BT 1 0 0 1 36 425 Tm (NOV 30 / ASSIGNMENT AUDIT AND SUBMISSION) Tj T* ET
+q
+1 0 0 1 36 380 cm
+q
+.188235 .152941 .121569 rg
+BT 1 0 0 1 0 21 Tm /F1 11 Tf 16 TL (I used Codex to move the chart figures into a data file and test the prototype. It took screenshots and helped) Tj T* (me put together the draft slides and this log.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+endstream
+endobj
+13 0 obj
+<<
+/Length 2212
+>>
+stream
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+1 0 0 1 50 319 cm
+q
+BT
+1 0 0 1 0 21 Tm
+16 TL
+/F2-0 11 Tf
+0.188235 0.152941 0.121569 rg
+(Dec\056 14 \267 Research methods\056) Tj
+/F1-0 11 Tf
+( I asked Codex to check my inclusion criteria and explain how I used GIS\054) Tj
+T*
+(project size\054 and 30\055year periods in the maps\056) Tj
+T*
+ET
+Q
+Q
+0.52549 0.247059 0.203922 rg
+n
+39.8 342.9 m
+39.8 343.8389 39.03888 344.6 38.1 344.6 c
+37.16112 344.6 36.4 343.8389 36.4 342.9 c
+36.4 341.9611 37.16112 341.2 38.1 341.2 c
+39.03888 341.2 39.8 341.9611 39.8 342.9 c
+f*
+q
+1 0 0 1 50 275 cm
+q
+BT
+1 0 0 1 0 21 Tm
+16 TL
+/F2-0 11 Tf
+0.188235 0.152941 0.121569 rg
+(Dec\056 14 \267 GitHub Pages\056) Tj
+/F1-0 11 Tf
+( I asked Codex to deploy the app at the same link\056 It tested the timelines and fixed) Tj
+T*
+(two census links\056 A later check found newer edits still needed to be pushed\056) Tj
+T*
+ET
+Q
+Q
+0.52549 0.247059 0.203922 rg
+n
+39.8 298.9 m
+39.8 299.8389 39.03888 300.6 38.1 300.6 c
+37.16112 300.6 36.4 299.8389 36.4 298.9 c
+36.4 297.9611 37.16112 297.2 38.1 297.2 c
+39.03888 297.2 39.8 297.9611 39.8 298.9 c
+f*
+q
+1 0 0 1 50 231 cm
+q
+BT
+1 0 0 1 0 21 Tm
+16 TL
+/F2-0 11 Tf
+0.188235 0.152941 0.121569 rg
+(Dec\056 14 \267 Bibliography\056) Tj
+/F1-0 11 Tf
+( I asked Codex to put my sources in Chicago style and make a Zotero import file\056 It) Tj
+T*
+(flagged the New York Times stories that still needed titles\056) Tj
+T*
+ET
+Q
+Q
+0.52549 0.247059 0.203922 rg
+n
+39.8 254.9 m
+39.8 255.8389 39.03888 256.6 38.1 256.6 c
+37.16112 256.6 36.4 255.8389 36.4 254.9 c
+36.4 253.9611 37.16112 253.2 38.1 253.2 c
+39.03888 253.2 39.8 253.9611 39.8 254.9 c
+f*
+q
+1 0 0 1 50 187 cm
+q
+BT
+1 0 0 1 0 21 Tm
+16 TL
+/F2-0 11 Tf
+0.188235 0.152941 0.121569 rg
+(Dec\056 14 \267 Final check\056) Tj
+/F1-0 11 Tf
+( I asked Codex to check my bibliography and presentation against the assignment\056 It) Tj
+T*
+(flagged the Zotero import\054 Iteration 2\054 and the final app slides as still needed\056) Tj
+T*
+ET
+Q
+Q
+0.52549 0.247059 0.203922 rg
+n
+39.8 210.9 m
+39.8 211.8389 39.03888 212.6 38.1 212.6 c
+37.16112 212.6 36.4 211.8389 36.4 210.9 c
+36.4 209.9611 37.16112 209.2 38.1 209.2 c
+39.03888 209.2 39.8 209.9611 39.8 210.9 c
+f*
+Q
+
+endstream
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000331 00000 n 
+0000000364 00000 n 
+0000000441 00000 n 
+0000000548 00000 n 
+0000000653 00000 n 
+0000000761 00000 n 
+0000001075 00000 n 
+0000001183 00000 n 
+0000001296 00000 n 
+0000003204 00000 n 
+trailer
+<<
+/Size 14
+/Root 1 0 R
+/Info 9 0 R
+/ID [ <8487c40f8435a9dc3d841bb66dbf0f76> <8487c40f8435a9dc3d841bb66dbf0f76> ]
+>>
+startxref
+5469
+%%EOF

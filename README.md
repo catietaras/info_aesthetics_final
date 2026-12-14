@@ -70,3 +70,5 @@ The bibliography uses Chicago notes and bibliography style. It includes the proj
 ## AI statement
 
 I used Codex to help research sources, try out chart and map ideas, build and test the app, and edit the README and bibliography. I chose the research questions, set the criteria for which projects to include, and decided how to tell the story through the maps. My process log describes how I used AI and what I changed along the way.
+
+[Read the AI process log (PDF)](output/pdf/Built-by-Hand-AI-Process-Log.pdf)
