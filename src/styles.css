@@ -477,7 +477,7 @@ body:has(#bbh-map-time) { background:#F7F3E9; }
     }
     @media(pointer:coarse) { #bbh-map-time .map-playback button { min-height:44px; } }
     #bbh-map-time .timeline-actions {
-      display:flex; flex-wrap:wrap; align-items:start; gap:.5rem; min-width:0;
+      display:flex; flex-wrap:wrap; align-items:center; gap:.5rem; min-width:0;
       margin-inline-start:auto;
     }
     #bbh-map-time .timeline-actions > * {
@@ -504,7 +504,8 @@ body:has(#bbh-map-time) { background:#F7F3E9; }
     }
     #bbh-map-time .timeline-actions button { display:flex; align-items:center; justify-content:center; }
     #bbh-map-time .timeline-select {
-      position:relative; box-sizing:border-box; width:100%; height:32px; min-width:0;
+      --timeline-select-height:36px;
+      position:relative; box-sizing:border-box; width:100%; height:var(--timeline-select-height); min-width:0;
       color:var(--espresso-brown); background:var(--linen-white); border:1px solid var(--soft-gray);
     }
     #bbh-map-time .timeline-actions .timeline-select select {
@@ -517,9 +518,10 @@ body:has(#bbh-map-time) { background:#F7F3E9; }
       color:var(--espresso-brown); -webkit-text-fill-color:var(--espresso-brown); background:var(--linen-white);
     }
     #bbh-map-time .timeline-select-copy {
-      position:absolute; inset:0; z-index:2; display:flex; align-items:center; justify-content:center;
-      box-sizing:border-box; padding:0 1.25rem; pointer-events:none; white-space:nowrap;
-      font:400 .75rem/1.2 var(--interface-font); text-align:center;
+      position:absolute; inset:0; z-index:2; display:block; box-sizing:border-box;
+      padding-inline:.75rem 1.75rem; overflow:hidden; text-overflow:ellipsis;
+      pointer-events:none; white-space:nowrap; text-align:start;
+      font:400 .75rem/calc(var(--timeline-select-height) - 2px) var(--interface-font);
     }
     #bbh-map-time .timeline-select::after {
       content:""; position:absolute; z-index:2; right:11px; top:calc(50% - 4px);
@@ -551,6 +553,7 @@ body:has(#bbh-map-time) { background:#F7F3E9; }
     @media(max-width:740px) {
       #bbh-map-time .timeline-actions { flex-basis:100%; margin-inline-start:0; }
       #bbh-map-time .timeline-actions > * { flex:1 1 6rem; max-width:8rem; }
+      #bbh-map-time .timeline-actions > :is(.timeline-select,.map-view-controls) { flex-basis:7.25rem; }
     }
 
 #bbh-map-time .opening-outline-frame { position:relative; isolation:isolate; margin:0; padding:var(--map-padding); background:transparent; }
