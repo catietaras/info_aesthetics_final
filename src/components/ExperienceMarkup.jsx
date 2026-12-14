@@ -256,7 +256,6 @@ export function ExperienceMarkup() {
             <p id="bbh-generation-encoding">Name colors match the periods above.</p>
             <p className="generation-line-key"><span aria-hidden="true"></span>Dashed lines connect projects from the same case study.</p>
           </div>
-          <div className="surname-comparison"><SurnameSizeKey /></div>
           <div className="generation-comparison generations-detail" hidden>
             <p className="generation-scroll-hint mono">Scroll across to compare all five periods.</p>
             <div className="generation-scroll" role="region" aria-label="Project counts by period" tabIndex="0">
