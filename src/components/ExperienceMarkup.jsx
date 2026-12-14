@@ -8,19 +8,6 @@ function MapPlaybackControls({ chart, label }) {
   );
 }
 
-function SurnameSizeKey({ descriptionId }) {
-  return (
-    <div className="atlas-map-key">
-      <p id={descriptionId}>Larger names represent larger projects.</p>
-      <ul className="surname-size-key" aria-label="Project Size">
-        <li><span className="surname-key-small" aria-hidden="true">Aa</span>Under 250 ft</li>
-        <li><span className="surname-key-medium" aria-hidden="true">Aa</span>250 to Under 1,000 ft</li>
-        <li><span className="surname-key-large" aria-hidden="true">Aa</span>1,000 ft or More</li>
-      </ul>
-    </div>
-  );
-}
-
 export function ExperienceMarkup() {
   return (
     <>
@@ -231,7 +218,7 @@ export function ExperienceMarkup() {
             </div>
           </div>
           <div className="timeline-scale">
-            <input id="bbh-map-year" type="range" min="1880" max="2020" defaultValue="1880" step="1" aria-describedby="bbh-surname-encoding" />
+            <input id="bbh-map-year" type="range" min="1880" max="2020" defaultValue="1880" step="1" />
             <div className="ticks" aria-label="Jump to year">
               <button type="button" value="1880">1880</button>
               <button type="button" value="1929" data-decade="1920" aria-label="Projects added in the 1920s">1920s</button>
@@ -240,7 +227,6 @@ export function ExperienceMarkup() {
               <button type="button" value="2020" aria-label="2020, complete borough outlines">2020</button>
             </div>
           </div>
-          <SurnameSizeKey descriptionId="bbh-surname-encoding" />
         </div>
         <section id="bbh-generations" aria-label="Work across generations" hidden>
           <div className="timeline-head">

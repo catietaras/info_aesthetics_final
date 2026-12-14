@@ -621,14 +621,6 @@ body:has(#bbh-map-time) { background:#F7F3E9; }
       color:var(--warm-charcoal); font:.65rem/1.5 var(--interface-font);
     }
     #bbh-map-time .atlas-map-key p { margin:0; }
-    #bbh-map-time .surname-size-key {
-      display:flex; align-items:baseline; flex-wrap:wrap; gap:0 .9rem; margin:0; padding:0; list-style:none;
-    }
-    #bbh-map-time .surname-size-key li { display:flex; align-items:baseline; gap:.35rem; white-space:nowrap; }
-    #bbh-map-time .surname-size-key span { color:var(--jet-black); font-family:Georgia,'Times New Roman',serif; line-height:1; }
-    #bbh-map-time .surname-key-small { font-size:.5rem; }
-    #bbh-map-time .surname-key-medium { font-size:.85rem; }
-    #bbh-map-time .surname-key-large { font-size:1.5rem; font-weight:700; }
     #bbh-map-time .generation-line-key span {
       display:inline-block; width:1.15rem; margin-inline-end:.35rem; vertical-align:middle;
       border-block-start:1px dashed var(--warm-charcoal);
