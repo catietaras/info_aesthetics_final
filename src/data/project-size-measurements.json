@@ -1,0 +1,1937 @@
+{
+  "1": {
+    "band": "B1",
+    "feet": 73.5,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "NYC Parks catalogued dimensions govern. Other reported heights below 25 m do not change B1. Arch itself, not the park.",
+    "source": "https://nycgovparks.org/parks/washington-square-park/monuments/1657"
+  },
+  "2": {
+    "band": "B2",
+    "feet": 148.86154855643042,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1078981&%24limit=30"
+  },
+  "3": {
+    "band": "B4",
+    "feet": 4760,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "Operator's anchorage-to-anchorage measurement; not a sum of approach ramps. Whole bridge scale, not Trani's personal work quantity.",
+    "source": "https://redevelopment-stg-home.panynj.gov/bridges-tunnels/en/george-washington-bridge/facts-info.html"
+  },
+  "4": {
+    "band": "B3",
+    "feet": 387.22927877,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1081792&%24limit=30"
+  },
+  "5": {
+    "band": "B4",
+    "feet": 1250,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "Use the 1931 building’s published 1,250 ft structural endpoint; exclude the later antenna. Architectural-tip variations do not change B4.",
+    "source": "https://www.esbnyc.com/about/facts-figures"
+  },
+  "6": {
+    "band": "B2",
+    "feet": 200.73490813648291,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1046946&%24limit=30"
+  },
+  "7": {
+    "band": "B3",
+    "feet": 273,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "Use the documented movable shell and its 273 ft rail system as the associated construction extent. Shared Hudson Yards parcel/adjacent tower rejected.",
+    "source": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/issues/magazine-issue/article/2020/11/sculptural-nyc-arts-center-facade-designed-to-move/"
+  },
+  "8": {
+    "band": "B3",
+    "feet": 544.4324146981627,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D3029667&%24limit=30"
+  },
+  "9": {
+    "band": "B5",
+    "feet": 6090,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "Use NYC DOT’s 6,090 ft upper-roadway portal-to-portal crossing. Other published endpoints are retained as alternatives and all imply B5.",
+    "source": "https://www.nyc.gov/html/dot/html/infrastructure/manhattan-bridge.shtml"
+  },
+  "10": {
+    "band": "B3",
+    "feet": 550.1312335958005,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey. Named Palm House/conservatory connected envelope; shared botanical-garden parcel is excluded.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D3378179&%24limit=30"
+  },
+  "11": {
+    "band": "B4",
+    "feet": 2239.271734962295,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_site_boundary",
+    "note": "Whole Newtown Creek plant property BBL 3025250001 under the associated-project rule. Describes the plant site, not only the 1999 upgrade package or service/drainage area.",
+    "source": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Digital_Tax_Map_VIEW/FeatureServer/5/query?where=BBL%3D%273025250001%27&outFields=BBL%2CLOT_NOTE%2CCONDO_FLAG&outSR=2263&returnGeometry=true&f=json"
+  },
+  "12": {
+    "band": "B2",
+    "feet": 191.94881889763778,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D3055532&%24limit=30"
+  },
+  "14": {
+    "band": "B5",
+    "feet": 9865,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "Use operator structure extent: 6,690 ft suspension structure plus 3,175 ft viaducts/approaches. Do not sum alternative total lengths. B5 is stable across cited endpoints.",
+    "source": "https://www.mta.info/document/16641#page=88"
+  },
+  "15": {
+    "band": "B3",
+    "feet": 350,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "The associated structure is the Tent of Tomorrow that contains the credited terrazzo installation. Use its major axis; do not substitute a map-panel fragment or the whole fairgrounds.",
+    "source": "https://nycgovparks.org/parks/flushing-meadows-corona-park/highlights/12632"
+  },
+  "17": {
+    "band": "B5",
+    "feet": 42768,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "System guideway length, not the sum of three overlapping passenger-service routes. Represents the whole named project, not a measured individual contractor package.",
+    "source": "https://www.dot.ny.gov/vwe/repository/VWE_Project_FEIS_Chapter_2-Project_Context.pdf#page=110"
+  },
+  "18": {
+    "band": "B5",
+    "feet": 7449.000000000001,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "Whole Queensboro crossing including approaches, under the user’s whole-project representation rule. Bridgemarket restoration remains the actual credited role.",
+    "source": "https://www.nyc.gov/html/dot/html/infrastructure/queensboro-bridge.shtml"
+  },
+  "19": {
+    "band": "B3",
+    "feet": 861.0958005249342,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D4536844&%24limit=20"
+  },
+  "22": {
+    "band": "B3",
+    "feet": 690.0360892388451,
+    "lowerBound": false,
+    "evidence": "calculated_historical_gis",
+    "extentBasis": "historical_building",
+    "note": "Historic original-stadium polygon on BBL 2024910001, not the 2009 replacement. GIS demolition 2004 denotes an earlier geometry version; source geometry is used as a historical stadium envelope. Missing roof height is not set to zero.",
+    "source": "https://data.cityofnewyork.us/resource/ipkp-snf6.json?%24where=within_circle%28the_geom%2C40.8267%2C-73.928%2C350%29&%24limit=2000"
+  },
+  "23": {
+    "band": "B3",
+    "feet": 558.1584484417839,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_site_boundary",
+    "note": "LPC LP-1887 explicitly designates Bronx Block 5914 Lot 315 as the Campagna estate landmark site. Use that matched site envelope; this is the surviving designated estate, not every historically owned parcel.",
+    "source": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Digital_Tax_Map_VIEW/FeatureServer/5/query?where=BBL%3D%272059140315%27&outFields=BBL%2CLOT_NOTE%2CCONDO_FLAG&outSR=2263&returnGeometry=true&f=json"
+  },
+  "24": {
+    "band": "B5",
+    "feet": 7131.999999999999,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "Whole bridge structural extent, not the length of the replaced deck alone.",
+    "source": "https://www.mta.info/document/16641#page=88"
+  },
+  "25": {
+    "band": "B4",
+    "feet": 1257.9476747169963,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_site_boundary",
+    "note": "Whole matched Mott Haven Educational Campus parcel BBL 2024430078, including its open campus grounds. The school building alone is a smaller component; this reference site is not the floor area.",
+    "source": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Digital_Tax_Map_VIEW/FeatureServer/5/query?where=BBL%3D%272024430078%27&outFields=BBL%2CLOT_NOTE%2CCONDO_FLAG&outSR=2263&returnGeometry=true&f=json"
+  },
+  "26": {
+    "band": "B3",
+    "feet": 570,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "Use prime contractor’s 570 ft completed bridge structure. The 950 ft project description includes different approach/work limits; it is not substituted for structure length.",
+    "source": "https://www.tutorperini.com/projects/bridges-roads/city-island-bridge-replacement/"
+  },
+  "27": {
+    "band": "B3",
+    "feet": 516.0178011035517,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_combined_host",
+    "note": "Whole associated campus-center complex. Fordham describes the project as combining old McGinley, Lombardi and Rose Hill Gym with an addition; use their combined reference envelope rather than the 450 ft perimeter quantity as building length. Later completion does not change credited construction year.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=within_circle%28the_geom%2C40.8627%2C-73.884234%2C170%29&%24limit=1000"
+  },
+  "28": {
+    "band": "B2",
+    "feet": 236.99191832160045,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_site_boundary",
+    "note": "Whole Our Lady of Mount Carmel society/grotto site, BBL 5029740062. Under the same whole-host rule, the main grotto, St. Anthony chapel addition and crucifix restoration share a site-scale reference; their different contributions are preserved. This is not a measured dimension of the individual shrine or crucifix.",
+    "source": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Digital_Tax_Map_VIEW/FeatureServer/5/query?where=BBL%3D%275029740062%27&outFields=BBL%2CLOT_NOTE%2CCONDO_FLAG&outSR=2263&returnGeometry=true&f=json"
+  },
+  "30": {
+    "band": "B3",
+    "feet": 280.7808398950131,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D5151735&%24limit=30"
+  },
+  "32": {
+    "band": "B5",
+    "feet": 47520,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "Use the documented 9-mile NYC masonry conduit section from Gatehouse No. 1 to the Manhattan gatehouse, excluding the full 33-mile upstate system. Both lengths fall in B5.",
+    "source": "https://www.nyc.gov/assets/nyw/downloads/pdf/bond-statements/NYW-2000-B.pdf#page=50"
+  },
+  "33": {
+    "band": "B3",
+    "feet": 292.6509186351706,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1000042&%24limit=30"
+  },
+  "34": {
+    "band": "B3",
+    "feet": 390.31824146981626,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1034194&%24limit=20"
+  },
+  "35": {
+    "band": "B2",
+    "feet": 102.35,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1059496&%24limit=30"
+  },
+  "36": {
+    "band": "B4",
+    "feet": 1825.9999999999998,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "Use the 1,826 ft integrated Promenade/BQE waterfront section, not the complete BQE route.",
+    "source": "https://www.tclf.org/brooklyn-heights-promenade"
+  },
+  "37": {
+    "band": "B4",
+    "feet": 1355.2274288388542,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_combined_host",
+    "note": "Whole Linden Plaza development, including the five high-rise buildings and associated low-rise units on BBL 3042710001 plus 3042710005. NY court record confirms 671–765 Lincoln Avenue and 750–792 Eldert Lane. The single 675 Lincoln Avenue parcel alone was incomplete.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=within_circle%28the_geom%2C40.6676%2C-73.8658%2C550%29&%24limit=3000"
+  },
+  "38": {
+    "band": "B3",
+    "feet": 329.1929133858267,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D3394175&%24limit=30"
+  },
+  "39": {
+    "band": "B5",
+    "feet": 13200,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "Contractor's full replacement corridor, not the length of every Belt Parkway bridge. Includes bridges and associated roadway.",
+    "source": "https://posillicoinc.com/project/replacement-of-belt-parkway-bridges/"
+  },
+  "40": {
+    "band": "B3",
+    "feet": 264.4356955380577,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole LeFrak Center host-building envelope, rather than only the 230 ft canopy. Outdoor landscape/rink extent is not independently surveyed; the building dimension is a documented reference extent.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D3391508&%24limit=30"
+  },
+  "41": {
+    "band": "B1",
+    "feet": 13.499999999999998,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "NYC Parks monument catalogue. Combined height is calculated from stacked component dimensions; any separately unmeasured foundation is excluded.",
+    "source": "https://data.cityofnewyork.us/resource/6rrm-vxj9.json?%24where=number%3D%271339%27"
+  },
+  "42": {
+    "band": "B1",
+    "feet": 14.083333333333334,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "NYC Parks monument catalogue. Combined height is calculated from stacked component dimensions; any separately unmeasured foundation is excluded.",
+    "source": "https://data.cityofnewyork.us/resource/6rrm-vxj9.json?%24where=number%3D%271360%27"
+  },
+  "43": {
+    "band": "B3",
+    "feet": 500.007224798967,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "matched_historic_district_boundary",
+    "note": "Use all 46 houses on both sides of 222nd Street. LPC-defined project bounds are 115th Road to 116th Avenue; one geocoder-selected house is rejected.",
+    "source": "https://data.cityofnewyork.us/resource/skyk-mpzq.json?$limit=1000"
+  },
+  "44": {
+    "band": "B5",
+    "feet": 8764.8,
+    "lowerBound": true,
+    "evidence": "published_lower_bound",
+    "extentBasis": "documented_project_lower_bound",
+    "note": "Original record plan documents an 8,740 ft / 1.66-mile contract section. The larger original corridor is therefore at least one mile. B5 is resolved without substituting the later 4.3-mile widening corridor or inventing an exact complete original-route length.",
+    "source": "https://www.dot.ny.gov/main/business-center/designbuildproject48/repository/Record%20Plans_VWE%2048-02_BIN%201055620_To_1055660%5B1%5D.pdf#page=1"
+  },
+  "45": {
+    "band": "B3",
+    "feet": 784.5538057742782,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey. The Family is a documented installation at this host school; artwork dimensions are not claimed.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D4303773&%24limit=30"
+  },
+  "46": {
+    "band": "B1",
+    "feet": 27.16535433070866,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "740 East 215 Street, narrow freestanding chapel footprint. Lehman College’s description of its small Gothic frontage matches this structure; broad residential lot and neighboring house are excluded. GIS year is not treated as its exact historical date.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D2057862&%24limit=30"
+  },
+  "47": {
+    "band": "B2",
+    "feet": 119.53740157480316,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "1739 Unionport Road church. Historic Districts Council identifies the surviving Romanesque Revival church as DePace’s 1925–27 work; GIS construction-year 1964 is inconsistent metadata and is not adopted as the historical date.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D2042960&%24limit=30"
+  },
+  "48": {
+    "band": "B4",
+    "feet": 4500,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "Use Parks’ 1947 account of the original 4,500 ft promenade. The later 1,200 ft extension is excluded; alternative approximate mile-long account is also B5.",
+    "source": "https://www.nyc.gov/html/records/pdf/govpub/42041947_press_releases.pdf#page=40"
+  },
+  "49": {
+    "band": "B4",
+    "feet": 2896.878729259105,
+    "lowerBound": false,
+    "evidence": "calculated_reference_gis",
+    "extentBasis": "reference_development_boundary",
+    "note": "Whole Parkchester planned community as bounded by its special community-preservation district. Not the wider neighborhood and not a square root of its acreage. Reference boundary geometry; historical landscape contract limits are not independently surveyed.",
+    "source": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/ArcGIS/rest/services/nysp/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&returnGeometry=true&f=json"
+  },
+  "50": {
+    "band": "B3",
+    "feet": 754.1090835022513,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_site_boundary",
+    "note": "Matched River Park Towers development parcel, BBL 2028820229, containing the residential towers and linked podium structures. Whole development site, not one tower.",
+    "source": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Digital_Tax_Map_VIEW/FeatureServer/5/query?where=BBL%3D%272028820229%27&outFields=BBL%2CLOT_NOTE%2CCONDO_FLAG&outSR=2263&returnGeometry=true&f=json"
+  },
+  "52": {
+    "band": "B2",
+    "feet": 110.64960629921259,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole connected museum/library host at 338 Lighthouse Avenue. The 1945 library and 1947 museum are distinct credited phases sharing this host reference envelope; this is not a claim that their individual phase footprints are identical.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D5095332&%24limit=30"
+  },
+  "53": {
+    "band": "B2",
+    "feet": 196.43372703412072,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D5000063&%24limit=30"
+  },
+  "54": {
+    "band": "B3",
+    "feet": 694.9369837572415,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://a841-dotweb01.nyc.gov/arcgis/rest/services/GAZETTEER/NYCHA_Developments/MapServer/0/query?where=DEVELOPMEN%3D%27WEST+BRIGHTON+I%27&outFields=%2A&f=json&outSR=2263&returnGeometry=true"
+  },
+  "55": {
+    "band": "B3",
+    "feet": 665.029527559055,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey. Nivola school installations are credited separately from the host-school size.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D5082634&%24limit=30"
+  },
+  "56": {
+    "band": "B2",
+    "feet": 223.24146981627294,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Use the main Kathleen Grimm school building on the verified school parcel, not the geocoder-selected smaller site structure.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D5169809"
+  },
+  "57": {
+    "band": "B5",
+    "feet": 6016,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "Published NYC DOT whole-crossing length.",
+    "source": "https://www.nyc.gov/html/dot/html/infrastructure/brooklyn-bridge.shtml"
+  },
+  "58": {
+    "band": "B1",
+    "feet": 35.50524934383202,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D5043850&%24limit=30"
+  },
+  "59": {
+    "band": "B1",
+    "feet": 20.6666667,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "20 ft 8 in overall height; includes the pedestal.",
+    "source": "https://nycgovparks.org/parks/washington-square-park/monuments/571"
+  },
+  "60": {
+    "band": "B1",
+    "feet": 85,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "historical_shaft_depth",
+    "note": "FHWA historical account documents 85 ft; contemporary quotation rounds the shaft to 90 ft. Both imply B2. Later completed tunnel length is excluded.",
+    "source": "https://www.fhwa.dot.gov/highwayhistory/stone_ny.cfm"
+  },
+  "62": {
+    "band": "B2",
+    "feet": 123.95341207349081,
+    "lowerBound": false,
+    "evidence": "calculated_historical_gis",
+    "extentBasis": "historical_building",
+    "note": "Historic church footprint demolished in 2017, BIN 3038661. The current 2022 replacement is rejected.",
+    "source": "https://data.cityofnewyork.us/resource/ipkp-snf6.json?%24where=within_circle%28the_geom%2C40.675484%2C-73.906589%2C350%29&%24limit=2000"
+  },
+  "63": {
+    "band": "B5",
+    "feet": 13000,
+    "lowerBound": true,
+    "evidence": "published_lower_bound",
+    "extentBasis": "documented_project_lower_bound",
+    "note": "Amtrak engineering presentation recorded in FRA minutes describes each East River tunnel as 13,000 ft. One associated tunnel alone establishes B5 for the broader New York Terminal river-tunnel project; four parallel tubes are not added together.",
+    "source": "https://downloads.regulations.gov/FRA-2011-0027-0008/attachment_1.pdf#page=24"
+  },
+  "64": {
+    "band": "B1",
+    "feet": 52.66666666666667,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "NYC Parks monument catalogue. Whole monument or principal architectural envelope; not the surrounding park.",
+    "source": "https://data.cityofnewyork.us/resource/6rrm-vxj9.json?%24where=number%3D%271408%27"
+  },
+  "65": {
+    "band": "B1",
+    "feet": 66,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "Both the terrace and central monument are measured. Define which envelope is intended for the label.",
+    "source": "https://riversideparknyc.org/parks/firemens-memorial/"
+  },
+  "66": {
+    "band": "B1",
+    "feet": 74,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "NYC Parks monument catalogue. Whole monument or principal architectural envelope; not the surrounding park.",
+    "source": "https://data.cityofnewyork.us/resource/6rrm-vxj9.json?%24where=number%3D%27966%27"
+  },
+  "68": {
+    "band": "B2",
+    "feet": 112.48687664041995,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D3330679&%24limit=30"
+  },
+  "69": {
+    "band": "B1",
+    "feet": 72.52296587926509,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D2012220&%24limit=30"
+  },
+  "70": {
+    "band": "B2",
+    "feet": 163.55,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1048105&%24limit=30"
+  },
+  "71": {
+    "band": "B1",
+    "feet": 93.76640419947506,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1041151&%24limit=30"
+  },
+  "72": {
+    "band": "B1",
+    "feet": 94.07,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1034022&%24limit=30"
+  },
+  "73": {
+    "band": "B2",
+    "feet": 153.18,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1056551&%24limit=30"
+  },
+  "74": {
+    "band": "B1",
+    "feet": 96.41076115485563,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1061692&%24limit=30"
+  },
+  "75": {
+    "band": "B2",
+    "feet": 152.02,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1057216&%24limit=30"
+  },
+  "76": {
+    "band": "B2",
+    "feet": 165.9,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1030835&%24limit=30"
+  },
+  "77": {
+    "band": "B2",
+    "feet": 155.85,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1033927&%24limit=30"
+  },
+  "78": {
+    "band": "B2",
+    "feet": 161.47711635,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1009252&%24limit=30"
+  },
+  "79": {
+    "band": "B2",
+    "feet": 149.1,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1033129&%24limit=30"
+  },
+  "80": {
+    "band": "B2",
+    "feet": 150.85,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1057182&%24limit=30"
+  },
+  "81": {
+    "band": "B1",
+    "feet": 93.30708661417323,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1029894&%24limit=30"
+  },
+  "82": {
+    "band": "B2",
+    "feet": 203.0544619422572,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1030112&%24limit=30"
+  },
+  "83": {
+    "band": "B2",
+    "feet": 161.46,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1030390&%24limit=30"
+  },
+  "84": {
+    "band": "B2",
+    "feet": 187.31955380577426,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1057372&%24limit=30"
+  },
+  "85": {
+    "band": "B2",
+    "feet": 153.81,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1057060&%24limit=30"
+  },
+  "86": {
+    "band": "B2",
+    "feet": 162.59,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1057181&%24limit=30"
+  },
+  "87": {
+    "band": "B1",
+    "feet": 9.833333333333334,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "NYC Parks monument catalogue. Combined height is calculated from stacked component dimensions; any separately unmeasured foundation is excluded.",
+    "source": "https://data.cityofnewyork.us/resource/6rrm-vxj9.json?%24where=number%3D%27300%27"
+  },
+  "88": {
+    "band": "B1",
+    "feet": 42.89370078740157,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D5014620&%24limit=30"
+  },
+  "89": {
+    "band": "B2",
+    "feet": 163.6220472440945,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Correct Brooklyn Terminal Theater host at 47–49 Fourth Avenue. Manhattan geocoder result is rejected. Present host is described by the cited building history as a reused theater; GIS construction year is approximate metadata.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=within_circle%28the_geom%2C40.682755%2C-73.978804%2C170%29&%24limit=1000"
+  },
+  "90": {
+    "band": "B2",
+    "feet": 188.96,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1047075&%24limit=30"
+  },
+  "91": {
+    "band": "B2",
+    "feet": 161.01706036745406,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1057127&%24limit=30"
+  },
+  "92": {
+    "band": "B2",
+    "feet": 162.55,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1057146&%24limit=30"
+  },
+  "93": {
+    "band": "B2",
+    "feet": 151.94,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1057259&%24limit=30"
+  },
+  "94": {
+    "band": "B2",
+    "feet": 150.78,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1033937&%24limit=30"
+  },
+  "95": {
+    "band": "B2",
+    "feet": 162.1,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1034050&%24limit=30"
+  },
+  "96": {
+    "band": "B2",
+    "feet": 152.24,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1056393&%24limit=30"
+  },
+  "97": {
+    "band": "B2",
+    "feet": 155.94,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1056468&%24limit=30"
+  },
+  "98": {
+    "band": "B2",
+    "feet": 173.96071476,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1046650&%24limit=30"
+  },
+  "99": {
+    "band": "B1",
+    "feet": 20,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "NYC Parks monument catalogue. Whole monument or principal architectural envelope; not the surrounding park.",
+    "source": "https://data.cityofnewyork.us/resource/6rrm-vxj9.json?%24where=number%3D%2759%27"
+  },
+  "100": {
+    "band": "B2",
+    "feet": 168.08,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D3024625&%24limit=30"
+  },
+  "101": {
+    "band": "B2",
+    "feet": 203.30708661417324,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1042841&%24limit=30"
+  },
+  "102": {
+    "band": "B2",
+    "feet": 167.22,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1046607&%24limit=30"
+  },
+  "103": {
+    "band": "B2",
+    "feet": 200.84,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D3024627&%24limit=30"
+  },
+  "104": {
+    "band": "B2",
+    "feet": 201.85,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1041195&%24limit=30"
+  },
+  "105": {
+    "band": "B2",
+    "feet": 167.27,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1041322&%24limit=30"
+  },
+  "106": {
+    "band": "B2",
+    "feet": 161.94,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1030359&%24limit=30"
+  },
+  "107": {
+    "band": "B2",
+    "feet": 165.47,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1047438&%24limit=30"
+  },
+  "108": {
+    "band": "B2",
+    "feet": 198.23,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1041816&%24limit=30"
+  },
+  "109": {
+    "band": "B2",
+    "feet": 166.84,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_combined_host",
+    "note": "Combined 360 Central Park West apartment building and adjoining Scotch Presbyterian Church at 354 Central Park West, as named in the project. Neither component alone substitutes for the combined host.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=within_circle%28the_geom%2C40.791329%2C-73.965225%2C350%29&%24limit=2000"
+  },
+  "110": {
+    "band": "B2",
+    "feet": 137,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1087937&%24limit=30"
+  },
+  "111": {
+    "band": "B2",
+    "feet": 105.35164432999998,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1028233&%24limit=30"
+  },
+  "112": {
+    "band": "B3",
+    "feet": 267.89,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1041332&%24limit=30"
+  },
+  "113": {
+    "band": "B2",
+    "feet": 197.44,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1028243&%24limit=30"
+  },
+  "114": {
+    "band": "B2",
+    "feet": 201.88,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1047926&%24limit=30"
+  },
+  "115": {
+    "band": "B3",
+    "feet": 266.74,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1041363&%24limit=30"
+  },
+  "116": {
+    "band": "B3",
+    "feet": 287.63,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1041464&%24limit=30"
+  },
+  "117": {
+    "band": "B3",
+    "feet": 291.17,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1041503&%24limit=30"
+  },
+  "118": {
+    "band": "B2",
+    "feet": 240.24,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1046974&%24limit=30"
+  },
+  "119": {
+    "band": "B2",
+    "feet": 231.13,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1046827&%24limit=30"
+  },
+  "120": {
+    "band": "B2",
+    "feet": 229.79,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1041068&%24limit=30"
+  },
+  "121": {
+    "band": "B5",
+    "feet": 9820.165615515678,
+    "lowerBound": true,
+    "evidence": "calculated_reference_lower_bound",
+    "extentBasis": "bridge_system_geographic_lower_bound",
+    "note": "Whole branching RFK/Triborough bridge system. The separation between approach locations alone exceeds one mile, establishing B5 without summing three unrelated crossings and all ramp lengths.",
+    "source": "https://www.mta.info/document/1781#page=1"
+  },
+  "122": {
+    "band": "B3",
+    "feet": 511.42,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole original International Building host with its Fifth Avenue lower wings/entrances, not 1221 Avenue of the Americas. Lentelli reliefs and Piccirilli glass relief remain the credited architectural contributions, not construction of the entire host.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=within_circle%28the_geom%2C40.759119%2C-73.97755%2C170%29&%24limit=1000"
+  },
+  "123": {
+    "band": "B2",
+    "feet": 221.82,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1041455&%24limit=30"
+  },
+  "124": {
+    "band": "B2",
+    "feet": 225.20999999999998,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1041814&%24limit=30"
+  },
+  "125": {
+    "band": "B4",
+    "feet": 1796.567450433478,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://a841-dotweb01.nyc.gov/arcgis/rest/services/GAZETTEER/NYCHA_Developments/MapServer/0/query?where=DEVELOPMEN%3D%27WILLIAMSBURG%27&outFields=%2A&f=json&outSR=2263&returnGeometry=true"
+  },
+  "126": {
+    "band": "B2",
+    "feet": 154,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1076286&%24limit=30"
+  },
+  "127": {
+    "band": "B1",
+    "feet": 91.8766404199475,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1043035&%24limit=30"
+  },
+  "128": {
+    "band": "B2",
+    "feet": 215.22,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1041159&%24limit=30"
+  },
+  "129": {
+    "band": "B2",
+    "feet": 147.8740157480315,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D4443152&%24limit=30"
+  },
+  "130": {
+    "band": "B3",
+    "feet": 889.7102531706131,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27TODT+HILL%27"
+  },
+  "131": {
+    "band": "B1",
+    "feet": 71.61745406824147,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D3142258&%24limit=30"
+  },
+  "132": {
+    "band": "B1",
+    "feet": 75,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "Use LongHouse Reserve’s 75 ft description of the original Olivetti relief. Harvard’s 70 ft installed length is retained separately; both are B1.",
+    "source": "https://longhouse.org/pages/costantino-nivola"
+  },
+  "133": {
+    "band": "B2",
+    "feet": 218.29068241469815,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D2046491&%24limit=30"
+  },
+  "135": {
+    "band": "B1",
+    "feet": 80.53477690288713,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Same address/host office building as the documented 1960 Cavaglieri work. A 1925 host date can predate the credited alteration; it does not by itself establish a replacement. Current reference envelope only, not an as-built 1960 survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1025143&%24limit=30"
+  },
+  "136": {
+    "band": "B3",
+    "feet": 808.0708661417323,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "Specialist building record gives architectural height, excluding antennae/signage. A wrong geocoder fallback to Park Avenue South was rejected.",
+    "source": "https://www.skyscrapercenter.com/building/metlife-building/909"
+  },
+  "137": {
+    "band": "B3",
+    "feet": 340,
+    "lowerBound": false,
+    "evidence": "measured_scaled_plan",
+    "extentBasis": "official_scaled_site_plan",
+    "note": "Approximately 340 ft, measured from the official FEIS plan using its printed 400 ft scale bar. This is a measured site-plan reference and replaces the provisional visual classification. It does not substitute event floor area or the staircase width for full plaza length.",
+    "source": "https://www.nyc.gov/assets/planning/download/pdf/applicants/env-review/fordham_lincoln/07_feis.pdf#page=2"
+  },
+  "138": {
+    "band": "B4",
+    "feet": 1678.1982757563449,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27RICHMOND+TERRACE%27"
+  },
+  "140": {
+    "band": "B3",
+    "feet": 766.2168513746318,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://a841-dotweb01.nyc.gov/arcgis/rest/services/GAZETTEER/NYCHA_Developments/MapServer/0/query?where=DEVELOPMEN%3D%27WEST+BRIGHTON+II%27&outFields=%2A&f=json&outSR=2263&returnGeometry=true"
+  },
+  "141": {
+    "band": "B2",
+    "feet": 238.4711286089239,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1008774&%24limit=30"
+  },
+  "142": {
+    "band": "B2",
+    "feet": 228.24803149606296,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D3246002&%24limit=20"
+  },
+  "143": {
+    "band": "B2",
+    "feet": 177.02445621,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1082668&%24limit=30"
+  },
+  "144": {
+    "band": "B3",
+    "feet": 453.4317585301837,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey. Nivola sculptures are credited separately from the host-school size.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D3034356&%24limit=30"
+  },
+  "145": {
+    "band": "B1",
+    "feet": 78.81561679790026,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D2047232&%24limit=30"
+  },
+  "146": {
+    "band": "B2",
+    "feet": 107.99999999999999,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_historic_tower_reference",
+    "note": "Cornell/Roosevelt Island FEIS distinguishes the 108 ft historic tower from the 125 ft modern wings. Size the preserved tower, not the full later residential redevelopment. Published restoration-era host reference.",
+    "source": "https://ricc.info/docs/FEIS/12DME004M_FEIS_08_Visual.pdf#page=20"
+  },
+  "147": {
+    "band": "B4",
+    "feet": 1368,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "Historical tower measurements, not dimensions of the rebuilt World Trade Center. Excludes later antenna.",
+    "source": "https://www.govinfo.gov/content/pkg/GOVPUB-C13-f7122d930eede23691ffc0b486548fd0/pdf/GOVPUB-C13-f7122d930eede23691ffc0b486548fd0.pdf#page=55"
+  },
+  "148": {
+    "band": "B1",
+    "feet": 62.91994750656168,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey. Address and LPC description identify the surviving Blackwell House. GIS year 1975 is not accepted as its original construction year.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1083198&%24limit=30"
+  },
+  "149": {
+    "band": "B4",
+    "feet": 2058.283120698467,
+    "lowerBound": false,
+    "evidence": "calculated_authoritative_site_gis",
+    "extentBasis": "matched_current_plant_roof_site",
+    "note": "Replace the unscaled diagram estimate with the NYS Parks boundary for Denny Farrell Riverbank: approximately 2,058 ft by 718 ft. DEP identifies the North River plant beneath this park, and the roughly 718 ft transverse GIS extent agrees with the published roughly 700 ft foundation extension. The approximately 5,274 ft waterfront tax parcel is rejected.",
+    "source": "https://services.arcgis.com/1xFZPtKn1wKC6POA/arcgis/rest/services/NY_State_Park_Properties/FeatureServer/0/query?where=UPPER%28Facility_Name%29+LIKE+%27%25RIVERBANK%25%27&outFields=%2A&outSR=4326&returnGeometry=true&f=json"
+  },
+  "150": {
+    "band": "B2",
+    "feet": 132.44422572178476,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1083200&%24limit=30"
+  },
+  "151": {
+    "band": "B3",
+    "feet": 711.4900432190472,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_site_boundary",
+    "note": "Matched Confucius Plaza development parcel BBL 1002890001; long side of site boundary exceeds main tower height and governs whole-site scale.",
+    "source": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Digital_Tax_Map_VIEW/FeatureServer/5/query?where=BBL%3D%271002890001%27&outFields=BBL%2CLOT_NOTE%2CCONDO_FLAG&outSR=2263&returnGeometry=true&f=json"
+  },
+  "152": {
+    "band": "B1",
+    "feet": 99.00590551181102,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole Belmont Library host, consistent with the companion Bishop Pernicone entry and other school/library installations. Mother Italia sculpture remains the actual credited work.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D2012129&%24limit=30"
+  },
+  "153": {
+    "band": "B2",
+    "feet": 190.66601049868765,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D3334961&%24limit=30"
+  },
+  "154": {
+    "band": "B3",
+    "feet": 589,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1034537&%24limit=30"
+  },
+  "155": {
+    "band": "B1",
+    "feet": 73.00524934383202,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D4081481&%24limit=30"
+  },
+  "156": {
+    "band": "B3",
+    "feet": 516.24,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1001650&%24limit=30"
+  },
+  "157": {
+    "band": "B3",
+    "feet": 608.5826771653543,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D3319747&%24limit=30"
+  },
+  "158": {
+    "band": "B2",
+    "feet": 247,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "DCLA's dimensions for the 1991 integrated installation/reconstructed pier. Does not use dimensions of its proposed future replacement.",
+    "source": "https://www.nyc.gov/site/dclapercentforart/projects/projects-detail.page?recordID=28"
+  },
+  "160": {
+    "band": "B2",
+    "feet": 177.1522309711286,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D4464056&%24limit=30"
+  },
+  "161": {
+    "band": "B2",
+    "feet": 210.22965879265092,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey. Courtyard artwork remains the credited work; scale describes the associated school.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D2099356&%24limit=30"
+  },
+  "162": {
+    "band": "B5",
+    "feet": 7307.999999999999,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "NYC DOT whole-project bridge dimension; not the size of Yonkers' roadway contract alone.",
+    "source": "https://www.nyc.gov/html/dot/html/infrastructure/williamsburg-bridge.shtml"
+  },
+  "163": {
+    "band": "B2",
+    "feet": 158.79566922,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1005709&%24limit=30"
+  },
+  "164": {
+    "band": "B3",
+    "feet": 316.8799212598425,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1087939&%24limit=30"
+  },
+  "165": {
+    "band": "B3",
+    "feet": 298.9501312335958,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D2124548&%24limit=30"
+  },
+  "166": {
+    "band": "B5",
+    "feet": 7920,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "Whole associated No. 7 extension, 1.5 miles. The contributor’s station/ventilation package remains the credited work, not construction of every segment.",
+    "source": "https://www.nyc.gov/html/om/html/2007b/pr437-07.html"
+  },
+  "167": {
+    "band": "B3",
+    "feet": 293.1003937007874,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D4447233&%24limit=30"
+  },
+  "168": {
+    "band": "B4",
+    "feet": 1775.9999999999998,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "Architect-documented full building height, including spire. GIS roof-height candidate is a different convention. Whole project scale does not imply the contributor built the whole tower.",
+    "source": "https://www.som.com/projects/one-world-trade-center/"
+  },
+  "169": {
+    "band": "B4",
+    "feet": 2072.307151036251,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_plant_site_boundary",
+    "note": "Whole 26th Ward treatment plant at 12266 Flatlands Avenue, verified from official agency address. Reject original representative anchor and drainage/service area. This describes plant-site size, not just the upgrade package.",
+    "source": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Digital_Tax_Map_VIEW/FeatureServer/5/query?where=BBL%3D%273044400001%27&outFields=BBL%2CLOT_NOTE&outSR=2263&returnGeometry=true&f=json"
+  },
+  "170": {
+    "band": "B5",
+    "feet": 5280,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "Contractor describes approximately one mile of new widened approach roadway in this interchange project. Use that defined roadway extent, not a sum of unrelated regional highways.",
+    "source": "https://posillicoinc.com/project/alexander-hamilton-highbridge-interchange/"
+  },
+  "171": {
+    "band": "B4",
+    "feet": 1401,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1090825&%24limit=30"
+  },
+  "172": {
+    "band": "B2",
+    "feet": 200.82677165354332,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1089905&%24limit=30"
+  },
+  "173": {
+    "band": "B2",
+    "feet": 217.8740157480315,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey. Scale describes the eventual 2021 completed school. Work year and inclusion remain unchanged.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D4617653&%24limit=30"
+  },
+  "174": {
+    "band": "B3",
+    "feet": 871.9999999999999,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "Use completed-project report’s approximately 872 ft barrier. Construction began in 2019 and final completion was 2021; scale describes final project extent, while timeline work year is unchanged.",
+    "source": "https://www.fultonmgpsite.com/pdfs/Construction%20Completion%20Final%20Report%20-%20Fulton%20Bulkhead%20Barrier%20Wall.pdf#page=6"
+  },
+  "175": {
+    "band": "B3",
+    "feet": 362.3589238845144,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D5170018&%24limit=30"
+  },
+  "176": {
+    "band": "B3",
+    "feet": 454.4914698162729,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D5172050&%24limit=30"
+  },
+  "177": {
+    "band": "B3",
+    "feet": 250.82020997375326,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey. Correct project is K667 at 76 Dinsmore Place, not similarly numbered schools elsewhere.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D3424693&%24limit=30"
+  },
+  "178": {
+    "band": "B2",
+    "feet": 202.26706036745406,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D2127331&%24limit=30"
+  },
+  "179": {
+    "band": "B2",
+    "feet": 120,
+    "lowerBound": false,
+    "evidence": "published_official_application",
+    "extentBasis": "permitted_completed_host_reference",
+    "note": "Replace the photograph-based band with the official 120 ft DOB permitted height for Abi Chelsea. The GIS footprint long side is approximately 89 ft; its old 19.85 ft roof entry is rejected as stale. Height is a permitted dimension, not an independently surveyed as-built elevation.",
+    "source": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27122085448%27&%24limit=100"
+  },
+  "180": {
+    "band": "B2",
+    "feet": 199.04199475065616,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D2116006&%24limit=30"
+  },
+  "181": {
+    "band": "B3",
+    "feet": 390.31824146981626,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey. Same Stephen A. Schwarzman Building host as the NYPL exterior entry; South Court/Wallach work remains specifically credited.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1034194&%24limit=30"
+  },
+  "182": {
+    "band": "B2",
+    "feet": 236.99191832160045,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_site_boundary",
+    "note": "Whole Our Lady of Mount Carmel society/grotto site, BBL 5029740062. Under the same whole-host rule, the main grotto, St. Anthony chapel addition and crucifix restoration share a site-scale reference; their different contributions are preserved. This is not a measured dimension of the individual shrine or crucifix.",
+    "source": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Digital_Tax_Map_VIEW/FeatureServer/5/query?where=BBL%3D%275029740062%27&outFields=BBL%2CLOT_NOTE%2CCONDO_FLAG&outSR=2263&returnGeometry=true&f=json"
+  },
+  "183": {
+    "band": "B2",
+    "feet": 236.99191832160045,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_site_boundary",
+    "note": "Whole Our Lady of Mount Carmel society/grotto site, BBL 5029740062. Under the same whole-host rule, the main grotto, St. Anthony chapel addition and crucifix restoration share a site-scale reference; their different contributions are preserved. This is not a measured dimension of the individual shrine or crucifix.",
+    "source": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Digital_Tax_Map_VIEW/FeatureServer/5/query?where=BBL%3D%275029740062%27&outFields=BBL%2CLOT_NOTE%2CCONDO_FLAG&outSR=2263&returnGeometry=true&f=json"
+  },
+  "184": {
+    "band": "B3",
+    "feet": 511.42,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole original International Building host with its Fifth Avenue lower wings/entrances, not 1221 Avenue of the Americas. Lentelli reliefs and Piccirilli glass relief remain the credited architectural contributions, not construction of the entire host.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=within_circle%28the_geom%2C40.759119%2C-73.97755%2C170%29&%24limit=1000"
+  },
+  "185": {
+    "band": "B1",
+    "feet": 99.00590551181102,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey. Bishop Pernicone sculpture remains the actual contribution, not construction of the entire library.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D2012129&%24limit=30"
+  },
+  "186": {
+    "band": "B2",
+    "feet": 110.64960629921259,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole connected museum/library host at 338 Lighthouse Avenue. The 1945 library and 1947 museum are distinct credited phases sharing this host reference envelope; this is not a claim that their individual phase footprints are identical.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D5095332&%24limit=30"
+  },
+  "187": {
+    "band": "B4",
+    "feet": 1191.868597837467,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://a841-dotweb01.nyc.gov/arcgis/rest/services/GAZETTEER/NYCHA_Developments/MapServer/0/query?where=DEVELOPMEN%3D%27EASTCHESTER+GARDENS%27&outFields=%2A&f=json&outSR=2263&returnGeometry=true"
+  },
+  "188": {
+    "band": "B4",
+    "feet": 1947.6362566799019,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27PELHAM+PARKWAY%27"
+  },
+  "189": {
+    "band": "B4",
+    "feet": 2417.3649364094454,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://a841-dotweb01.nyc.gov/arcgis/rest/services/GAZETTEER/NYCHA_Developments/MapServer/0/query?where=DEVELOPMEN%3D%27EDENWALD%27&outFields=%2A&f=json&outSR=2263&returnGeometry=true"
+  },
+  "190": {
+    "band": "B4",
+    "feet": 2041.3767398949415,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27THROGGS+NECK%27"
+  },
+  "191": {
+    "band": "B4",
+    "feet": 1400.4927376262312,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27SOUNDVIEW%27"
+  },
+  "192": {
+    "band": "B4",
+    "feet": 1635.2446301088405,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27CASTLE+HILL%27"
+  },
+  "193": {
+    "band": "B4",
+    "feet": 1028.9471002436935,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27MONROE%27"
+  },
+  "194": {
+    "band": "B4",
+    "feet": 1020.696443225766,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_site_boundary",
+    "note": "Current Baychester development parcel BBL 2049050360. Matches the 12-building development; historical contract boundary not independently surveyed.",
+    "source": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Digital_Tax_Map_VIEW/FeatureServer/5/query?where=BBL%3D%272049050360%27&outFields=BBL%2CLOT_NOTE%2CCONDO_FLAG&outSR=2263&returnGeometry=true&f=json"
+  },
+  "195": {
+    "band": "B4",
+    "feet": 1684.804662263504,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27PATTERSON%27"
+  },
+  "196": {
+    "band": "B4",
+    "feet": 1415.1446599211604,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27MILL+BROOK%27"
+  },
+  "197": {
+    "band": "B2",
+    "feet": 180.55193608416815,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27MILL+BROOK+EXTENSION%27"
+  },
+  "198": {
+    "band": "B3",
+    "feet": 531.0709115604158,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://a841-dotweb01.nyc.gov/arcgis/rest/services/GAZETTEER/NYCHA_Developments/MapServer/0/query?where=DEVELOPMEN%3D%27MOORE%27&outFields=%2A&f=json&outSR=2263&returnGeometry=true"
+  },
+  "199": {
+    "band": "B3",
+    "feet": 821.9433000617555,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27MORRIS+I%27"
+  },
+  "200": {
+    "band": "B3",
+    "feet": 828.1607775070821,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27MORRIS+II%27"
+  },
+  "202": {
+    "band": "B2",
+    "feet": 131.3024934383202,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D2129248&%24limit=30"
+  },
+  "203": {
+    "band": "B2",
+    "feet": 157.46062992125982,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D2129669&%24limit=30"
+  },
+  "204": {
+    "band": "B4",
+    "feet": 1580.8779804632734,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27NOSTRAND%27"
+  },
+  "205": {
+    "band": "B4",
+    "feet": 1286.8325690293143,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27GRAVESEND%27"
+  },
+  "206": {
+    "band": "B4",
+    "feet": 1589.6281302117666,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27MARLBORO%27"
+  },
+  "207": {
+    "band": "B3",
+    "feet": 619.7097509885086,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27HABER%27"
+  },
+  "208": {
+    "band": "B3",
+    "feet": 253.36417695530426,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_combined_host",
+    "note": "Whole associated school host including the addition/foundation phase, using only buildings on the verified school parcel. Original school size does not quantify the credited foundation/addition trade work. Eventual completed reference envelope; map work year unchanged.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=within_circle%28the_geom%2C40.591038%2C-73.951487%2C170%29&%24limit=1000"
+  },
+  "209": {
+    "band": "B4",
+    "feet": 1649.3970448106732,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27VAN+DYKE+I%27"
+  },
+  "210": {
+    "band": "B4",
+    "feet": 2039.913238584355,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27CYPRESS+HILLS%27"
+  },
+  "211": {
+    "band": "B4",
+    "feet": 1463.5386759052988,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27PINK%27"
+  },
+  "212": {
+    "band": "B3",
+    "feet": 949.1409703732004,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27TILDEN%27"
+  },
+  "213": {
+    "band": "B5",
+    "feet": 5280,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "NPS describes a mile-long park section. Approximate site length, not a survey of the exact 1937 landscape work boundary.",
+    "source": "https://parkplanning.nps.gov/showFile.cfm?projectID=16091&sfid=163753#page=97"
+  },
+  "214": {
+    "band": "B4",
+    "feet": 1071.0126582534942,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27HAMMEL%27"
+  },
+  "215": {
+    "band": "B4",
+    "feet": 1202.3898518964738,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27REDFERN%27"
+  },
+  "216": {
+    "band": "B3",
+    "feet": 980,
+    "lowerBound": false,
+    "evidence": "measured_scaled_engineering_plan",
+    "extentBasis": "dimensioned_engineering_site_plan",
+    "note": "Approximately 980 ft for the full remediation envelope, measured from the scaled and dimensioned C-07 engineering plan. This replaces the earlier inaccurate 840 ft visual estimate, which mistakenly used the 625.41 ft straight segment to calibrate a line that also included a curve. The 320 ft barrier length remains a component, not the whole site size.",
+    "source": "https://rockawayparkmgpsite.com/pdfs/C-07.pdf"
+  },
+  "218": {
+    "band": "B4",
+    "feet": 1401.194570861549,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27ASTORIA%27"
+  },
+  "219": {
+    "band": "B3",
+    "feet": 736.1328327719311,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27BLAND%27"
+  },
+  "220": {
+    "band": "B4",
+    "feet": 1089.2192488580629,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27BAISLEY+PARK%27"
+  },
+  "221": {
+    "band": "B3",
+    "feet": 426.1094975153977,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_combined_host",
+    "note": "Whole associated school host including the addition/foundation phase, using only buildings on the verified school parcel. Original school size does not quantify the credited foundation/addition trade work. Eventual completed reference envelope; map work year unchanged.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=within_circle%28the_geom%2C40.68501%2C-73.72922%2C170%29&%24limit=1000"
+  },
+  "222": {
+    "band": "B3",
+    "feet": 482.9027697457441,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_combined_host",
+    "note": "Whole associated school host including the addition/foundation phase, using only buildings on the verified school parcel. Original school size does not quantify the credited foundation/addition trade work. Eventual completed reference envelope; map work year unchanged. Annex roof height is missing in GIS; footprint dimension remains available. No height is inferred by multiplying floors.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=within_circle%28the_geom%2C40.755996%2C-73.855969%2C170%29&%24limit=1000"
+  },
+  "223": {
+    "band": "B2",
+    "feet": 223.32349081364828,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D4607475&%24limit=30"
+  },
+  "224": {
+    "band": "B4",
+    "feet": 1131.3398737196146,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_development_boundary",
+    "note": "Whole named development boundary, including intervening open space; current GIS is not proof of the original landscape contract boundary.",
+    "source": "https://data.cityofnewyork.us/resource/phvi-damg.json?%24where=developmen%3D%27MARINER%27%27S+HARBOR%27"
+  },
+  "225": {
+    "band": "B3",
+    "feet": 267.41141732283467,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey. Scale describes the eventual 2022 completed building at 357 Targee Street, not its interim 2020 construction state.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D5170701&%24limit=30"
+  },
+  "227": {
+    "band": "B3",
+    "feet": 448.4350393700787,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1081022&%24limit=30"
+  },
+  "228": {
+    "band": "B2",
+    "feet": 135.33136482939634,
+    "lowerBound": false,
+    "evidence": "calculated_current_gis",
+    "extentBasis": "current_host_building",
+    "note": "Whole associated host-building envelope; describes the building, not the quantity of the contributor’s trade work. Current geometry is a reference envelope, not an independently verified historical survey.",
+    "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin%3D1086181&%24limit=30"
+  },
+  "229": {
+    "band": "B2",
+    "feet": 178,
+    "lowerBound": false,
+    "evidence": "published",
+    "extentBasis": "published_project_dimension",
+    "note": "Use architect SOM’s published 178 ft building height rather than a GIS roof endpoint. Both measurements fall in B2.",
+    "source": "https://www.som.com/projects/university-center-the-new-school/"
+  },
+  "231": {
+    "band": "B1",
+    "feet": 20,
+    "lowerBound": false,
+    "evidence": "published_institutional_catalogue",
+    "extentBasis": "published_artwork_length",
+    "note": "Replace the visual band with the institutionally published 20 ft installed length. The source explicitly describes both named Times Square mosaics as twenty-foot installations, so this is not a dimension borrowed from an unidentified companion image.",
+    "source": "https://thejohnsoncollection.org/artist/jack-beal/"
+  }
+}

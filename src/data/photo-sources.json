@@ -1,0 +1,1901 @@
+{
+  "1": {
+    "source": "https://www.loc.gov/item/2016808162/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "vis-93671eecbc9a7d6b99c1",
+    "credit": "Detroit Publishing Co. · Library of Congress",
+    "license": null,
+    "licenseUrl": null
+  },
+  "2": {
+    "source": "https://www.loc.gov/pictures/item/00650325/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "vis-d214e426a44fb6df650a",
+    "credit": "Irving Underhill · Library of Congress",
+    "license": null,
+    "licenseUrl": null
+  },
+  "3": {
+    "source": "https://jhsnnj.org/sites/default/files/2025-05/gw-bridge-october-1931.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-3",
+    "credit": "Jewish Historical Society of North Jersey",
+    "license": null,
+    "licenseUrl": null
+  },
+  "4": {
+    "source": "https://commons.wikimedia.org/wiki/File:Riverside_Church_007.JPG",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "word-cloud-reference-4",
+    "credit": "Wikimedia Commons image record"
+  },
+  "5": {
+    "source": "https://photoeverywhere.co.uk/west/usa/slides/empires_state01258.htm",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "word-cloud-reference-5",
+    "credit": "PhotoEverywhere"
+  },
+  "6": {
+    "source": "https://images.csmonitor.com/csmarchives/2010/02/0214-LTINO-ART-CULTURE-MUSEUM.jpg?alias=standard_1200x800",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-6",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "7": {
+    "source": "https://commons.wikimedia.org/wiki/File:The_Shed_-_Complete_(48206488176).jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-7",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "8": {
+    "source": "https://www.brooklynmuseum.org/about",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-8",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "9": {
+    "source": "https://commons.wikimedia.org/wiki/File:Allegorical_Figure_of_Brooklyn%2C_from_the_Manhattan_Bridge%2C_NYC_-_Daniel_Chester_French_-_Brooklyn_Museum_-_DSC08223.JPG",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-9",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "10": {
+    "source": "https://michaelminn.net/newyork/parks/brooklyn-botanical-garden/conservatory/index.html",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-10",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "11": {
+    "source": "https://commons.wikimedia.org/wiki/File:Newtown_Creek_Wastewater_Treatment_Plant_-_digester_eggs_-_Greenpoint,_Brooklyn,_New_York.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-11",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "12": {
+    "source": "https://www.stevenholl.com/projects/pratt-institute-higgins-hall-insertion/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-12",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "13": {
+    "source": "https://civetta.com/work-1/barclays-arena-nyc-transit-improvements",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-13",
+    "credit": "John Civetta & Sons",
+    "license": null,
+    "licenseUrl": null
+  },
+  "14": {
+    "source": "https://www.flickr.com/photos/mtaphotos/16913181859",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-14",
+    "credit": "Metropolitan Transportation Authority",
+    "license": null,
+    "licenseUrl": null
+  },
+  "15": {
+    "source": "https://www.nps.gov/articles/000/images/Figure-11-Map-Before_After.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-15",
+    "credit": "National Park Service article / Architectural Conservation Laboratory",
+    "license": null,
+    "licenseUrl": null
+  },
+  "16": {
+    "source": "https://commons.wikimedia.org/wiki/File:JFK_Airport_-_USGS_8_April_1994.jpg",
+    "kind": "Aerial photograph",
+    "siteOnly": true,
+    "assetId": "word-cloud-reference-16",
+    "credit": "U.S. Geological Survey"
+  },
+  "17": {
+    "source": "https://maps.nyc.gov/tiles/#aerial-photography-tile-layers-xyz",
+    "kind": "Aerial photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-17",
+    "credit": "NYC Office of Technology & Innovation",
+    "license": null,
+    "licenseUrl": null
+  },
+  "18": {
+    "source": "https://commons.wikimedia.org/wiki/File:Bridgemarket_tile_ceiling_jeh.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "vis-6e0fa67f862de83cc6cf",
+    "credit": "Jim.henderson · Wikimedia Commons",
+    "license": null,
+    "licenseUrl": null
+  },
+  "19": {
+    "source": "https://content.mlb.com/documents/9/1/8/313006918/New_York_Mets_Media_Guide.pdf#page=386",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "word-cloud-reference-19",
+    "credit": "New York Mets media guide"
+  },
+  "20": {
+    "source": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2020/MapServer/export?bbox=-8222743.999903437%2C4978671.954145069%2C-8222283.999903437%2C4979131.954145069&bboxSR=3857&imageSR=3857&size=880%2C880&format=jpg&f=image",
+    "kind": "Aerial photograph",
+    "siteOnly": true,
+    "assetId": "word-cloud-reference-20",
+    "credit": "New York State GIS Program Office"
+  },
+  "21": {
+    "source": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2020/MapServer/export?bbox=-8228552.134254997%2C4986804.5203390615%2C-8228372.134254997%2C4986984.5203390615&bboxSR=3857&imageSR=3857&size=880%2C880&format=jpg&f=image",
+    "kind": "Aerial photograph",
+    "siteOnly": true,
+    "assetId": "word-cloud-reference-21",
+    "credit": "New York State GIS Program Office"
+  },
+  "22": {
+    "source": "https://www.loc.gov/pictures/item/2014715921/",
+    "kind": "Archival photographs",
+    "siteOnly": true,
+    "assetId": "word-cloud-reference-22",
+    "credit": "Library of Congress"
+  },
+  "23": {
+    "source": "https://www.nycago.org/Organs/Brx/img/ResCampagnaA1933Entrance.jpg",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "vis-d0753328e20b6ccff169",
+    "credit": "https://www.nycago.org/Organs/Brx/html/ResCampagnaA.html"
+  },
+  "24": {
+    "source": "https://maps.nyc.gov/tiles/#aerial-photography-tile-layers-xyz",
+    "kind": "Aerial photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-24",
+    "credit": "NYC Office of Technology & Innovation",
+    "license": null,
+    "licenseUrl": null
+  },
+  "25": {
+    "source": "https://www.architectmagazine.com/project-gallery/nyc-school-construction-authority-mott-haven-campus/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-25",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "26": {
+    "source": "https://commons.wikimedia.org/wiki/File:New_City_Island_Bridge_Bronx_20180530-jag9889.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-26",
+    "credit": "Jag9889",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "27": {
+    "source": "https://posillicoinc.com/project/fordham-university-mcginley-student-center/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-27",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "28": {
+    "source": "https://www.walkingoffthebigapple.com/2012/05/on-staten-island-marvels-of-our-lady-of.html",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-28",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "29": {
+    "source": "https://www.dematteisorg.com/projects_list/fort-wadsworth-naval-housing/",
+    "kind": "Aerial photograph",
+    "siteOnly": false,
+    "assetId": "word-cloud-reference-29",
+    "credit": "DeMatteis Organization"
+  },
+  "30": {
+    "source": "https://ennead.com/work/staten-island-courthouse/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-30",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "32": {
+    "source": "https://s-media.nyc.gov/agencies/lpc/lp/1035.pdf#page=12",
+    "kind": "Archival photographs",
+    "siteOnly": true,
+    "assetId": "word-cloud-reference-32",
+    "credit": "NYC Landmarks Preservation Commission"
+  },
+  "33": {
+    "source": "https://www.loc.gov/pictures/item/2006691462/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-33",
+    "credit": "Irving Underhill · Library of Congress",
+    "license": null,
+    "licenseUrl": null
+  },
+  "34": {
+    "source": "https://commons.wikimedia.org/wiki/File:New_York_Public_Library_-_Main_Branch_(51396225599).jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-34",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "35": {
+    "source": "https://italianacademy.columbia.edu/building-casa",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-35",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "36": {
+    "source": "https://www.bkwaterfronthistory.org/story/an-expressway-and-a-promenade/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-36",
+    "credit": "Brooklyn Historical Society / Center for Brooklyn History",
+    "license": null,
+    "licenseUrl": null
+  },
+  "37": {
+    "source": "https://www.showcase.com/96-new-lots-ave-brooklyn-ny-11212/24292543/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-37",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "38": {
+    "source": "https://www.dematteisorg.com/projects_list/sunset-park-high-school/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-38",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "39": {
+    "source": "https://posillicoinc.com/project/replacement-of-belt-parkway-bridges/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-39",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "40": {
+    "source": "https://twbta.com/wp-content/gallery/lefrak-center-at-lakeside-full/PPA-E-MM-12_1351E_19.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-40",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "41": {
+    "source": "https://commons.wikimedia.org/wiki/File:My_Buddys_Statue.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-41",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "42": {
+    "source": "https://forgotten-ny.com/2019/11/rockaway-war-memorials/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-42",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "43": {
+    "source": "https://s-media.nyc.gov/agencies/lpc/lp/2655.pdf#page=24",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-43",
+    "credit": "NYC Landmarks Preservation Commission",
+    "license": null,
+    "licenseUrl": null
+  },
+  "44": {
+    "source": "https://commons.wikimedia.org/wiki/File:Van_Wyck_Express_Highway,_Queens,_New_York._LOC_gsc.5a20606.jpg",
+    "kind": "Archival photographs",
+    "siteOnly": false,
+    "assetId": "word-cloud-reference-44",
+    "credit": "Library of Congress, Gottscho-Schleisner Collection",
+    "license": "Public domain",
+    "licenseUrl": "https://www.loc.gov/rr/print/res/376_gott.html"
+  },
+  "45": {
+    "source": "https://www.doppiozero.com/print/pdf/node/16732#page=4",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-45",
+    "credit": "Marco Anelli, TINO: Nivola in America, 2021",
+    "license": null,
+    "licenseUrl": null
+  },
+  "46": {
+    "source": "https://lehman.edu/media/The-Lisanti-Family-Chapel.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "vis-ec921d652177f6c3d892",
+    "credit": "Lehman College Bronx Public Art",
+    "license": null,
+    "licenseUrl": null
+  },
+  "47": {
+    "source": "https://6tocelebrate.org/wp-content/uploads/2023/11/Van-Nest_web_opt.pdf#page=8",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "vis-6ff02f170041c82060e9",
+    "credit": "Historic Districts Council",
+    "license": null,
+    "licenseUrl": null
+  },
+  "48": {
+    "source": "https://www.archives.nyc/blog/2020/5/22/orchard-beach",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-48",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "49": {
+    "source": "https://commons.wikimedia.org/wiki/File:ParkchesterOval722_08.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-49",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "50": {
+    "source": "https://nelsonmanagementgroup.net/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-50",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "51": {
+    "source": "https://www.geneanet.org/cartes-postales/view/7828360",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-51",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "52": {
+    "source": "https://www.tibetanmuseum.org/gallery",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-52",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "53": {
+    "source": "https://www.statenislandusa.com/uploads/8/9/8/7/89877849/bhall_murals-2_1.pdf#page=3",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "word-cloud-reference-53",
+    "credit": "Staten Island Borough Hall"
+  },
+  "54": {
+    "source": "https://www.usdoh.org/property/ny_820_west-brighton-houses",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "word-cloud-reference-54",
+    "credit": null
+  },
+  "55": {
+    "source": "https://80snyc.bdon.org/photos/5/06613/0001.jpg",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "vis-a4ba57b38ad3ec4d59e3",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives via 80s.NYC"
+  },
+  "56": {
+    "source": "https://www.som.com/projects/the-kathleen-grimm-school-for-leadership-and-sustainability-at-sandy-ground/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-56",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "57": {
+    "source": "https://www.loc.gov/item/2007661157/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-57",
+    "credit": "Library of Congress",
+    "license": null,
+    "licenseUrl": null
+  },
+  "58": {
+    "source": "https://www.garibaldimeuccimuseum.com/",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "word-cloud-reference-58",
+    "credit": "Garibaldi–Meucci Museum"
+  },
+  "59": {
+    "source": "https://nycgovparks.org/parks/washington-square-park/monuments/571",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-59",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "60": {
+    "source": "https://www.erausa.org/pdf/electric-railroads/1960-04-electric-railroads.pdf#page=4",
+    "kind": "Engineering drawing",
+    "siteOnly": true,
+    "assetId": "word-cloud-reference-60",
+    "credit": "Electric Railroaders’ Association"
+  },
+  "61": {
+    "source": "https://exhibits.archives.marist.edu/s/marist-heritage-project/page/seal",
+    "kind": "Archival photographs",
+    "siteOnly": true,
+    "assetId": "word-cloud-reference-61",
+    "credit": "Marist University Archives"
+  },
+  "62": {
+    "source": "https://forgotten-ny.com/wp-content/uploads/2023/03/title.loreto1.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-62",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "63": {
+    "source": "https://www.pbs.org/video/american-experience-compressed-air-tunnels/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-63",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "64": {
+    "source": "https://www.nyc.gov/assets/designcommission/downloads/pdf/11-18-24-pres-DPR-p-MorningsidePark.pdf#page=29",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-64",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "65": {
+    "source": "https://commons.wikimedia.org/wiki/File:Firemen%27s_Memorial_(Manhattan)_2014_jeh.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "vis-08a3419c1b5cb29df2b7",
+    "credit": "Pburka · Wikimedia Commons",
+    "license": null,
+    "licenseUrl": null
+  },
+  "66": {
+    "source": "https://commons.wikimedia.org/wiki/File:USS_Maine_(ACR-1)_Monument_Columbus_Circle_NYC_Columbia_Triumphant.JPG",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-66",
+    "credit": "See the Wikimedia Commons photograph credit",
+    "license": null,
+    "licenseUrl": null
+  },
+  "68": {
+    "source": "https://patch.com/img/cdn20/inline_images/22859565/1490726187.png",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "vis-c57d90de101ddcb82b15",
+    "credit": "https://patch.com/new-york/prospectheights/new-crown-heights-homeless-shelter-blocked-again-brooklyn-judge"
+  },
+  "69": {
+    "source": "https://commons.wikimedia.org/wiki/File:Lady_Mt_Carmel_RCC_627_E187_St_jeh.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-69",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "70": {
+    "source": "https://80snyc.bdon.org/photos/1/01518/0001.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-70",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "71": {
+    "source": "https://80snyc.bdon.org/photos/1/01380/0060.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-71",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "72": {
+    "source": "https://80snyc.bdon.org/photos/1/01250/0040.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-72",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "73": {
+    "source": "https://80snyc.bdon.org/photos/1/01874/0061.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-73",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "74": {
+    "source": "https://80snyc.bdon.org/photos/1/02068/0062.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-74",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "75": {
+    "source": "https://80snyc.bdon.org/photos/1/01891/0026.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-75",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "76": {
+    "source": "https://80snyc.bdon.org/photos/1/01167/0001.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-76",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "77": {
+    "source": "https://80snyc.bdon.org/photos/1/01247/0050.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-77",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "78": {
+    "source": "https://80snyc.bdon.org/photos/1/00568/0006.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-78",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "79": {
+    "source": "https://80snyc.bdon.org/photos/1/01233/0002.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-79",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "80": {
+    "source": "https://80snyc.bdon.org/photos/1/01890/0024.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-80",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "81": {
+    "source": "https://80snyc.bdon.org/photos/1/01143/0045.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-81",
+    "credit": "New York City Municipal Archives, 1980s tax photographs",
+    "license": null,
+    "licenseUrl": null
+  },
+  "82": {
+    "source": "https://www.compass.com/m3/14088e14f495ac9f3ecf41383967fc618d910b8e.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "vis-c933cd46c7331cfac437",
+    "credit": "https://www.compass.com/building/161-w-75th-st-manhattan-ny-10023/281957825029152821/",
+    "license": null,
+    "licenseUrl": null
+  },
+  "83": {
+    "source": "https://www.240westend.com/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-83",
+    "credit": "240 West End Avenue property site",
+    "license": null,
+    "licenseUrl": null
+  },
+  "84": {
+    "source": "https://80snyc.bdon.org/photos/1/01896/0043.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-84",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "85": {
+    "source": "https://80snyc.bdon.org/photos/1/01887/0022.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-85",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "86": {
+    "source": "https://80snyc.bdon.org/photos/1/01890/0015.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-86",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "87": {
+    "source": "https://nycgovparks.org/parks/dauria-murphy-triangle/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-87",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "88": {
+    "source": "https://80snyc.bdon.org/photos/5/00571/0065.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-88",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "89": {
+    "source": "https://www.brownstoner.com/wp-content/uploads/2014/01/43-47-4th-Ave-Terminal-Theater-cinematreasures-Ken-Roe..jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-89",
+    "credit": "Brownstoner",
+    "license": null,
+    "licenseUrl": null
+  },
+  "90": {
+    "source": "https://80snyc.bdon.org/photos/1/01504/0040.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-90",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "91": {
+    "source": "https://80snyc.bdon.org/photos/1/01889/0001.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-91",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "92": {
+    "source": "https://80snyc.bdon.org/photos/1/01889/0036.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-92",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "93": {
+    "source": "https://80snyc.bdon.org/photos/1/01892/0006.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-93",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "94": {
+    "source": "https://80snyc.bdon.org/photos/1/01248/0019.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-94",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "95": {
+    "source": "https://80snyc.bdon.org/photos/1/01250/0094.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-95",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "96": {
+    "source": "https://80snyc.bdon.org/photos/1/01870/0004.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-96",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "97": {
+    "source": "https://80snyc.bdon.org/photos/1/01871/0061.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-97",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "98": {
+    "source": "https://80snyc.bdon.org/photos/1/01492/0069.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-98",
+    "credit": "New York City Municipal Archives, 1980s tax photographs",
+    "license": null,
+    "licenseUrl": null
+  },
+  "99": {
+    "source": "https://theclio.com/tour/2274/2",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-99",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "100": {
+    "source": "https://80snyc.bdon.org/photos/3/01064/0018.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-100",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "101": {
+    "source": "https://80snyc.bdon.org/photos/1/01407/0001.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-101",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "102": {
+    "source": "https://80snyc.bdon.org/photos/1/01492/0001.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-102",
+    "credit": "New York City Municipal Archives, 1980s tax photographs",
+    "license": null,
+    "licenseUrl": null
+  },
+  "103": {
+    "source": "https://80snyc.bdon.org/photos/3/01064/0024.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-103",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "104": {
+    "source": "https://80snyc.bdon.org/photos/1/01381/0069.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-104",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "105": {
+    "source": "https://landmarkbranding.com/wp-content/uploads/2016/08/2-East-70th-Street-768x1024.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-105",
+    "credit": "Landmark Branding",
+    "license": null,
+    "licenseUrl": null
+  },
+  "106": {
+    "source": "https://80snyc.bdon.org/photos/1/01162/0001.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-106",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "107": {
+    "source": "https://80snyc.bdon.org/photos/1/01507/0064.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-107",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "108": {
+    "source": "https://80snyc.bdon.org/photos/1/01392/0001.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-108",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "109": {
+    "source": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20190115/360-Central-Park-West.pdf",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-109",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "110": {
+    "source": "https://newconstructionmanhattan.com/buildings/40-east-66th-street",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-110",
+    "credit": "New Construction Manhattan",
+    "license": null,
+    "licenseUrl": null
+  },
+  "111": {
+    "source": "https://80snyc.bdon.org/photos/1/01119/0047.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-111",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "112": {
+    "source": "https://80snyc.bdon.org/photos/1/01385/0032.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-112",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "113": {
+    "source": "https://80snyc.bdon.org/photos/1/01120/0029.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-113",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "114": {
+    "source": "https://80snyc.bdon.org/photos/1/01514/0001.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-114",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "115": {
+    "source": "https://80snyc.bdon.org/photos/1/01386/0033.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-115",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "116": {
+    "source": "https://80snyc.bdon.org/photos/1/01387/0037.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-116",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "117": {
+    "source": "https://80snyc.bdon.org/photos/1/01388/0033.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-117",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "118": {
+    "source": "https://80snyc.bdon.org/photos/1/01501/0033.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-118",
+    "credit": "New York City Municipal Archives, 1980s tax photographs",
+    "license": null,
+    "licenseUrl": null
+  },
+  "119": {
+    "source": "https://80snyc.bdon.org/photos/1/01497/0001.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-119",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "120": {
+    "source": "https://i0.wp.com/marabella.family/wp-content/uploads/2024/03/834Fifth3.jpg?resize=740%2C987&ssl=1",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-120",
+    "credit": "https://marabella.family/834-fifth-avenue/",
+    "license": null,
+    "licenseUrl": null
+  },
+  "121": {
+    "source": "https://old-digitalcollections.nypl.org/items/510d47d9-4f53-a3d9-e040-e00a18064a99",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-121",
+    "credit": "Berenice Abbott / New York Public Library",
+    "license": null,
+    "licenseUrl": null
+  },
+  "122": {
+    "source": "https://www.rockefellercenter.com/art-directory/four-continents",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "word-cloud-reference-122",
+    "credit": "Rockefeller Center"
+  },
+  "123": {
+    "source": "https://80snyc.bdon.org/photos/1/01387/0014.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-123",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "124": {
+    "source": "https://80snyc.bdon.org/photos/1/01391/0072.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-124",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "125": {
+    "source": "https://www.tclf.org/williamsburg-houses",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-125",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "126": {
+    "source": "https://friends-ues.org/44-e-67/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-126",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "127": {
+    "source": "https://1.bp.blogspot.com/-u9BD4AzxZIE/TzT554ajkII/AAAAAAAAEsI/mYoXNMgI11M/s1600/IMG_0489.JPG",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "vis-a42100cf2b6b08bec22d",
+    "credit": "https://daytoninmanhattan.blogspot.com/2012/02/1907-charles-guggenheimer-house-no-129.html"
+  },
+  "128": {
+    "source": "https://80snyc.bdon.org/photos/1/01381/0001.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-128",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives, via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "129": {
+    "source": "https://commons.wikimedia.org/wiki/File:Front_view_St_Adalbert_Church_Elmhurst_Queens_NY.JPG",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-129",
+    "credit": "Maspetheer",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "130": {
+    "source": "https://urbanomnibus.net/2014/05/a-scheme-on-a-bluff-the-view-from-todt-hill-houses/",
+    "kind": "Photograph gallery or illustrated record",
+    "siteOnly": true,
+    "assetId": "word-cloud-reference-130",
+    "credit": null
+  },
+  "131": {
+    "source": "https://miro.medium.com/v2/resize%3Afit%3A2000/1%2A7L8ZB5kYT-_u_cJfNQl9Xg.jpeg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "vis-bac5ba3d5ee78a84abcd",
+    "credit": "https://medium.com/the-photographic-muslim/basilica-of-regina-pacis-a20c4844bd38",
+    "license": null,
+    "licenseUrl": null
+  },
+  "132": {
+    "source": "https://www.museonivola.it/en/costantino-nivola/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-132",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "133": {
+    "source": "https://sttheresaschoolbronx.org/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-133",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "134": {
+    "source": "https://www.usmodernist.org/I/I-1956-01.pdf#page=86",
+    "kind": "Archival photographs",
+    "siteOnly": false,
+    "assetId": "word-cloud-reference-134",
+    "credit": "Interiors, January 1956, archived by USModernist"
+  },
+  "135": {
+    "source": "https://80snyc.bdon.org/photos/1/01039/0031.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-135",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "136": {
+    "source": "https://exhibits.panam.digital/great-expectations/pan-am-building/a-reality-at-last/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-136",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "137": {
+    "source": "https://www.bridgeandtunnelclub.com/bigmap/manhattan/uws/lincolncenter/plaza/01fountain.jpg",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "word-cloud-reference-137",
+    "credit": null
+  },
+  "138": {
+    "source": "https://www.usdoh.org/gallery/2652_ny_456_richmond-terrace-houses_lif.jpg",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "vis-678434445e55cf359f06",
+    "credit": "https://www.usdoh.org/property/ny_456_richmond-terrace-houses"
+  },
+  "139": {
+    "source": "https://s-media.nyc.gov/agencies/lpc/lp/1925.pdf#page=10",
+    "kind": "Archival photographs",
+    "siteOnly": true,
+    "assetId": "word-cloud-reference-139",
+    "credit": "NYC Landmarks Preservation Commission"
+  },
+  "140": {
+    "source": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2020/MapServer/export?bbox=-8250939.35444974%2C4958521.597960198%2C-8250619.35444974%2C4958841.597960198&bboxSR=3857&imageSR=3857&size=880%2C880&format=jpg&f=image",
+    "kind": "Aerial photograph",
+    "siteOnly": true,
+    "assetId": "word-cloud-reference-140",
+    "credit": "New York State GIS Program Office"
+  },
+  "141": {
+    "source": "https://michaelminn.net/newyork/theatres/downtown/public-theatre/",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "word-cloud-reference-141",
+    "credit": null
+  },
+  "142": {
+    "source": "https://80snyc.bdon.org/photos/3/08732/0061.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "vis-98bc3a5b9b883ca0e5a1",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives via 80s.NYC",
+    "license": null,
+    "licenseUrl": null
+  },
+  "143": {
+    "source": "https://images.nypl.org/index.php?id=1252804&t=w",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "vis-cc8d0edcf9671d338aba",
+    "credit": "https://www.nypl.org/about/locations/jefferson-market",
+    "license": null,
+    "licenseUrl": null
+  },
+  "144": {
+    "source": "https://80snyc.bdon.org/photos/3/01301/0001.jpg",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "vis-8820e010cf0f8e999311",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives via 80s.NYC"
+  },
+  "145": {
+    "source": "https://2.bp.blogspot.com/_oiNpRs137hg/TMdHjTtLDBI/AAAAAAAACeQ/2TlsaQM21YI/s1600/bronx%2B015.JPG",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "vis-716d9230a470fec3588e",
+    "credit": "https://bronxcatholic.blogspot.com/2010/10/st-theresa-parish-pelham-bay.html",
+    "license": null,
+    "licenseUrl": null
+  },
+  "146": {
+    "source": "https://images.squarespace-cdn.com/content/v1/53bc3f6ae4b04ee6a09791b4/1449692996959-BN021P5HVFJREQ7TDNCB/644px-Octagon_Tower_RI_jeh.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "vis-b2406a7398a0779fe606",
+    "credit": "https://www.theruin.org/blog/2015/12/9/the-six-landmarks-of-roosevelt-island",
+    "license": null,
+    "licenseUrl": null
+  },
+  "147": {
+    "source": "https://architecture-history.org/schools/PIC/1976%2C%20World%20Trade%20Center%2C%20New%20York%2C%20USA%2C%20Minoru%20Yamasaki.jpg",
+    "kind": "Archival photographs",
+    "siteOnly": true,
+    "assetId": "word-cloud-reference-147",
+    "credit": null
+  },
+  "148": {
+    "source": "https://commons.wikimedia.org/wiki/File:Blackwell_House_RI_jeh.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "word-cloud-reference-148",
+    "credit": null
+  },
+  "149": {
+    "source": "https://toilet-guru.com/nyc-sewer-north-river.html",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "word-cloud-reference-149",
+    "credit": null
+  },
+  "150": {
+    "source": "https://michaelminn.net/newyork/areas/roosevelt-island/chapel-of-the-good-shepherd/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-150",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "151": {
+    "source": "https://theclio.com/entry/52077",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-151",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "152": {
+    "source": "https://80snyc.bdon.org/photos/2/03073/0020.jpg",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "vis-84eaaeb82ea7954730a2",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives via 80s.NYC"
+  },
+  "153": {
+    "source": "https://specialcollections.pratt.edu/125-anniversary/img/derivatives/iiif/images/208687/full/1140%2C/0/default.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-153",
+    "credit": "https://specialcollections.pratt.edu/125-anniversary/explore/renovations-to-the-library-building/",
+    "license": null,
+    "licenseUrl": null
+  },
+  "154": {
+    "source": "https://photos.wikimapia.org/p/00/07/95/69/50_big.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "vis-dd12e16ef7af7fca2fac",
+    "credit": "https://wikimapia.org/21939527/Museum-Tower-Condominium",
+    "license": null,
+    "licenseUrl": null
+  },
+  "155": {
+    "source": "https://omekas.prattsi.org/files/original/54cf2f69198ca58f30f6a21de3a3bed00ae0516b.jpeg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-155",
+    "credit": "https://omekas.prattsi.org/s/HistoryofBlue/item/1724",
+    "license": null,
+    "licenseUrl": null
+  },
+  "156": {
+    "source": "https://www.transparentcity.co/buildings/1261-tribeca-tower",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-156",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "157": {
+    "source": "https://www.dematteisorg.com/projects_list/u-s-postal-office/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "word-cloud-reference-157",
+    "credit": "DeMatteis Organization"
+  },
+  "158": {
+    "source": "https://edc.nyc/sites/default/files/2022-11/NYCEDC-107BWW-CB11-Presentation-09-29-2022.pdf#page=3",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "word-cloud-reference-158",
+    "credit": "NYC Economic Development Corporation and NYC Parks"
+  },
+  "159": {
+    "source": "https://www.dematteisorg.com/projects_list/j-f-k-international-airport-east-parking-garage/",
+    "kind": "Aerial photograph",
+    "siteOnly": false,
+    "assetId": "word-cloud-reference-159",
+    "credit": "DeMatteis Organization"
+  },
+  "160": {
+    "source": "https://images.squarespace-cdn.com/content/v1/5747476e59827e0923564c9f/1468343675624-NP4F1IYSV5CZ9ME8VW4T/image-asset.jpeg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "vis-9f6bb8ee74f821b6bb69",
+    "credit": "https://www.capjeff.com/queens-theatre",
+    "license": null,
+    "licenseUrl": null
+  },
+  "161": {
+    "source": "https://www.nycsca.org/Portals/0/DNNGo_PhotoAlbums/2506/0/Vito%20Acconci%2002.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "vis-e3a1161409eacec8fec6",
+    "credit": "NYC School Construction Authority Public Art for Public Schools",
+    "license": null,
+    "licenseUrl": null
+  },
+  "162": {
+    "source": "https://maps.nyc.gov/tiles/#aerial-photography-tile-layers-xyz",
+    "kind": "Aerial photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-162",
+    "credit": "NYC Office of Technology & Innovation",
+    "license": null,
+    "licenseUrl": null
+  },
+  "163": {
+    "source": "https://homepages.bluffton.edu/~sullivanm/newyork/newyorkcity/newmuseum/sanaa.html",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-163",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "164": {
+    "source": "https://commons.wikimedia.org/wiki/File:Office_of_Chief_Medical_Examiner_Forensic_Bio_Lab_421_E26_St_jeh.jpg",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "word-cloud-reference-164",
+    "credit": null
+  },
+  "165": {
+    "source": "https://www.boardofreps.org/Data/Sites/43/userfiles/committees/education/items/2015/e29021/e29021_contract_pt2f.pdf#page=33",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "word-cloud-reference-165",
+    "credit": "Perkins Eastman portfolio"
+  },
+  "166": {
+    "source": "https://www.yonkerscontractingco.com/site-j-subway",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-166",
+    "credit": "Yonkers Contracting Company",
+    "license": null,
+    "licenseUrl": null
+  },
+  "167": {
+    "source": "https://www.schools.nyc.gov/schools/Q686",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-167",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "168": {
+    "source": "https://images.unsplash.com/photo-1556777889-1e59067071a6?auto=format&fit=crop&w=900&q=85",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "word-cloud-reference-168",
+    "credit": null
+  },
+  "169": {
+    "source": "https://posillicoinc.com/project/nycdep-26th-ward-wastewater-treatment-plant/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-169",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "170": {
+    "source": "https://posillicoinc.com/project/alexander-hamilton-highbridge-interchange/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-170",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "171": {
+    "source": "https://civetta.com/work-1/one-vanderbilt",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-171",
+    "credit": "John Civetta & Sons",
+    "license": null,
+    "licenseUrl": null
+  },
+  "172": {
+    "source": "https://newyorkyimby.com/2018/10/excavation-begins-for-202-broome-street-in-lower-east-sides-essex-crossing.html",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-172",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "173": {
+    "source": "https://www.dematteisorg.com/projects_list/p-s-375/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-173",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "174": {
+    "source": "https://extapps.dec.ny.gov/data/DecDocs/224051/Report.HW.224051.2022-08-31.Construction%20Completion%20Final%20Report%20-%20Fulton%20Bulkhead%20Barrier%20Wall.pdf#page=1",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-174",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "175": {
+    "source": "https://cetraruddy.com/project/corporate-commons-three/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-175",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "176": {
+    "source": "https://dirtworks.us/projects/southbeachpsychiatriccenter",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-176",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "177": {
+    "source": "https://www.dematteisorg.com/projects_list/ps-667/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-177",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "178": {
+    "source": "https://www.mitchellgiurgola.com/portfolio/projects/ps-46x-the-edgar-allan-poe-school/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-178",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "179": {
+    "source": "https://sciame.com/portfolio/abi-chelsea-residences/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-179",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "180": {
+    "source": "https://commons.wikimedia.org/wiki/File:Bronx_Library_Center_main_entrance.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-180",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "181": {
+    "source": "https://www.davisbrodybond.com/the-new-york-public-library-south-court",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-181",
+    "credit": null,
+    "license": null,
+    "licenseUrl": null
+  },
+  "182": {
+    "source": "https://www.walkingoffthebigapple.com/2012/05/on-staten-island-marvels-of-our-lady-of.html",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "unpublished-photo-28",
+    "credit": null
+  },
+  "183": {
+    "source": "https://www.walkingoffthebigapple.com/2012/05/on-staten-island-marvels-of-our-lady-of.html",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "unpublished-photo-28",
+    "credit": null
+  },
+  "184": {
+    "source": "https://cambridge2000.com/gallery2/html/2007/P31819191e.html",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-184",
+    "credit": "Cambridge 2000 Gallery",
+    "license": null,
+    "licenseUrl": null
+  },
+  "185": {
+    "source": "https://80snyc.bdon.org/photos/2/03073/0020.jpg",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "vis-84eaaeb82ea7954730a2",
+    "credit": "NYC Department of Finance Tax Photograph Collection, NYC Municipal Archives via 80s.NYC"
+  },
+  "186": {
+    "source": "https://www.tibetanmuseum.org/library",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-186",
+    "credit": "Jacques Marchais Museum of Tibetan Art",
+    "license": null,
+    "licenseUrl": null
+  },
+  "187": {
+    "source": "https://eastchesterpact.com/resident-meetings-1",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc258-reference",
+    "credit": "See reference source"
+  },
+  "188": {
+    "source": "https://www.city-journal.org/article/re-streeting-the-projects",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc259-reference",
+    "credit": "See reference source"
+  },
+  "189": {
+    "source": "https://medium.com/%40ruthiesbookproject/the-negative-connotation-associated-with-living-in-a-housing-project-of-new-york-city-never-entered-4e83f82c7c74",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc260-reference",
+    "credit": "See reference source"
+  },
+  "190": {
+    "source": "https://www.rvgroupinc.com/construction-consulting-projects/housing-projects.htm",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc261-reference",
+    "credit": "See reference source"
+  },
+  "191": {
+    "source": "https://darcelforthebronx.com/about",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc262-reference",
+    "credit": "See reference source"
+  },
+  "192": {
+    "source": "https://www.cityneighborhoods.nyc/castle-hill",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc263-reference",
+    "credit": "See reference source"
+  },
+  "193": {
+    "source": "https://abc7ny.com/post/nycha-power-outage-leaves-residents-stuck-sweltering/3739791/",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc264-reference",
+    "credit": "See reference source"
+  },
+  "194": {
+    "source": "https://nychajournal.nyc/nycha-2-0-pact-program-brings-261m-in-renovations-to-3-developments/",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc265-reference",
+    "credit": "See reference source"
+  },
+  "195": {
+    "source": "https://www.bridgeandtunnelclub.com/bigmap/bronx/motthaven/grahamsquare/index.htm",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc266-reference",
+    "credit": "See reference source"
+  },
+  "196": {
+    "source": "https://www.dnainfo.com/new-york/20140707/mott-haven/mott-haven-resident-develops-plan-revitalize-local-housing-project",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc267-reference",
+    "credit": "See reference source"
+  },
+  "197": {
+    "source": "https://80snyc.bdon.org/photos/2/02548/0042.jpg",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc268-reference",
+    "credit": "NYC Department of Records and Information Services"
+  },
+  "198": {
+    "source": "https://80snyc.bdon.org/photos/2/02557/0083.jpg",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc269-reference",
+    "credit": "NYC Department of Records and Information Services"
+  },
+  "199": {
+    "source": "https://80snyc.bdon.org/photos/2/02901/0001.jpg",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc270-reference",
+    "credit": "NYC Department of Records and Information Services"
+  },
+  "200": {
+    "source": "https://80snyc.bdon.org/photos/2/02911/0001.jpg",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc271-reference",
+    "credit": "NYC Department of Records and Information Services"
+  },
+  "201": {
+    "source": "https://blog.wcs.org/photo/2016/01/14/bronx-zoos-reptile-house-with-italian-foundations/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "gap-nyc272-reference",
+    "credit": "Wildlife Conservation Society Archives",
+    "license": null,
+    "licenseUrl": null
+  },
+  "202": {
+    "source": "https://www.psands.com/ps-317x",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "gap-nyc273-reference",
+    "credit": "See reference source",
+    "license": null,
+    "licenseUrl": null
+  },
+  "203": {
+    "source": "https://www.dematteisorg.com/wp-content/uploads/November-2021-Building-Green-Projects.pdf#page=3",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "gap-nyc274-reference",
+    "credit": "DeMatteis Organization",
+    "license": null,
+    "licenseUrl": null
+  },
+  "204": {
+    "source": "https://citylimits.org/early-tally-shows-trust-model-leading-in-nostrand-houses-vote/",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc275-reference",
+    "credit": "See reference source"
+  },
+  "205": {
+    "source": "https://www.usdoh.org/property/ny_W_gravesend-houses",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc276-reference",
+    "credit": "See reference source"
+  },
+  "206": {
+    "source": "https://en.wikipedia.org/wiki/Gravesend%2C_Brooklyn",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc277-reference",
+    "credit": "See reference source"
+  },
+  "207": {
+    "source": "https://www.thebluebook.com/iProView/804210/nico-construction-group-inc/general-contractors/construction-projects/nycha-haber-houses-recovery-and-resiliency-project-382379/",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc278-reference",
+    "credit": "See reference source"
+  },
+  "208": {
+    "source": "https://posillicoinc.com/project/ps-254-drilled-displacement-piles/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "gap-nyc279-reference",
+    "credit": "See reference source",
+    "license": null,
+    "licenseUrl": null
+  },
+  "209": {
+    "source": "https://patch.com/new-york/brownsville/east-ny-brownsville-nycha-sites-utility-outage-spike-data-shows",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc280-reference",
+    "credit": "See reference source"
+  },
+  "210": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cypress_Hill_Houses_NYCHA_jeh.JPG",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc281-reference",
+    "credit": "See reference source"
+  },
+  "211": {
+    "source": "https://www.usdoh.org/property/ny_Linden_louis-heaton-pink-houses",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc282-reference",
+    "credit": "See reference source"
+  },
+  "212": {
+    "source": "https://www.mapquest.com/us/new-york/nycha-tilden-houses-452773413",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc283-reference",
+    "credit": "See reference source"
+  },
+  "213": {
+    "source": "https://www.nps.gov/gate/learn/news/national-park-service-signs-lease-for-historic-riis-beach-bathhouse-partners-unveil-50-mill-restoration-plans.htm",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc284-reference",
+    "credit": "See reference source"
+  },
+  "214": {
+    "source": "https://en.wikipedia.org/wiki/Rockaway%2C_Queens",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc285-reference",
+    "credit": "See reference source"
+  },
+  "215": {
+    "source": "https://80snyc.bdon.org/photos/4/15501/0002.jpg",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc286-reference",
+    "credit": "NYC Department of Records and Information Services"
+  },
+  "216": {
+    "source": "https://posillicoinc.com/project/rockaway-remediation-former-mgp-site-remediation/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "gap-nyc287-reference",
+    "credit": "See reference source",
+    "license": null,
+    "licenseUrl": null
+  },
+  "217": {
+    "source": "https://posillicoinc.com/project/rockaway-beach-sandy-response/",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "gap-nyc288-reference",
+    "credit": "See reference source"
+  },
+  "218": {
+    "source": "https://qns.com/2020/10/electeds-call-on-nycha-for-a-speedy-restoration-of-astoria-houses-cooking-gas/",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc289-reference",
+    "credit": "See reference source"
+  },
+  "219": {
+    "source": "https://queenseagle.com/all/2022/10/4/nycha-bland-houses-residents-have-been-without-gas-for-five-months",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc290-reference",
+    "credit": "See reference source"
+  },
+  "220": {
+    "source": "https://80snyc.bdon.org/photos/4/12335/0044.jpg",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc291-reference",
+    "credit": "NYC Department of Records and Information Services"
+  },
+  "221": {
+    "source": "https://www.dematteisorg.com/wp-content/uploads/November-2021-Building-Green-Projects.pdf#page=4",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "gap-nyc292-reference",
+    "credit": "DeMatteis Organization",
+    "license": null,
+    "licenseUrl": null
+  },
+  "222": {
+    "source": "https://www.dematteisorg.com/wp-content/uploads/January-2024-Building-Green-Projects.pdf#page=3",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "gap-nyc293-reference",
+    "credit": "DeMatteis Organization",
+    "license": null,
+    "licenseUrl": null
+  },
+  "223": {
+    "source": "https://www.dematteisorg.com/wp-content/uploads/November-2021-Building-Green-Projects.pdf#page=3",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "gap-nyc274-reference",
+    "credit": "DeMatteis Organization",
+    "license": null,
+    "licenseUrl": null
+  },
+  "224": {
+    "source": "https://80snyc.bdon.org/photos/5/01245/0001.jpg",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "gap-nyc295-reference",
+    "credit": "NYC Department of Records and Information Services"
+  },
+  "225": {
+    "source": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer/export?bbox=-8247140.474214135%2C4956095.543829492%2C-8246948.474214135%2C4956287.543829492&bboxSR=3857&imageSR=3857&size=880%2C880&format=jpg&f=image",
+    "kind": "Aerial photograph",
+    "siteOnly": false,
+    "assetId": "word-cloud-reference-225",
+    "credit": "New York State GIS Program Office"
+  },
+  "227": {
+    "source": "https://archive.pinupmagazine.org/articles/the-metropolitan-opera-club-an-interview-with-david-beer",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-227",
+    "credit": "Adrian Gaut",
+    "license": null,
+    "licenseUrl": null
+  },
+  "228": {
+    "source": "https://commons.wikimedia.org/wiki/File:Harlem_stage,_the_gatehouse.jpg",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "unpublished-photo-228",
+    "credit": "HPPYCYCLNG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "229": {
+    "source": "https://commons.wikimedia.org/wiki/File:New_School_University_Center.jpg",
+    "kind": "Photograph",
+    "siteOnly": true,
+    "assetId": "nyc302-exterior-photo",
+    "credit": "Beyond My Ken"
+  },
+  "231": {
+    "source": "https://www.mta.info/agency/arts-design/collection/return-of-spring",
+    "kind": "Photograph",
+    "siteOnly": false,
+    "assetId": "nyc301-full-panel-photo",
+    "credit": "Jeffrey Sturges for MTA Arts & Design",
+    "license": null,
+    "licenseUrl": null
+  }
+}

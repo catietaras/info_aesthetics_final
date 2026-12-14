@@ -1,0 +1,18 @@
+{
+  "Barclays Center subway work": {
+    "art": "<path class=\"rail-route rail-irt\" d=\"M-7.16 -21.00L15.99 21.00\"/><circle class=\"rail-station\" cx=\"1.80\" cy=\"-4.77\" r=\"1.7\"/><path class=\"rail-route rail-brighton\" d=\"M16.98 21.00L9.60 7.61L8.46 4.93L4.83 -17.50L3.41 -19.37L0.15 -21.00\"/><circle class=\"rail-station\" cx=\"7.47\" cy=\"-0.41\" r=\"1.7\"/><path class=\"rail-route rail-fourth-av\" d=\"M-0.15 -21.00L0.89 -19.70L1.48 -17.79L2.68 -7.35L2.52 -4.46L1.70 -2.42L-10.35 21.00\"/><circle class=\"rail-station\" cx=\"-0.25\" cy=\"1.37\" r=\"1.7\"/><path class=\"credit-trace rail-worksite\" d=\"M0.89 -0.23h4.2v3.6h-4.2z\"/>",
+    "note": "Track plan from MTA line geometry. The three traces show the Eastern Parkway, Brighton, and Fourth Avenue corridors. The outlined mark indicates the approximate 2012 entrance and circulation work, distinct from the surrounding lines.",
+    "sources": [
+      "https://catalog.data.gov/dataset/mta-subway-service-lines",
+      "https://esd.ny.gov/sites/default/files/media/document/2014-AY-4D-Operational-Transportation.pdf#page=84"
+    ]
+  },
+  "7 Line Extension, west side ventilation and station works": {
+    "art": "<path class=\"rail-route rail-flushing\" d=\"M-29.27 19.91L-13.00 -9.35L-11.03 -11.42L-8.50 -12.53L-5.89 -12.64L-3.37 -11.80L29.27 6.39\"/><circle class=\"rail-station\" cx=\"-24.93\" cy=\"12.07\" r=\"1.7\"/><circle class=\"rail-station\" cx=\"24.43\" cy=\"3.71\" r=\"1.7\"/><path class=\"credit-trace rail-worksite\" d=\"M-23.85 4.52h4v4h-4z\"/>",
+    "note": "Track plan from MTA line geometry and the Hudson Yards environmental statement. It shows the extension corridor from Times Square toward Hudson Yards. The station work is indicated separately from the route.",
+    "sources": [
+      "https://catalog.data.gov/dataset/mta-subway-service-lines",
+      "https://www.nyc.gov/assets/planning/download/pdf/plans/hudson-yards/hy_chap2_t_fgeis_final.pdf#page=28"
+    ]
+  }
+}

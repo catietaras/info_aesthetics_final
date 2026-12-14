@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img">
+<title>Documented projects active by decade</title>
+<desc>Distinct projects whose dated contribution point or closed documented contribution span overlaps each displayed period.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#111}.title{font-size:30px;font-weight:700}.sub{font-size:16px;fill:#444}.label{font-size:16px}.value{font-size:16px;font-weight:700}.small{font-size:13px;fill:#555}.axis{stroke:#555;stroke-width:1}.grid{stroke:#ddd;stroke-width:1}.bar{fill:#777}.accent{fill:#c94c32}</style>
+<text class="title" x="55" y="58">Q3. Does documented contribution continue across roughly five 30-year eras?</text>
+<text class="sub" x="55" y="91">Distinct projects with a dated contribution point or a closed documented contribution span.</text>
+<text class="sub" x="55" y="118">Shaded blocks are analytical 30-year eras, not family generations or proof of continuous employment.</text>
+<rect x="80.0" y="145" width="252.0" height="475" fill="#f2f2f2"/>
+<text class="small" x="206.0" y="642" text-anchor="middle">era 1: 1880–1909</text>
+<rect x="332.0" y="145" width="252.0" height="475" fill="#e5e5e5"/>
+<text class="small" x="458.0" y="642" text-anchor="middle">era 2: 1910–1939</text>
+<rect x="584.0" y="145" width="252.0" height="475" fill="#f2f2f2"/>
+<text class="small" x="710.0" y="642" text-anchor="middle">era 3: 1940–1969</text>
+<rect x="836.0" y="145" width="252.0" height="475" fill="#e5e5e5"/>
+<text class="small" x="962.0" y="642" text-anchor="middle">era 4: 1970–1999</text>
+<rect x="1088.0" y="145" width="252.0" height="475" fill="#f2f2f2"/>
+<text class="small" x="1214.0" y="642" text-anchor="middle">era 5: 2000–2020*</text>
+<line class="grid" x1="80" y1="575.0" x2="1340" y2="575.0"/>
+<text class="small" x="66" y="580.0" text-anchor="end">0</text>
+<line class="grid" x1="80" y1="517.1" x2="1340" y2="517.1"/>
+<text class="small" x="66" y="522.1" text-anchor="end">1</text>
+<line class="grid" x1="80" y1="459.3" x2="1340" y2="459.3"/>
+<text class="small" x="66" y="464.3" text-anchor="end">2</text>
+<line class="grid" x1="80" y1="401.4" x2="1340" y2="401.4"/>
+<text class="small" x="66" y="406.4" text-anchor="end">3</text>
+<line class="grid" x1="80" y1="343.6" x2="1340" y2="343.6"/>
+<text class="small" x="66" y="348.6" text-anchor="end">4</text>
+<line class="grid" x1="80" y1="285.7" x2="1340" y2="285.7"/>
+<text class="small" x="66" y="290.7" text-anchor="end">5</text>
+<line class="grid" x1="80" y1="227.9" x2="1340" y2="227.9"/>
+<text class="small" x="66" y="232.9" text-anchor="end">6</text>
+<line class="grid" x1="80" y1="170.0" x2="1340" y2="170.0"/>
+<text class="small" x="66" y="175.0" text-anchor="end">7</text>
+<rect class="bar" x="95.1" y="343.6" width="53.8" height="231.4"/>
+<text class="value" x="122.0" y="334.6" text-anchor="middle">4</text>
+<text class="small" transform="translate(122.0 600) rotate(-55)" text-anchor="end">1880s</text>
+<rect class="bar" x="179.1" y="285.7" width="53.8" height="289.3"/>
+<text class="value" x="206.0" y="276.7" text-anchor="middle">5</text>
+<text class="small" transform="translate(206.0 600) rotate(-55)" text-anchor="end">1890s</text>
+<rect class="bar" x="263.1" y="170.0" width="53.8" height="405.0"/>
+<text class="value" x="290.0" y="161.0" text-anchor="middle">7</text>
+<text class="small" transform="translate(290.0 600) rotate(-55)" text-anchor="end">1900s</text>
+<rect class="bar" x="347.1" y="227.9" width="53.8" height="347.1"/>
+<text class="value" x="374.0" y="218.9" text-anchor="middle">6</text>
+<text class="small" transform="translate(374.0 600) rotate(-55)" text-anchor="end">1910s</text>
+<rect class="bar" x="431.1" y="170.0" width="53.8" height="405.0"/>
+<text class="value" x="458.0" y="161.0" text-anchor="middle">7</text>
+<text class="small" transform="translate(458.0 600) rotate(-55)" text-anchor="end">1920s</text>
+<rect class="bar" x="515.1" y="227.9" width="53.8" height="347.1"/>
+<text class="value" x="542.0" y="218.9" text-anchor="middle">6</text>
+<text class="small" transform="translate(542.0 600) rotate(-55)" text-anchor="end">1930s</text>
+<rect class="bar" x="599.1" y="285.7" width="53.8" height="289.3"/>
+<text class="value" x="626.0" y="276.7" text-anchor="middle">5</text>
+<text class="small" transform="translate(626.0 600) rotate(-55)" text-anchor="end">1940s</text>
+<rect class="bar" x="683.1" y="170.0" width="53.8" height="405.0"/>
+<text class="value" x="710.0" y="161.0" text-anchor="middle">7</text>
+<text class="small" transform="translate(710.0 600) rotate(-55)" text-anchor="end">1950s</text>
+<rect class="bar" x="767.1" y="227.9" width="53.8" height="347.1"/>
+<text class="value" x="794.0" y="218.9" text-anchor="middle">6</text>
+<text class="small" transform="translate(794.0 600) rotate(-55)" text-anchor="end">1960s</text>
+<rect class="bar" x="851.1" y="227.9" width="53.8" height="347.1"/>
+<text class="value" x="878.0" y="218.9" text-anchor="middle">6</text>
+<text class="small" transform="translate(878.0 600) rotate(-55)" text-anchor="end">1970s</text>
+<rect class="bar" x="935.1" y="227.9" width="53.8" height="347.1"/>
+<text class="value" x="962.0" y="218.9" text-anchor="middle">6</text>
+<text class="small" transform="translate(962.0 600) rotate(-55)" text-anchor="end">1980s</text>
+<rect class="bar" x="1019.1" y="227.9" width="53.8" height="347.1"/>
+<text class="value" x="1046.0" y="218.9" text-anchor="middle">6</text>
+<text class="small" transform="translate(1046.0 600) rotate(-55)" text-anchor="end">1990s</text>
+<rect class="bar" x="1103.1" y="227.9" width="53.8" height="347.1"/>
+<text class="value" x="1130.0" y="218.9" text-anchor="middle">6</text>
+<text class="small" transform="translate(1130.0 600) rotate(-55)" text-anchor="end">2000s</text>
+<rect class="bar" x="1187.1" y="170.0" width="53.8" height="405.0"/>
+<text class="value" x="1214.0" y="161.0" text-anchor="middle">7</text>
+<text class="small" transform="translate(1214.0 600) rotate(-55)" text-anchor="end">2010s</text>
+<rect class="bar" x="1271.1" y="285.7" width="53.8" height="289.3"/>
+<text class="value" x="1298.0" y="276.7" text-anchor="middle">5</text>
+<text class="small" x="1298.0" y="600" text-anchor="middle">2020</text>
+<text class="small" x="55" y="690">82 of 100 US connection records have usable dated points/closed spans; 18 undated records are excluded.</text>
+<text class="small" x="55" y="715">*The final column is 2020 only, not a full decade. A span marks project bounds, not continuous work in every intervening year.</text>
+</svg>

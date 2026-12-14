@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img">
+<title>Selected annual reach estimates</title>
+<desc>Four annual visitor or attendance estimates for documented projects. Definitions and dates differ, so values must not be summed.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#111}.title{font-size:30px;font-weight:700}.sub{font-size:16px;fill:#444}.label{font-size:16px}.value{font-size:16px;font-weight:700}.small{font-size:13px;fill:#555}.axis{stroke:#555;stroke-width:1}.grid{stroke:#ddd;stroke-width:1}.bar{fill:#777}.accent{fill:#c94c32}</style>
+<text class="title" x="55" y="58">Q1. How many people do selected contributed-to places reach now?</text>
+<text class="sub" x="55" y="91">First-pass estimates expose a measurement problem: the values use different years and definitions.</text>
+<text class="sub" x="55" y="118">Read each bar separately. Do not add them into a citywide total.</text>
+<line class="grid" x1="330.0" y1="155" x2="330.0" y2="615"/>
+<text class="small" x="330.0" y="145" text-anchor="middle">0m</text>
+<line class="grid" x1="503.3" y1="155" x2="503.3" y2="615"/>
+<text class="small" x="503.3" y="145" text-anchor="middle">20m</text>
+<line class="grid" x1="676.7" y1="155" x2="676.7" y2="615"/>
+<text class="small" x="676.7" y="145" text-anchor="middle">40m</text>
+<line class="grid" x1="850.0" y1="155" x2="850.0" y2="615"/>
+<text class="small" x="850.0" y="145" text-anchor="middle">60m</text>
+<line class="grid" x1="1023.3" y1="155" x2="1023.3" y2="615"/>
+<text class="small" x="1023.3" y="145" text-anchor="middle">80m</text>
+<text class="label" x="55" y="206">Rockefeller Center</text>
+<rect class="accent" x="330" y="185" width="780.0" height="42"/>
+<text class="value" x="1120.0" y="212">&gt;90m</text>
+<text class="small" x="330" y="249">people visiting the center per year · c. 2007 source</text>
+<text class="label" x="55" y="314">Empire State Building Observatory</text>
+<rect class="bar" x="330" y="293" width="34.7" height="42"/>
+<text class="value" x="374.7" y="320">&gt;4m</text>
+<text class="small" x="330" y="357">observatory visitors per year · 2022 page</text>
+<text class="label" x="55" y="422">Solomon R. Guggenheim Museum</text>
+<rect class="bar" x="330" y="401" width="10.1" height="42"/>
+<text class="value" x="350.1" y="428">~1.17m</text>
+<text class="small" x="330" y="465">estimated total attendance · 2019</text>
+<text class="label" x="55" y="530">Brooklyn Museum</text>
+<rect class="bar" x="330" y="509" width="4.3" height="42"/>
+<text class="value" x="344.3" y="536">~0.5m</text>
+<text class="small" x="330" y="573">annual museum visitors · 2016 page</text>
+<text class="small" x="55" y="665">Coverage: 4 selected projects out of the documented contribution dataset; this is not a total-impact estimate.</text>
+<text class="small" x="55" y="690">Big caveat: Rockefeller Center counts campus visits/foot traffic; the others refer to attraction or museum attendance.</text>
+<text class="small" x="55" y="715">Source URLs and limitations are preserved in charts/data/chart-01-selected-reach.csv.</text>
+</svg>

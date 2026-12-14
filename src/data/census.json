@@ -1,0 +1,133 @@
+{
+  "title": "Italian-born residents of New York City",
+  "measure": "People born in Italy and resident in the stated New York geography at the census date",
+  "unit": "residents",
+  "frequency": "decennial census snapshots",
+  "start_year": 1880,
+  "end_year": 1930,
+  "benchmark_year": 1930,
+  "benchmark_count": 440250,
+  "interpolation": "None. Only the six census observations are selectable or displayed. Fill movement is an animated transition between observations, not an annual population estimate.",
+  "geography_note": "1880 and 1890 combine then-existing New York and Brooklyn cities. 1900–1930 cover the consolidated five-borough city. These are not constant-boundary observations across 1898; the increase across consolidation must not be attributed wholly to immigration.",
+  "definition_note": "Resident population, not arrivals, cumulative admissions, citizenship, ancestry, or the number of construction workers. U.S.-born descendants are excluded. Counts can change through arrivals, departures and deaths. Historical birthplace categories follow the published censuses.",
+  "fill_note": "Colored land area represents each count divided by 440,250, the 1930 count. The outline is an infographic frame, not a map of settlement locations, density, land occupied, or share of the total NYC population. No borough-level distribution is inferred.",
+  "sources": [
+    {
+      "id": "census-1880",
+      "title": "1880 Census, Population, table XVI, pp. 540–541",
+      "url": "https://www2.census.gov/library/publications/decennial/1880/vol-01-population/1880_v1-14.pdf#page=89",
+      "citation": "U.S. Census Office. Statistics of the Population of the United States at the Tenth Census. Vol. 1. Washington, DC: Government Printing Office, 1883. Table XVI, 540–541.",
+      "local_file": "sources/us-census-1880-nativity.pdf",
+      "verification": "Visually checked the city row labels on PDF page 89 and the Italy column on PDF page 90: New York 12,223; Brooklyn 1,188."
+    },
+    {
+      "id": "census-1890",
+      "title": "1890 Census compendium, part II, table 2, p. 606",
+      "url": "https://www2.census.gov/prod2/decennial/documents/1890b3_p2-05.pdf#page=8",
+      "citation": "U.S. Census Office. Compendium of the Eleventh Census: 1890. Part II. Washington, DC: Government Printing Office, 1894. Table 2, 606.",
+      "local_file": "sources/us-census-1890-foreign-born.pdf",
+      "verification": "Visually checked PDF page 8, Italy column: New York 39,951; Brooklyn 9,563. Brooklyn city is not identical to Kings County."
+    },
+    {
+      "id": "census-1900-1910",
+      "title": "1910 Census, Population, country of birth, table 30, p. 829",
+      "url": "https://www2.census.gov/prod2/decennial/documents/36894832v1ch10.pdf#page=49",
+      "citation": "U.S. Bureau of the Census. Thirteenth Census of the United States Taken in the Year 1910. Vol. 1, Population: General Report and Analysis. Washington, DC: Government Printing Office, 1913. Table 30, 829.",
+      "local_file": "sources/us-census-1910-country-of-birth.pdf",
+      "verification": "Visually checked PDF page 49: Italy, New York, 1910 = 340,770; 1900 = 145,433. This table counts the foreign-born population, rather than the narrower foreign-born-white category."
+    },
+    {
+      "id": "census-1920-1930",
+      "title": "1930 Census, country of birth, table 9, p. 255",
+      "url": "https://www2.census.gov/library/publications/decennial/1930/population-volume-2/16440598v2ch06.pdf#page=33",
+      "citation": "U.S. Bureau of the Census. Fifteenth Census of the United States: 1930. Population. Vol. 2, General Report: Statistics by Subjects. Washington, DC: Government Printing Office, 1933. Table 9, 255.",
+      "local_file": "sources/us-census-1930-birth-country.pdf",
+      "verification": "Visually checked PDF page 33: New York, Italy, total foreign born, 1930 = 440,250; 1920 = 390,832."
+    },
+    {
+      "id": "nyc-1920",
+      "title": "NYC Planning: Persons Born in Italy by Census Tract, 1920",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/historical-population/1920_italy_fb.pdf",
+      "citation": "New York City Department of City Planning, Population Division. Persons Born in Italy by Census Tract, New York City, 1920. Map.",
+      "verification": "The published map confirms a citywide total of 390,832. Borough and tract distributions are not encoded in this citywide fill."
+    },
+    {
+      "id": "nyc-boundaries",
+      "title": "NYC Planning: historical population and the 1898 consolidation",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/historical-population/1790-2000_nyc_total_foreign_birth.pdf",
+      "citation": "New York City Department of City Planning. Total and Foreign-born Population, New York City, 1790–2000. Historical population table.",
+      "verification": "The source explicitly notes the 1898 expansion to the city's current geographic boundaries."
+    }
+  ],
+  "rows": [
+    {
+      "year": 1880,
+      "count": 13411,
+      "scope": "New York & Brooklyn cities",
+      "all_five_boroughs": false,
+      "source_ids": [
+        "census-1880"
+      ],
+      "components": {
+        "New York city, then-existing limits": 12223,
+        "Brooklyn city, then-existing limits": 1188
+      },
+      "method": "Exact sum of the two separately published city counts; not an estimate of the present five-borough area."
+    },
+    {
+      "year": 1890,
+      "count": 49514,
+      "scope": "New York & Brooklyn cities",
+      "all_five_boroughs": false,
+      "source_ids": [
+        "census-1890"
+      ],
+      "components": {
+        "New York city, then-existing limits": 39951,
+        "Brooklyn city, then-existing limits": 9563
+      },
+      "method": "Exact sum of the two separately published city counts; not an estimate of the present five-borough area."
+    },
+    {
+      "year": 1900,
+      "count": 145433,
+      "scope": "All five boroughs",
+      "all_five_boroughs": true,
+      "source_ids": [
+        "census-1900-1910"
+      ],
+      "method": "Published citywide census count."
+    },
+    {
+      "year": 1910,
+      "count": 340770,
+      "scope": "All five boroughs",
+      "all_five_boroughs": true,
+      "source_ids": [
+        "census-1900-1910"
+      ],
+      "method": "Published citywide count of the foreign-born population. The previously discussed 340,765 is from the narrower foreign-born-white table; 340,770 matches the displayed birthplace definition."
+    },
+    {
+      "year": 1920,
+      "count": 390832,
+      "scope": "All five boroughs",
+      "all_five_boroughs": true,
+      "source_ids": [
+        "census-1920-1930",
+        "nyc-1920"
+      ],
+      "method": "Published citywide census count, also confirmed by NYC Planning."
+    },
+    {
+      "year": 1930,
+      "count": 440250,
+      "scope": "All five boroughs",
+      "all_five_boroughs": true,
+      "source_ids": [
+        "census-1920-1930"
+      ],
+      "method": "Published citywide census count. This is the largest resident count shown, not the year of peak annual arrivals."
+    }
+  ]
+}

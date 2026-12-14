@@ -1,0 +1,3012 @@
+{
+  "1": {
+    "id": 1,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 428.65,
+      "y": 304.83
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "2": {
+    "id": 2,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 413.92,
+      "y": 338.9
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "3": {
+    "id": 3,
+    "type": "linear",
+    "rule": "connection",
+    "anchor": {
+      "x": 485.29,
+      "y": 134.17
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "4": {
+    "id": 4,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 465.9,
+      "y": 189.54
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "5": {
+    "id": 5,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 441.52,
+      "y": 279.88
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "6": {
+    "id": 6,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 470.37,
+      "y": 230.74
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "7": {
+    "id": 7,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 423,
+      "y": 273.01
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "8": {
+    "id": 8,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 465.59,
+      "y": 390.1
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "9": {
+    "id": 9,
+    "type": "linear",
+    "rule": "connection",
+    "anchor": {
+      "x": 440.03,
+      "y": 347.75
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "10": {
+    "id": 10,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 464.97,
+      "y": 394.7
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "11": {
+    "id": 11,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 482.5223,
+      "y": 300.92
+    },
+    "angle": 63.45,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "12": {
+    "id": 12,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 464.54,
+      "y": 365.66
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "14": {
+    "id": 14,
+    "type": "linear",
+    "rule": "connection",
+    "anchor": {
+      "x": 391.25,
+      "y": 474.35
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "15": {
+    "id": 15,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 593.32,
+      "y": 284.91
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "17": {
+    "id": 17,
+    "type": "linear",
+    "rule": "route",
+    "anchor": {
+      "x": 632.4,
+      "y": 348.58
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "18": {
+    "id": 18,
+    "type": "linear",
+    "rule": "connection",
+    "anchor": {
+      "x": 467.74,
+      "y": 264.11
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. The zoomed-out name represents the Queensboro Bridge connection; restoration of the Bridgemarket vaults is the documented contribution shown on hover.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "19": {
+    "id": 19,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 593.49,
+      "y": 267.7
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "22": {
+    "id": 22,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 503.88,
+      "y": 168.19
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "23": {
+    "id": 23,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 522.0038,
+      "y": 69.1994
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "24": {
+    "id": 24,
+    "type": "linear",
+    "rule": "connection",
+    "anchor": {
+      "x": 605.71,
+      "y": 195.07
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "25": {
+    "id": 25,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 509.2135,
+      "y": 175.6789
+    },
+    "angle": -33.52,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "26": {
+    "id": 26,
+    "type": "linear",
+    "rule": "connection",
+    "anchor": {
+      "x": 644.4,
+      "y": 127.12
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "27": {
+    "id": 27,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 550.54,
+      "y": 118.59
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "28": {
+    "id": 28,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 345.4456,
+      "y": 473.5404
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Staten Island"
+  },
+  "30": {
+    "id": 30,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 342.81,
+      "y": 432.92
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Staten Island"
+  },
+  "32": {
+    "id": 32,
+    "type": "linear",
+    "rule": "route_tangent",
+    "anchor": {
+      "x": 541.3167,
+      "y": 93.1939
+    },
+    "angle": -79.79791918628557,
+    "qualification": "Whole-project placement identifies the associated project, not the contributor’s share of work. The federal reference covers the reservoir-to-Jerome Park conduit. The historic Manhattan leg is retained in the project record but is not invented in this geometry. A route-aligned name may extend beyond the short reference segment at its unchanged natural text length.",
+    "resolved": true,
+    "force_route_angle": true,
+    "placement_borough": "Bronx"
+  },
+  "33": {
+    "id": 33,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 411.24,
+      "y": 342.94
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "34": {
+    "id": 34,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 445.19,
+      "y": 273.14
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "35": {
+    "id": 35,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 468.87,
+      "y": 195.92
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "36": {
+    "id": 36,
+    "type": "linear",
+    "rule": "route_tangent",
+    "anchor": {
+      "x": 428.55,
+      "y": 355.01
+    },
+    "angle": -71.5650511770816,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "37": {
+    "id": 37,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 572.7856,
+      "y": 391.2376
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "38": {
+    "id": 38,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 421.39,
+      "y": 411.84
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "39": {
+    "id": 39,
+    "type": "linear",
+    "rule": "route_tangent",
+    "anchor": {
+      "x": 546.9042,
+      "y": 449.2086
+    },
+    "angle": -40.515393990454726,
+    "qualification": "Whole-project placement identifies the associated project, not the contributor’s share of work. ",
+    "resolved": true,
+    "force_route_angle": true,
+    "placement_borough": "Brooklyn"
+  },
+  "40": {
+    "id": 40,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 464.64,
+      "y": 409.99
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "41": {
+    "id": 41,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 600.93,
+      "y": 344.55
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "42": {
+    "id": 42,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 622.08,
+      "y": 511.63
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "43": {
+    "id": 43,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 709.4769,
+      "y": 352.6338
+    },
+    "angle": -68.1,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "44": {
+    "id": 44,
+    "type": "linear",
+    "rule": "route",
+    "anchor": {
+      "x": 630.4,
+      "y": 374.68
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "45": {
+    "id": 45,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 616.25,
+      "y": 510.1
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "46": {
+    "id": 46,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 573.82,
+      "y": 92.8
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "47": {
+    "id": 47,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 568.43,
+      "y": 143.73
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "48": {
+    "id": 48,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 648.0342,
+      "y": 112.3915
+    },
+    "angle": -62.24,
+    "qualification": "Whole-project placement identifies the associated project, not the contributor’s share of work. The 2006 designated site is a geographic reference for the associated 1930s project.",
+    "resolved": true,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "49": {
+    "id": 49,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 578.1911,
+      "y": 151.937
+    },
+    "angle": -65.19,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "50": {
+    "id": 50,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 509.4247,
+      "y": 132.8488
+    },
+    "angle": -53.05,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "52": {
+    "id": 52,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 277.09,
+      "y": 524.56
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Staten Island"
+  },
+  "53": {
+    "id": 53,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 344.14,
+      "y": 430.69
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Staten Island"
+  },
+  "54": {
+    "id": 54,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 298.0187,
+      "y": 439.8277
+    },
+    "angle": -8.22,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Staten Island"
+  },
+  "55": {
+    "id": 55,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 217.43,
+      "y": 593.86
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Staten Island"
+  },
+  "56": {
+    "id": 56,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 190.84,
+      "y": 574.13
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Staten Island"
+  },
+  "57": {
+    "id": 57,
+    "type": "linear",
+    "rule": "connection",
+    "anchor": {
+      "x": 435.65,
+      "y": 345.73
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "58": {
+    "id": 58,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 346.44,
+      "y": 469.32
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Staten Island"
+  },
+  "59": {
+    "id": 59,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 429.67,
+      "y": 305.26
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "60": {
+    "id": 60,
+    "type": "linear",
+    "rule": "route_tangent",
+    "anchor": {
+      "x": 476.1987,
+      "y": 288.1577
+    },
+    "angle": 13.664781619715605,
+    "qualification": "Whole-project placement identifies the associated project, not the contributor’s share of work. Proposed railroad corridor associated with the 1892 shaft work. It is not a completed 1892 tunnel, and the later Steinway tunnel is not substituted for it.",
+    "resolved": true,
+    "force_route_angle": true,
+    "placement_borough": "Queens"
+  },
+  "62": {
+    "id": 62,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 526.73,
+      "y": 383.59
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "63": {
+    "id": 63,
+    "type": "linear",
+    "rule": "connection",
+    "anchor": {
+      "x": 474.83,
+      "y": 291.45
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "64": {
+    "id": 64,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 471.22,
+      "y": 192.3
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "65": {
+    "id": 65,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 456.88,
+      "y": 213.69
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "66": {
+    "id": 66,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 445.57,
+      "y": 251.93
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "68": {
+    "id": 68,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 483.8,
+      "y": 382.62
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "69": {
+    "id": 69,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 548.51,
+      "y": 128.08
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "70": {
+    "id": 70,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 474.13,
+      "y": 231.98
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "71": {
+    "id": 71,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 459.66,
+      "y": 252.06
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "72": {
+    "id": 72,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 450.76,
+      "y": 219.57
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "73": {
+    "id": 73,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 458.62,
+      "y": 207.34
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "74": {
+    "id": 74,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 488.68,
+      "y": 163.38
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "75": {
+    "id": 75,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 458.96,
+      "y": 205.28
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "76": {
+    "id": 76,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 444.72,
+      "y": 232.4
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "77": {
+    "id": 77,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 448.02,
+      "y": 221.72
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "78": {
+    "id": 78,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 431.65,
+      "y": 300.74
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "79": {
+    "id": 79,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 449.87,
+      "y": 223.2
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "80": {
+    "id": 80,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 458.09,
+      "y": 207.06
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "81": {
+    "id": 81,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 447.51,
+      "y": 238.35
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "82": {
+    "id": 82,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 448.01,
+      "y": 234.23
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "83": {
+    "id": 83,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 442.4,
+      "y": 236.62
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "84": {
+    "id": 84,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 462.46,
+      "y": 195.48
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "85": {
+    "id": 85,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 455.04,
+      "y": 212.41
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "86": {
+    "id": 86,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 457.84,
+      "y": 207.45
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "87": {
+    "id": 87,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 545.8,
+      "y": 130.78
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "88": {
+    "id": 88,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 340.56,
+      "y": 444.13
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Staten Island"
+  },
+  "89": {
+    "id": 89,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 448.91,
+      "y": 373.25
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "90": {
+    "id": 90,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 475.27,
+      "y": 228.47
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "91": {
+    "id": 91,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 455.33,
+      "y": 208.54
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "92": {
+    "id": 92,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 455.92,
+      "y": 208.19
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "93": {
+    "id": 93,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 459.17,
+      "y": 203.42
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "94": {
+    "id": 94,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 448.82,
+      "y": 221.36
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "95": {
+    "id": 95,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 451.39,
+      "y": 219.05
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "96": {
+    "id": 96,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 456.62,
+      "y": 210.9
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "97": {
+    "id": 97,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 457.1,
+      "y": 210.1
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "98": {
+    "id": 98,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 466.43,
+      "y": 237.84
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "99": {
+    "id": 99,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 508.38,
+      "y": 237.89
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "100": {
+    "id": 100,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 456.59,
+      "y": 386.3
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "101": {
+    "id": 101,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 465.68,
+      "y": 247.29
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "102": {
+    "id": 102,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 466.1,
+      "y": 238.34
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "103": {
+    "id": 103,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 456.83,
+      "y": 386.89
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "104": {
+    "id": 104,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 459.31,
+      "y": 250.65
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "105": {
+    "id": 105,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 460.9,
+      "y": 247.99
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "106": {
+    "id": 106,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 442.18,
+      "y": 237.04
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "107": {
+    "id": 107,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 474.37,
+      "y": 224.53
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "108": {
+    "id": 108,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 464.71,
+      "y": 241.14
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "109": {
+    "id": 109,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 463.61,
+      "y": 218.59
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "110": {
+    "id": 110,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 460.47,
+      "y": 252.55
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "111": {
+    "id": 111,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 447.85,
+      "y": 244.34
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "112": {
+    "id": 112,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 463.53,
+      "y": 249.02
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "113": {
+    "id": 113,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 449.29,
+      "y": 244.49
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "114": {
+    "id": 114,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 472.3,
+      "y": 235.83
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "115": {
+    "id": 115,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 463.92,
+      "y": 248.06
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "116": {
+    "id": 116,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 464.85,
+      "y": 246.69
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "117": {
+    "id": 117,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 465.32,
+      "y": 246.24
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "118": {
+    "id": 118,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 473.15,
+      "y": 231.47
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "119": {
+    "id": 119,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 468.63,
+      "y": 233.66
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "120": {
+    "id": 120,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 458.11,
+      "y": 252.63
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "121": {
+    "id": 121,
+    "type": "linear",
+    "rule": "connection",
+    "anchor": {
+      "x": 506.49,
+      "y": 219.14
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "122": {
+    "id": 122,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 449.1393,
+      "y": 264.1115
+    },
+    "angle": 29.16,
+    "qualification": "Whole-project placement identifies the associated project, not the contributor’s share of work. The 1985 designated original complex is the site reference; this does not expand either documented artistic construction role.",
+    "resolved": true,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "123": {
+    "id": 123,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 463.12,
+      "y": 246.16
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "124": {
+    "id": 124,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 464.2,
+      "y": 241.65
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "125": {
+    "id": 125,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 489.5411,
+      "y": 334.4105
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "126": {
+    "id": 126,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 461.58,
+      "y": 251.96
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "127": {
+    "id": 127,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 467.12,
+      "y": 247.2
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "128": {
+    "id": 128,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 459.04,
+      "y": 251.04
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "129": {
+    "id": 129,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 552.51,
+      "y": 302.55
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "130": {
+    "id": 130,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 297.1172,
+      "y": 480.019
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Staten Island"
+  },
+  "131": {
+    "id": 131,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 422.66,
+      "y": 452.98
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "132": {
+    "id": 132,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 448.71,
+      "y": 267.58
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "133": {
+    "id": 133,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 605.43,
+      "y": 136.45
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "135": {
+    "id": 135,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 439.93,
+      "y": 261.48
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "136": {
+    "id": 136,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 451.15,
+      "y": 272.19
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "137": {
+    "id": 137,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 443.903,
+      "y": 245.9709
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the contributor’s share of work. The plan supplies a reference plaza envelope; it does not alter the existing measured size.",
+    "resolved": true,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "138": {
+    "id": 138,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 331.515,
+      "y": 424.9468
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Staten Island"
+  },
+  "140": {
+    "id": 140,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 297.784,
+      "y": 441.2259
+    },
+    "angle": -4.56,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Staten Island"
+  },
+  "141": {
+    "id": 141,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 434.94,
+      "y": 307.62
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "142": {
+    "id": 142,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 476.77,
+      "y": 520.87
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "143": {
+    "id": 143,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 426.98,
+      "y": 299.54
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "144": {
+    "id": 144,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 469.65,
+      "y": 398.63
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "145": {
+    "id": 145,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 605.31,
+      "y": 135.77
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "146": {
+    "id": 146,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 486.39,
+      "y": 251.25
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "147": {
+    "id": 147,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 412.7598,
+      "y": 332.1831
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the contributor’s share of work. Associated original Twin Towers site perimeter, not the later expanded WTC campus or the exact interior contract footprint.",
+    "resolved": true,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "148": {
+    "id": 148,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 478.72,
+      "y": 262.95
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "149": {
+    "id": 149,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 472.5509,
+      "y": 170.2548
+    },
+    "angle": -51.3,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "150": {
+    "id": 150,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 479.7,
+      "y": 260.81
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "151": {
+    "id": 151,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 430.4413,
+      "y": 327.623
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "152": {
+    "id": 152,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 546.89,
+      "y": 129.33
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "153": {
+    "id": 153,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 464.68,
+      "y": 360.42
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "154": {
+    "id": 154,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 450.49,
+      "y": 261.56
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "155": {
+    "id": 155,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 512.26,
+      "y": 333.18
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "156": {
+    "id": 156,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 419.77,
+      "y": 326.27
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "157": {
+    "id": 157,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 574.12,
+      "y": 400.34
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "158": {
+    "id": 158,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 493.98,
+      "y": 219.95
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "160": {
+    "id": 160,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 593.74,
+      "y": 285.92
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "161": {
+    "id": 161,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 542.54,
+      "y": 135.32
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "162": {
+    "id": 162,
+    "type": "linear",
+    "rule": "connection",
+    "anchor": {
+      "x": 465.41,
+      "y": 332.68
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "163": {
+    "id": 163,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 433.57,
+      "y": 316.95
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "164": {
+    "id": 164,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 453.31,
+      "y": 294.17
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "165": {
+    "id": 165,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 608.32,
+      "y": 88.22
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "166": {
+    "id": 166,
+    "type": "linear",
+    "rule": "route_tangent",
+    "anchor": {
+      "x": 423.8,
+      "y": 271.55
+    },
+    "angle": -60.969508255156605,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. The zoomed-out name represents the No. 7 extension corridor. The hover retains the Site J/Site K and Eleventh Avenue work packages; it does not credit the family with building the entire line.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "167": {
+    "id": 167,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 581.1984,
+      "y": 335.9251
+    },
+    "angle": 64.43,
+    "qualification": "Whole-project placement identifies the associated project, not the contributor’s share of work. ",
+    "resolved": true,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "168": {
+    "id": 168,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 411.86,
+      "y": 330.24
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "169": {
+    "id": 169,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 556.4437,
+      "y": 416.3731
+    },
+    "angle": 64.14,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "170": {
+    "id": 170,
+    "type": "linear",
+    "rule": "route_tangent",
+    "anchor": {
+      "x": 505.38,
+      "y": 144.18
+    },
+    "angle": -56.79342968491417,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "171": {
+    "id": 171,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 449.18,
+      "y": 273.44
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "172": {
+    "id": 172,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 440.5,
+      "y": 322.87
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "173": {
+    "id": 173,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 468.06,
+      "y": 293.41
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "174": {
+    "id": 174,
+    "type": "linear",
+    "rule": "route_tangent",
+    "anchor": {
+      "x": 439.018,
+      "y": 376.7408
+    },
+    "angle": -63.21392033700346,
+    "qualification": "Whole-project placement identifies the associated project, not the contributor’s share of work. Authoritative bank/corridor reference; not a certified as-built wall alignment or a newly measured wall length.",
+    "resolved": true,
+    "force_route_angle": true,
+    "placement_borough": "Brooklyn"
+  },
+  "175": {
+    "id": 175,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 231.34,
+      "y": 484.54
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Staten Island"
+  },
+  "176": {
+    "id": 176,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 341.37,
+      "y": 515.36
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Staten Island"
+  },
+  "177": {
+    "id": 177,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 559.59,
+      "y": 375.8
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "178": {
+    "id": 178,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 544.26,
+      "y": 110.86
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "179": {
+    "id": 179,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 420.46,
+      "y": 284.55
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "180": {
+    "id": 180,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 539.76,
+      "y": 116.89
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "181": {
+    "id": 181,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 445.19,
+      "y": 273.14
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "182": {
+    "id": 182,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 345.4456,
+      "y": 473.5404
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase. The associated whole project is the Mount Carmel Grotto complex. The St. Anthony chapel is the specific contribution retained on hover.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Staten Island"
+  },
+  "183": {
+    "id": 183,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 345.4456,
+      "y": 473.5404
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase. The associated whole project is the Mount Carmel Grotto complex. Crucifix restoration is the specific contribution retained on hover.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Staten Island"
+  },
+  "184": {
+    "id": 184,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 449.1393,
+      "y": 264.1115
+    },
+    "angle": 29.16,
+    "qualification": "Whole-project placement identifies the associated project, not the contributor’s share of work. The 1985 designated original complex is the site reference; this does not expand either documented artistic construction role.",
+    "resolved": true,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "185": {
+    "id": 185,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 546.89,
+      "y": 129.33
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "186": {
+    "id": 186,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 277.09,
+      "y": 524.56
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Staten Island"
+  },
+  "187": {
+    "id": 187,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 585.2887,
+      "y": 106.6533
+    },
+    "angle": -3.56,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "188": {
+    "id": 188,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 577.0087,
+      "y": 118.4356
+    },
+    "angle": 11.1,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "189": {
+    "id": 189,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 592.9794,
+      "y": 84.6421
+    },
+    "angle": -22.34,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "190": {
+    "id": 190,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 616.4045,
+      "y": 175.1313
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "191": {
+    "id": 191,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 568.2877,
+      "y": 181.5944
+    },
+    "angle": -24.71,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "192": {
+    "id": 192,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 591.7814,
+      "y": 180.7878
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "193": {
+    "id": 193,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 571.6018,
+      "y": 174.8759
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "194": {
+    "id": 194,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 594.1728,
+      "y": 87.7601
+    },
+    "angle": -40.8,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "195": {
+    "id": 195,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 507.2903,
+      "y": 187.7567
+    },
+    "angle": -52.29,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "196": {
+    "id": 196,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 515.5608,
+      "y": 199.5382
+    },
+    "angle": 39.15,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "197": {
+    "id": 197,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 516.6188,
+      "y": 200.7355
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "198": {
+    "id": 198,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 523.0636,
+      "y": 188.2937
+    },
+    "angle": 59.39,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "199": {
+    "id": 199,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 527.5281,
+      "y": 157.7005
+    },
+    "angle": -67.01,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "200": {
+    "id": 200,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 530.2393,
+      "y": 154.9284
+    },
+    "angle": -64.12,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "202": {
+    "id": 202,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 577.32,
+      "y": 168.17
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "203": {
+    "id": 203,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 613.35,
+      "y": 156.28
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Bronx"
+  },
+  "204": {
+    "id": 204,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 493.9547,
+      "y": 494.3297
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "205": {
+    "id": 205,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 426.7725,
+      "y": 520.7788
+    },
+    "angle": 65,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "206": {
+    "id": 206,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 447.7588,
+      "y": 502.9384
+    },
+    "angle": 72.66,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "207": {
+    "id": 207,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 435.7103,
+      "y": 529.7639
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "208": {
+    "id": 208,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 478.34,
+      "y": 503.63
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "209": {
+    "id": 209,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 528.7052,
+      "y": 395.4279
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "210": {
+    "id": 210,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 563.3945,
+      "y": 391.1961
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "211": {
+    "id": 211,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 572.1564,
+      "y": 393.8123
+    },
+    "angle": -10.77,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "212": {
+    "id": 212,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 525.9668,
+      "y": 400.5062
+    },
+    "angle": -13.09,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Brooklyn"
+  },
+  "213": {
+    "id": 213,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 566.14,
+      "y": 539.37
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the contributor’s share of work. Published location-reference envelope, not a surveyed legal park boundary. Datum interpretation follows the period USGS map convention; it is used only as a broad placement guide, never for measurements.",
+    "resolved": true,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "214": {
+    "id": 214,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 631.571,
+      "y": 506.8003
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "215": {
+    "id": 215,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 693.6029,
+      "y": 476.4324
+    },
+    "angle": -48.14,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "216": {
+    "id": 216,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 606.9845,
+      "y": 515.4288
+    },
+    "angle": -38.5,
+    "qualification": "Whole-project placement identifies the associated project, not the contributor’s share of work. Street-reference registration for map placement; existing source-plan dimensions remain the sole size evidence.",
+    "resolved": true,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "218": {
+    "id": 218,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 496.1475,
+      "y": 244.1285
+    },
+    "angle": 10.67,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "219": {
+    "id": 219,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 606.1981,
+      "y": 266.3528
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "220": {
+    "id": 220,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 658.6041,
+      "y": 369.5642
+    },
+    "angle": 60.29,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "221": {
+    "id": 221,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 717.33,
+      "y": 370.22
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "222": {
+    "id": 222,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 581.63,
+      "y": 270.23
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "223": {
+    "id": 223,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 622.09,
+      "y": 274.86
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Queens"
+  },
+  "224": {
+    "id": 224,
+    "type": "area",
+    "rule": "area_anchor",
+    "anchor": {
+      "x": 249.7253,
+      "y": 446.729
+    },
+    "angle": 15.8,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Staten Island"
+  },
+  "225": {
+    "id": 225,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 335.04,
+      "y": 464.99
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Staten Island"
+  },
+  "227": {
+    "id": 227,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 443.1,
+      "y": 245.2
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "228": {
+    "id": 228,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 478.2,
+      "y": 180.5
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work. Saved boundaries may describe the current host/site rather than its historical construction phase.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "229": {
+    "id": 229,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 432.74,
+      "y": 298.19
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  },
+  "231": {
+    "id": 231,
+    "type": "localized",
+    "rule": "site",
+    "anchor": {
+      "x": 440.4,
+      "y": 270.9
+    },
+    "angle": null,
+    "qualification": "Whole-project placement identifies the associated project, not the extent of the named person’s own work.",
+    "resolved": false,
+    "force_route_angle": false,
+    "placement_borough": "Manhattan"
+  }
+}

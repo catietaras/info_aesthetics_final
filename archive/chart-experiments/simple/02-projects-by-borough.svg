@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img">
+<title>Documented projects by borough</title>
+<desc>Distinct documented projects with a US Italian immigrant or Italian American contribution, counted in every listed borough.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#171717}.title{font-size:30px;font-weight:700}.sub{font-size:17px;fill:#4b4b4b}.label{font-size:18px}.value{font-size:18px;font-weight:700}.small{font-size:14px;fill:#555}.grid{stroke:#dedede;stroke-width:1}.bar{fill:#777}.highlight{fill:#3b6ea8}</style>
+<text class="title" x="55" y="60">2. Documented projects by borough</text>
+<text class="sub" x="55" y="95">Distinct projects with at least one documented US Italian connection.</text>
+<line class="grid" x1="270.0" y1="125" x2="270.0" y2="565"/>
+<text class="small" x="270.0" y="116" text-anchor="middle">0</text>
+<line class="grid" x1="405.0" y1="125" x2="405.0" y2="565"/>
+<text class="small" x="405.0" y="116" text-anchor="middle">5</text>
+<line class="grid" x1="540.0" y1="125" x2="540.0" y2="565"/>
+<text class="small" x="540.0" y="116" text-anchor="middle">10</text>
+<line class="grid" x1="675.0" y1="125" x2="675.0" y2="565"/>
+<text class="small" x="675.0" y="116" text-anchor="middle">15</text>
+<line class="grid" x1="810.0" y1="125" x2="810.0" y2="565"/>
+<text class="small" x="810.0" y="116" text-anchor="middle">20</text>
+<line class="grid" x1="945.0" y1="125" x2="945.0" y2="565"/>
+<text class="small" x="945.0" y="116" text-anchor="middle">25</text>
+<line class="grid" x1="1080.0" y1="125" x2="1080.0" y2="565"/>
+<text class="small" x="1080.0" y="116" text-anchor="middle">30</text>
+<text class="label" x="55" y="179">Manhattan</text>
+<rect class="highlight" x="270" y="150" width="783.0" height="46"/>
+<text class="value" x="1065.0" y="179">29</text>
+<text class="label" x="55" y="261">Brooklyn</text>
+<rect class="bar" x="270" y="232" width="513.0" height="46"/>
+<text class="value" x="795.0" y="261">19</text>
+<text class="label" x="55" y="343">Bronx</text>
+<rect class="bar" x="270" y="314" width="459.0" height="46"/>
+<text class="value" x="741.0" y="343">17</text>
+<text class="label" x="55" y="425">Queens</text>
+<rect class="bar" x="270" y="396" width="432.0" height="46"/>
+<text class="value" x="714.0" y="425">16</text>
+<text class="label" x="55" y="507">Staten Island</text>
+<rect class="bar" x="270" y="478" width="351.0" height="46"/>
+<text class="value" x="633.0" y="507">13</text>
+<text class="small" x="55" y="602">Multi-borough projects count once in each listed borough, so the five values should not be added.</text>
+<text class="small" x="55" y="628">This measures documented projects in the dataset—not all construction performed in each borough.</text>
+</svg>

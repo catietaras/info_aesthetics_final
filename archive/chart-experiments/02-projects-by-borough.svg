@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img">
+<title>Documented projects by borough</title>
+<desc>Distinct projects with at least one documented US Italian immigrant or Italian American contribution, attributed to every listed borough.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#111}.title{font-size:30px;font-weight:700}.sub{font-size:16px;fill:#444}.label{font-size:16px}.value{font-size:16px;font-weight:700}.small{font-size:13px;fill:#555}.axis{stroke:#555;stroke-width:1}.grid{stroke:#ddd;stroke-width:1}.bar{fill:#777}.accent{fill:#c94c32}</style>
+<text class="title" x="55" y="58">Q2. Which borough has the most documented contributed-to projects?</text>
+<text class="sub" x="55" y="91">Main measure: distinct projects, not buildings wholly “built by” one group.</text>
+<line class="grid" x1="375.0" y1="135" x2="375.0" y2="580"/>
+<text class="small" x="375.0" y="125" text-anchor="middle">0</text>
+<line class="grid" x1="498.3" y1="135" x2="498.3" y2="580"/>
+<text class="small" x="498.3" y="125" text-anchor="middle">5</text>
+<line class="grid" x1="621.6" y1="135" x2="621.6" y2="580"/>
+<text class="small" x="621.6" y="125" text-anchor="middle">10</text>
+<line class="grid" x1="744.8" y1="135" x2="744.8" y2="580"/>
+<text class="small" x="744.8" y="125" text-anchor="middle">15</text>
+<line class="grid" x1="868.1" y1="135" x2="868.1" y2="580"/>
+<text class="small" x="868.1" y="125" text-anchor="middle">20</text>
+<line class="grid" x1="991.4" y1="135" x2="991.4" y2="580"/>
+<text class="small" x="991.4" y="125" text-anchor="middle">25</text>
+<line class="grid" x1="1114.7" y1="135" x2="1114.7" y2="580"/>
+<text class="small" x="1114.7" y="125" text-anchor="middle">30</text>
+<text class="label" x="55" y="194">Manhattan</text>
+<rect class="accent" x="375" y="165" width="715.0" height="46"/>
+<text class="value" x="1102.0" y="194">29</text>
+<text class="small" x="55" y="214">39 records · 24 contributors/groups</text>
+<text class="label" x="55" y="276">Brooklyn</text>
+<rect class="bar" x="375" y="247" width="468.4" height="46"/>
+<text class="value" x="855.4" y="276">19</text>
+<text class="small" x="55" y="296">20 records · 15 contributors/groups</text>
+<text class="label" x="55" y="358">Bronx</text>
+<rect class="bar" x="375" y="329" width="419.1" height="46"/>
+<text class="value" x="806.1" y="358">17</text>
+<text class="small" x="55" y="378">17 records · 11 contributors/groups</text>
+<text class="label" x="55" y="440">Queens</text>
+<rect class="bar" x="375" y="411" width="394.5" height="46"/>
+<text class="value" x="781.5" y="440">16</text>
+<text class="small" x="55" y="460">16 records · 14 contributors/groups</text>
+<text class="label" x="55" y="522">Staten Island</text>
+<rect class="bar" x="375" y="493" width="320.5" height="46"/>
+<text class="value" x="707.5" y="522">13</text>
+<text class="small" x="55" y="542">14 records · 11 contributors/groups</text>
+<text class="small" x="55" y="625">Counting rule: multi-borough projects count once in each listed borough, so borough totals are not additive.</text>
+<text class="small" x="55" y="650">Universe: 100 US Italian connection records. International-only connections are excluded.</text>
+<text class="small" x="55" y="675">This measures the current documentation, not each borough’s total historical construction labor.</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="800" viewBox="0 0 1250 800" role="img">
+<title>Constant-rate reach scenario since project milestone</title>
+<desc>Selected annual reach estimates multiplied by years from a project opening or completion milestone through 2020. This is a counterfactual scenario, not observed lifetime attendance.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#111}.title{font-size:30px;font-weight:700}.sub{font-size:16px;fill:#444}.label{font-size:16px}.value{font-size:16px;font-weight:700}.small{font-size:13px;fill:#555}.axis{stroke:#555;stroke-width:1}.grid{stroke:#ddd;stroke-width:1}.bar{fill:#777}.accent{fill:#c94c32}</style>
+<text class="title" x="55" y="55">Q1b. What if each annual reach estimate had held since opening?</text>
+<text class="sub" x="55" y="88">Constant-rate scenario = selected annual estimate × years since project milestone through 2020.</text>
+<text class="sub" x="55" y="116">This is not observed lifetime attendance and cannot be attributed entirely to Italian American work.</text>
+<text class="small" x="55" y="151">Bar length uses a square-root scale because Rockefeller Center’s foot-traffic measure is much larger and differently defined.</text>
+<text class="label" x="55" y="223">Rockefeller Center</text>
+<text class="small" x="55" y="247">>90m/year × 82 years from 1939 ceremonial completion</text>
+<text class="small" x="55" y="270">Dated Italian American art contributions in 1935–1936; annual figure is broad campus foot traffic.</text>
+<rect class="accent" x="510" y="205" width="650.0" height="42"/>
+<text class="value" x="1172.0" y="232">7.38b</text>
+<text class="label" x="55" y="338">Empire State Building Observatory</text>
+<text class="small" x="55" y="362">>4m/year × 90 years from 1931 project completion</text>
+<text class="small" x="55" y="385">Exact terrazzo and supply dates remain unresolved; 1931 is not a verified contribution date.</text>
+<rect class="bar" x="510" y="320" width="143.6" height="42"/>
+<text class="value" x="665.6" y="347">360.0m</text>
+<text class="label" x="55" y="453">Solomon R. Guggenheim Museum</text>
+<text class="small" x="55" y="477">~1.17m/year × 62 years from 1959 museum opening</text>
+<text class="small" x="55" y="500">Documented Sciame contribution is the 2008 restoration; opening predates that work.</text>
+<rect class="bar" x="510" y="435" width="64.4" height="42"/>
+<text class="value" x="586.4" y="462">72.4m</text>
+<text class="label" x="55" y="568">Brooklyn Museum, first section</text>
+<text class="small" x="55" y="592">~0.5m/year × 124 years from 1897 first-section completion</text>
+<text class="small" x="55" y="615">Documented Piccirilli facade sculpture was installed in 1909; milestone predates that work.</text>
+<rect class="bar" x="510" y="550" width="59.6" height="42"/>
+<text class="value" x="581.6" y="577">62.0m</text>
+<text class="small" x="55" y="694">Why this is only a scenario: annual attendance changes over time, sources use different years, and opening may predate the documented contribution.</text>
+<text class="small" x="55" y="719">Use this to discuss scale or data limitations—not as a measured “total impact.” Historical annual attendance or lifetime totals are needed for that claim.</text>
+<text class="small" x="55" y="744">Inputs and calculation are preserved in charts/data/chart-01b-opening-scenario.csv.</text>
+</svg>

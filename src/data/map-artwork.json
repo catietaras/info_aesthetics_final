@@ -1,0 +1,43 @@
+{
+  "15": {
+    "file": "015-new-york-state-pavilion.webp",
+    "ink": [
+      59,
+      40.29,
+      "assets/ink/map-15.webp"
+    ],
+    "studyCaption": "Terrazzo floor detail · Suffolk County section of the Texaco road map",
+    "useInBorough": true,
+    "reference": "https://www.nps.gov/articles/000/images/Figure-2-roof-support.jpg"
+  },
+  "18": {
+    "file": "018-bridgemarket-map-exterior.webp",
+    "ink": [
+      58,
+      33.79,
+      "assets/ink/map-18.webp"
+    ],
+    "studyCaption": "Interior detail · Guastavino vaults beneath the Manhattan approach",
+    "reference": "https://commons.wikimedia.org/wiki/File:Bridgemarket_north_side_jeh.jpg"
+  },
+  "171": {
+    "file": "171-one-vanderbilt-map-exterior.webp",
+    "ink": [
+      11.24,
+      57,
+      "assets/ink/map-171.webp"
+    ],
+    "studyCaption": "Foundation work detail · One Vanderbilt",
+    "reference": "https://www.kpf.com/project/one-vanderbilt"
+  },
+  "227": {
+    "file": "227-metropolitan-opera-house-map-exterior.webp",
+    "ink": [
+      55,
+      29.77,
+      "assets/ink/map-227.webp"
+    ],
+    "studyCaption": "Interior detail · Metropolitan Opera Club Dress Circle",
+    "reference": "https://commons.wikimedia.org/wiki/File:Metropolitan_Opera_House,_Lincoln_Center,_January_30,_2025.jpg"
+  }
+}

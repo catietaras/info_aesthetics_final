@@ -1,0 +1,6 @@
+borough,distinct_projects,contribution_records,distinct_contributors,distinct_contribution_types,counting_rule
+Manhattan,29,39,24,18,A multi-borough project counts once in each listed borough.
+Brooklyn,19,20,15,16,A multi-borough project counts once in each listed borough.
+Bronx,17,17,11,13,A multi-borough project counts once in each listed borough.
+Queens,16,16,14,14,A multi-borough project counts once in each listed borough.
+Staten Island,13,14,11,12,A multi-borough project counts once in each listed borough.

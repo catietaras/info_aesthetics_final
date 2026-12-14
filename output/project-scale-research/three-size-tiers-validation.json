@@ -1,0 +1,39 @@
+{
+  "archive": "output/archive/before-three-size-tiers-2026-12-13-124839",
+  "map": "output/built-by-hand-contributor-cloud.html",
+  "map_sha256": "12d003dab8f4d91e9552792e8e70939fb07f08639ef9fddef4cfdaf829f8c62d",
+  "database_sha256": "6eb4b7a09cfb5feba638553fb9ed9d8b598996fb13e767d256800b36a011530c",
+  "database_unchanged": true,
+  "title_unchanged": true,
+  "transitions_unchanged": true,
+  "measurements_unchanged": true,
+  "size_ratio": [
+    1,
+    1.7,
+    3
+  ],
+  "tiers": {
+    "small": {
+      "label": "Under 250 feet",
+      "fontSize": 3.0,
+      "fontWeight": 400,
+      "minimumFeet": 0,
+      "maximumFeetExclusive": 250
+    },
+    "medium": {
+      "label": "250\u2013under 1,000 feet",
+      "fontSize": 5.1,
+      "fontWeight": 400,
+      "minimumFeet": 250,
+      "maximumFeetExclusive": 1000
+    },
+    "large": {
+      "label": "1,000 feet or more",
+      "fontSize": 9.0,
+      "fontWeight": 700,
+      "minimumFeet": 1000,
+      "maximumFeetExclusive": null
+    }
+  },
+  "projects": 215
+}
