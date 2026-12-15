@@ -13,14 +13,23 @@ import { svg } from './svg';
 const timelineOmissions = new Set([51, 201, 13, 16, 20, 21, 29, 61, 134, 139, 159, 217]);
 const decadeStarts = Array.from({ length: 15 }, (_, index) => 1880 + index * 10);
 const periodStart = (year) => Math.floor(year / 10) * 10;
-const chartEndHoldMs = 3000;
 
 export function setupAtlas(root) {
   const lookup = (selector) => root.querySelector(selector);
   const generations = lookup('#bbh-generations');
   const mapFigure = lookup('.map');
   const intro = lookup('.atlas-intro');
-  const introPlay = lookup('.intro-play');
+  const introContinue = lookup('.intro-continue');
+  const navigation = new Map(Array.from(root.querySelectorAll('[data-atlas-navigation]'), (nav) => [
+    nav.dataset.atlasNavigation,
+    {
+      backButton: nav.querySelector('[data-playback-action="back"]'),
+      playbackButton: nav.querySelector('[data-playback-action="toggle"]'),
+      continueButton: nav.querySelector('[data-playback-action="continue"]'),
+      menu: nav.querySelector('.section-menu'),
+      summary: nav.querySelector('summary'),
+    },
+  ]));
   const openingOutlineScreen = lookup('.opening-outline-screen');
   const yearControl = lookup('#bbh-map-year');
   const finalYear = Number(yearControl.max);
@@ -30,13 +39,15 @@ export function setupAtlas(root) {
   const yearTicks = root.querySelectorAll('.ticks button');
   const viewSwitch = lookup('.atlas-view-switch');
   const viewButtons = viewSwitch.querySelectorAll('button');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   let year = 1880;
   let selectedDecade = null;
   let timelineCompleted = false;
   let timer = null;
-  let introTimer = null;
+  let introTransitionTimer = null;
   let chartIndex = -1;
+  let controls = null;
   let atlasView = 'timeline';
   let lastPreviewPeriod;
 
@@ -208,11 +219,15 @@ export function setupAtlas(root) {
 
   root.addEventListener('keydown', (event) => {
     if (event.key !== 'Escape') return;
-    if (preview.active) preview.dismiss();
+    if (controls?.menu.open) {
+      controls.menu.open = false;
+      controls.summary.focus({ preventScroll: true });
+    } else if (preview.active) preview.dismiss();
     else connections.clear();
   });
 
   root.addEventListener('click', (event) => {
+    if (controls?.menu.open && !controls.menu.contains(event.target)) controls.menu.open = false;
     if (
       atlasView === 'generations' &&
       !event.target.closest('.contributor-word,button,input,select,a,summary,label')
@@ -400,13 +415,9 @@ export function setupAtlas(root) {
     {
       ...census,
       id: 'census',
-      title: 'the census map',
-      screen: openingOutlineScreen,
     },
     {
       id: 'timeline',
-      title: 'the surname map',
-      screen: timeline,
       delay: 180,
       hasNext: () => year < finalYear,
       advance() {
@@ -428,8 +439,6 @@ export function setupAtlas(root) {
     },
     {
       id: 'generations',
-      title: 'the Generations map',
-      screen: generations,
       delay: 3500,
       hasNext: () => generationStudy.currentPeriod() < generationStudy.lastPeriod,
       advance: () => generationStudy.showPeriod(generationStudy.currentPeriod() + 1, { manual: false }),
@@ -440,14 +449,8 @@ export function setupAtlas(root) {
   function updatePlaybackControls() {
     const chart = charts[chartIndex];
     if (!chart) return;
-    const playing = timer !== null;
-    const nextChart = charts[chartIndex + 1];
-    const canResume = !playing && chart.hasNext();
-    chart.pauseButton.setAttribute('aria-disabled', String(!playing));
-    chart.continueButton.setAttribute('aria-disabled', String(!canResume && !nextChart));
-    chart.continueButton.title = !canResume && nextChart
-      ? `Continue to ${nextChart.title}`
-      : 'Resume playback';
+    controls.playbackButton.hidden = chart.id === 'generations' && atlasView === 'timeline';
+    controls.playbackButton.textContent = timer === null ? 'Play' : 'Pause';
   }
 
   function pausePlayback() {
@@ -459,35 +462,43 @@ export function setupAtlas(root) {
 
   function schedulePlayback() {
     const chart = charts[chartIndex];
-    const hasNextFrame = chart.hasNext();
-    const delay = hasNextFrame ? chart.delay : chartEndHoldMs + (chart.settleTime?.() ?? 0);
-    timer = window.setTimeout(() => {
-      if (hasNextFrame) {
+    if (chart.hasNext()) {
+      timer = window.setTimeout(() => {
         chart.advance();
         schedulePlayback();
-      } else if (charts[chartIndex + 1]) {
-        advanceChart();
-      } else {
+      }, chart.delay);
+      return;
+    }
+
+    const settleTime = chart.settleTime?.() ?? 0;
+    if (settleTime > 0) {
+      timer = window.setTimeout(() => {
+        chart.settle();
         pausePlayback();
-      }
-    }, delay);
+      }, settleTime);
+    } else {
+      pausePlayback();
+    }
   }
 
   function startPlayback() {
-    charts[chartIndex].resume?.();
+    const chart = charts[chartIndex];
+    if (!chart.hasNext() && !chart.settleTime?.()) chart.reset();
+    chart.resume?.();
     schedulePlayback();
     updatePlaybackControls();
   }
 
-  function showChart(index, { autoplay = false, restart = false, focus } = {}) {
+  function showChart(index, { autoplay = false, restart = false } = {}) {
     const previous = charts[chartIndex];
-    const moveFocus = previous?.screen.contains(document.activeElement);
     pausePlayback();
-    clearTimeout(introTimer);
-    introTimer = null;
+    if (controls) controls.menu.open = false;
+    clearTimeout(introTransitionTimer);
+    introTransitionTimer = null;
     if (previous?.id === 'census' && index !== chartIndex) census.settle();
     chartIndex = index;
     const chart = charts[index];
+    controls = navigation.get(chart.id);
     if (index === 0) {
       setPlayerPhase('opening-map');
     } else {
@@ -500,39 +511,53 @@ export function setupAtlas(root) {
     if (chart.id !== 'generations' && isGenerationsLink()) {
       history.replaceState(history.state, '', location.pathname + location.search);
     }
-    if (autoplay) startPlayback();
+    if (autoplay && !reducedMotion.matches) startPlayback();
     else updatePlaybackControls();
-
-    if (focus === 'back') chart.backButton.focus({ preventScroll: true });
-    else if (focus || moveFocus) chart.pauseButton.focus({ preventScroll: true });
+    if (!previous) window.scrollTo(0, 0);
   }
 
-  function advanceChart() {
-    showChart(chartIndex + 1, { autoplay: true, restart: true });
+  function focusControl(button) {
+    button.focus({ preventScroll: true });
+    button.scrollIntoView({ block: 'nearest' });
   }
 
-  function back() {
-    if (chartIndex > 0) {
-      showChart(chartIndex - 1, { focus: 'back' });
-    } else {
-      showOpening({ autoplay: false });
-      introPlay.focus({ preventScroll: true });
-    }
-  }
-
-  charts.forEach((chart, index) => {
-    const controls = lookup(`[data-map-playback="${chart.id}"]`);
-    chart.backButton = controls.querySelector('[data-playback-action="back"]');
-    chart.pauseButton = controls.querySelector('[data-playback-action="pause"]');
-    chart.continueButton = controls.querySelector('[data-playback-action="continue"]');
-    chart.backButton.title = index > 0 ? `Back to ${charts[index - 1].title}` : 'Back to the introduction';
-    chart.backButton.addEventListener('click', back);
-    chart.pauseButton.addEventListener('click', pausePlayback);
-    chart.continueButton.addEventListener('click', () => {
-      if (timer === null && chart.hasNext()) startPlayback();
-      else if (charts[index + 1]) advanceChart();
+  for (const { backButton, playbackButton, continueButton, menu } of navigation.values()) {
+    backButton.addEventListener('click', () => {
+      if (chartIndex > 0) {
+        showChart(chartIndex - 1);
+        focusControl(controls.backButton);
+      } else {
+        showOpening();
+        focusControl(introContinue);
+      }
     });
-  });
+
+    playbackButton.addEventListener('click', () => {
+      if (timer === null) startPlayback();
+      else pausePlayback();
+    });
+
+    continueButton?.addEventListener('click', () => {
+      showChart(chartIndex + 1, { autoplay: true, restart: true });
+      focusControl(controls.playbackButton);
+    });
+
+    menu.addEventListener('click', (event) => {
+      const section = event.target.closest('button[data-section]')?.dataset.section;
+      if (!section) return;
+      if (section === 'intro') {
+        showOpening();
+        focusControl(introContinue);
+        return;
+      }
+      const index = charts.findIndex(({ id }) => id === section);
+      if (index !== chartIndex || (section === 'generations' && atlasView === 'timeline')) {
+        showChart(index);
+      }
+      controls.menu.open = false;
+      focusControl(controls.summary);
+    });
+  }
 
   viewButtons.forEach((button) => {
     button.addEventListener('click', () => {
@@ -551,40 +576,29 @@ export function setupAtlas(root) {
 
   // Opening controls and bookmarks
 
-  function showOpening({ autoplay = true } = {}) {
+  function showOpening() {
     pausePlayback();
-    clearTimeout(introTimer);
+    if (controls) controls.menu.open = false;
+    clearTimeout(introTransitionTimer);
+    introTransitionTimer = null;
     chartIndex = -1;
+    controls = null;
     setPlayerPhase('opening');
     window.scrollTo(0, 0);
-    introTimer = autoplay ? window.setTimeout(enterCensus, 10_000) : null;
   }
 
-  function enterCensus(fromPlayButton = false) {
-    clearTimeout(introTimer);
+  function enterCensus() {
     setPlayerPhase('fading');
     const duration = parseFloat(getComputedStyle(intro).transitionDuration) * 1000;
-    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const finish = () => showChart(0, {
-      autoplay: fromPlayButton || !reducedMotion,
-      restart: true,
-      focus: fromPlayButton,
-    });
-    if (duration > 0) introTimer = window.setTimeout(finish, duration);
+    const finish = () => {
+      showChart(0, { autoplay: true, restart: true });
+      focusControl(controls.playbackButton);
+    };
+    if (duration > 0) introTransitionTimer = window.setTimeout(finish, duration);
     else finish();
   }
 
-  function pauseOpening() {
-    if (root.dataset.playerPhase !== 'opening') return;
-    clearTimeout(introTimer);
-    introTimer = null;
-  }
-
-  introPlay.addEventListener('click', () => enterCensus(true));
-  intro.addEventListener('focusin', pauseOpening);
-  lookup('.atlas-citation').addEventListener('toggle', (event) => {
-    if (event.currentTarget.open) pauseOpening();
-  });
+  introContinue.addEventListener('click', enterCensus);
   window.addEventListener('openai:set_globals', (event) =>
     restore(event.detail?.globals?.widgetState),
   );

@@ -44,7 +44,7 @@ I used six U.S. decennial census counts from 1880 to 1930 to show how New York�
 
 For 1880 and 1890, I added the separately published totals for the cities of New York and Brooklyn. From 1900 on, the figures cover all five boroughs after the 1898 consolidation. On the opening map, the area filled in each year is proportional to that year’s count divided by the 1930 total of 440,250 residents. [Census tables and calculation notes](public/immigration-research/census-statistics.html) · [Census data used in the app](src/data/census.json)
 
-### Surname map
+### Name Map
 
 I started with a borough-by-decade inventory and built a database connecting construction projects across the five boroughs to the Italian immigrants and Italian Americans credited with the work. I reviewed city and state records, including landmark designation reports and historic surveys, as well as construction records, court cases, archival collections, oral histories, museum catalogs, newspapers, trade publications, scholarly research, and contractor portfolios and company histories. I also consulted historic photographs, aerial images, and plans to identify sites and illustrate the projects. The SQLite image database is part of the local research archive. [Research workbook](research/NYC_Buildings_Infrastructure_1880-2020.xlsx) · [Contributor records and source links](research/NYC_Documented_Italian_Connections.csv)
 

@@ -1,10 +1,32 @@
-function MapPlaybackControls({ chart, label }) {
+const atlasSections = [
+  { id: 'intro', label: 'Introduction', title: 'the introduction' },
+  { id: 'census', label: 'Census Map', title: 'the census map' },
+  { id: 'timeline', label: 'Name Map', title: 'the Name Map' },
+  { id: 'generations', label: 'Generations', title: 'the Generations map' },
+];
+
+function AtlasNavigation({ section }) {
+  const index = atlasSections.findIndex(({ id }) => id === section);
+  const current = atlasSections[index];
+  const previous = atlasSections[index - 1];
+  const next = atlasSections[index + 1];
+
   return (
-    <div className="map-playback" data-map-playback={chart} role="group" aria-label={label}>
-      <button type="button" data-playback-action="back">Back</button>
-      <button type="button" data-playback-action="pause" aria-disabled="true">Pause</button>
-      <button type="button" data-playback-action="continue">Continue</button>
-    </div>
+    <nav className="atlas-navigation" data-atlas-navigation={section} aria-label="Explore Built by Hand">
+      <div className="map-playback" role="group" aria-label="Story controls">
+        <button type="button" data-playback-action="back" title={`Back to ${previous.title}`}>Back</button>
+        <button type="button" data-playback-action="toggle">Play</button>
+        {next && <button type="button" data-playback-action="continue" title={`Continue to ${next.title}`}>Continue</button>}
+      </div>
+      <details className="section-menu">
+        <summary aria-label={`Sections, current section: ${current.label}`}>{current.label}</summary>
+        <ul>
+          {atlasSections.map(({ id, label }) => (
+            <li key={id}><button type="button" data-section={id} aria-current={id === section ? 'step' : undefined}>{label}</button></li>
+          ))}
+        </ul>
+      </details>
+    </nav>
   );
 }
 
@@ -17,7 +39,7 @@ export function ExperienceMarkup() {
             <h1 id="bbh-map-title">Who Built New York?</h1>
             <p className="atlas-subtitle">Italian immigrants made up <strong>nearly <span className="opening-statistic">90%</span></strong> of New York City’s public works laborers in 1890.</p>
             <div className="atlas-intro-actions">
-              <button className="intro-play" type="button">Play</button>
+              <button className="intro-continue" type="button" title="Continue to the census map">Continue</button>
               <details className="atlas-citation">
                 <summary>Sources</summary>
                 <div className="atlas-source-list">
@@ -66,12 +88,14 @@ export function ExperienceMarkup() {
             </div>
           </figure>
           <div className="immigration-timeline" aria-label="Italian-born resident census timeline">
-            <div className="immigration-timeline-head">
-              <output className="immigration-year" id="bbh-immigration-year-label" htmlFor="bbh-immigration-year">1880</output>
-              <div className="immigration-statistics" role="group" aria-label="Census population born in Italy">
-                <div><output className="immigration-residents" htmlFor="bbh-immigration-year" aria-live="polite" aria-atomic="true">13,411</output><span>Residents born in Italy</span></div>
+            <div className="timeline-head">
+              <div className="timeline-readout">
+                <output className="immigration-year" id="bbh-immigration-year-label" htmlFor="bbh-immigration-year">1880</output>
+                <div className="immigration-statistics" role="group" aria-label="Census population born in Italy">
+                  <div><output className="immigration-residents" htmlFor="bbh-immigration-year" aria-live="polite" aria-atomic="true">13,411</output><span>Residents born in Italy</span></div>
+                </div>
               </div>
-              <MapPlaybackControls chart="census" label="Census map playback" />
+              <AtlasNavigation section="census" />
             </div>
             <div className="immigration-timeline-scale">
               <input id="bbh-immigration-year" className="immigration-year-slider" type="range" min="1880" max="1930" step="10" defaultValue="1880" aria-label="Census year" aria-describedby="bbh-immigration-encoding bbh-census-coverage-note" />
@@ -189,7 +213,7 @@ export function ExperienceMarkup() {
         <div className="timeline mono" hidden>
           <div className="timeline-head">
             <label className="timeline-date" htmlFor="bbh-map-year"><output id="bbh-map-year-label">1880</output></label>
-            <MapPlaybackControls chart="timeline" label="Surname map playback" />
+            <AtlasNavigation section="timeline" />
             <div className="timeline-actions" role="group" aria-label="Timeline Controls">
               <div className="timeline-select">
                 <select className="period-jump" aria-label="Decades"></select>
@@ -232,7 +256,7 @@ export function ExperienceMarkup() {
           <div className="timeline-head">
             <label className="timeline-date generations-detail" htmlFor="bbh-generation-slider"><output id="bbh-generation-date">2000–Present</output></label>
             <div className="timeline-date surname-comparison"><span className="comparison-year">2020</span></div>
-            <MapPlaybackControls chart="generations" label="Generations map playback" />
+            <AtlasNavigation section="generations" />
           </div>
           <div className="timeline-scale generations-detail">
             <input id="bbh-generation-slider" type="range" min="0" max="4" step="1" defaultValue="4" aria-label="Generation" aria-controls="bbh-atlas-map" aria-describedby="bbh-generation-encoding" />

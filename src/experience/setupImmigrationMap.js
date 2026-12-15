@@ -111,6 +111,12 @@ export function setupImmigrationMap(root, onInteraction) {
     fillFrame = requestAnimationFrame(frame);
   }
 
+  function settleTime() {
+    const current = Number(fill.dataset.residentFraction);
+    const target = Number(fill.dataset.targetResidentFraction);
+    return !reducedMotion.matches && Math.abs(current - target) >= 1e-7 ? fillTransitionMs : 0;
+  }
+
   function renderCensusYear({ animate = false } = {}) {
     const row = rows[index];
     const source = sources.get(row.source_ids[0]);
@@ -159,7 +165,7 @@ export function setupImmigrationMap(root, onInteraction) {
   return {
     hasNext,
     delay: censusHoldMs,
-    settleTime: () => reducedMotion.matches ? 0 : fillTransitionMs,
+    settleTime,
     advance() {
       index += 1;
       renderCensusYear({ animate: true });
