@@ -169,7 +169,7 @@ export function setupMapCamera(
       mark.bottom <= frame.bottom - 12
     )
       return;
-    const center = word.routeAudit?.center ?? word.letteringBounds ?? word.layout.box;
+    const { center } = word;
     const [, , width, height] = cameraTarget;
     moveMapCamera(boundedDetailView([center.x - width / 2, center.y - height / 2, width, height]), {
       animate: false,

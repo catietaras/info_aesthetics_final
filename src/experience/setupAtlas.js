@@ -107,7 +107,7 @@ export function setupAtlas(root) {
     generationWords,
     wordByElement,
     citywideRelatedLabelBoxes,
-  } = placeContributorLabels(root, { atlas, generationStudy, projectById, projectPositions });
+  } = placeContributorLabels(root, { generationStudy, projectById, projectPositions });
 
   const preview = setupProjectPreview(root, {
     generationStudy,
