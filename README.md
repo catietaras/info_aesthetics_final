@@ -1,8 +1,8 @@
-# Built by Hand
+# Who Built New York?
 
-Built by Hand is an interactive map about the work Italian immigrants and Italian Americans did on New York City’s buildings and infrastructure from 1880 to 2020. It begins with a census timeline, then zooms in on the people, workshops, and firms behind individual projects across the five boroughs.
+*Who Built New York?* is an interactive map about the work Italian immigrants and Italian Americans did on New York City’s buildings and infrastructure from 1880 to 2020. It begins with a census timeline, then zooms in on the people, workshops, and firms behind individual projects across the five boroughs.
 
-[Open Built by Hand on GitHub Pages](https://catietaras.github.io/info_aesthetics_final/)
+[Open *Who Built New York?* on GitHub Pages](https://catietaras.github.io/info_aesthetics_final/)
 
 ## How the app was built
 
