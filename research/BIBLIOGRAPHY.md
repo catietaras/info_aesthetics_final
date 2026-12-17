@@ -77,8 +77,6 @@ U.S. Immigration and Naturalization Service. *2000 Statistical Yearbook*. n.d. <
 
 ## Design precedents
 
-The “Precedents and Moodboard” slide in the project submission credits New York Times interactives for the cover and story layout. The slide gives the publication name. The individual story titles and URLs are still unidentified.
-
 *\[American Geographical Society Library Map Used in the 1960s Atlas Style Study\]*. University of Wisconsin–Milwaukee Libraries, n.d. <https://collections.lib.uwm.edu/digital/collection/agdm/id/16961/>.
 
 Aqueduct Commission. *Map Showing the Route of the New Aqueduct from Central Park to Croton Dam*. New York Public Library Digital Collections, 1884. <https://digitalcollections.nypl.org/items/67211a20-639f-0133-1e7b-00505686a51c>.
