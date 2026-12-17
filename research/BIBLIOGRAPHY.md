@@ -1,10 +1,6 @@
-# Built by Hand bibliography
+# Who Built New York? — Bibliography
 
-Chicago Manual of Style, 18th edition, notes and bibliography.
-
-[Zotero import file](built-by-hand-zotero.json) · [Research files](README.md) · [Project README](../README.md)
-
-The sources below come from the project’s datasets, source registers, app credits, and archived prototypes. Square brackets indicate a descriptive title from the project records when the original title could not be verified.
+Square brackets indicate a descriptive title from the project records when the original title could not be verified.
 
 ## Contents
 
